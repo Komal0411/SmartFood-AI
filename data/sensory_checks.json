@@ -1,0 +1,331 @@
+{
+  "note": "Sensory checks a photograph cannot perform. Adapted from the Rasoi Lens prototype's QUESTION_BANK, plus a few added for ingredients it did not cover. 'freshness' checks adjust the freshness score; 'identity' checks decide which ingredient it actually is.",
+  "scoring_rule": "Negative deltas apply in full. Positive deltas are capped at +8, because a person saying 'smells fine' must not cancel visible mould.",
+  "checks": [
+    {
+      "id": "bread-firmness-1",
+      "kind": "freshness",
+      "sense": "press",
+      "label": "Bread firmness",
+      "question": "Press the bread gently. How does it feel?",
+      "applies_to": [
+        "bread"
+      ],
+      "options": [
+        {
+          "label": "Soft & springs back",
+          "verdict": "Fresh — good to use.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "A bit dry at the edges",
+          "verdict": "Still usable, best for toast.",
+          "delta": -8,
+          "level": "caution"
+        },
+        {
+          "label": "Hard or stale",
+          "verdict": "Past its best, skip it if very hard.",
+          "delta": -30,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "ripeness-check-2",
+      "kind": "freshness",
+      "sense": "press",
+      "label": "Ripeness check",
+      "question": "Press it gently near the middle. How firm is it?",
+      "applies_to": [
+        "banana",
+        "mango",
+        "papaya"
+      ],
+      "options": [
+        {
+          "label": "Firm",
+          "verdict": "Still a few days from ripe.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Gives slightly",
+          "verdict": "Ripe and ready to use.",
+          "delta": 0,
+          "level": "caution"
+        },
+        {
+          "label": "Very soft / mushy",
+          "verdict": "Overripe — use today, or only in a smoothie/dessert.",
+          "delta": -18,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "ripeness-check-3",
+      "kind": "freshness",
+      "sense": "press",
+      "label": "Ripeness check",
+      "question": "Press the tomato gently near the stem. How does it feel?",
+      "applies_to": [
+        "tomato"
+      ],
+      "options": [
+        {
+          "label": "Firm",
+          "verdict": "Fine for most curries, may need longer cooking.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Slight give",
+          "verdict": "Perfectly ripe for cooking.",
+          "delta": 0,
+          "level": "caution"
+        },
+        {
+          "label": "Soft with wrinkled skin",
+          "verdict": "Use today, only for well-cooked dishes.",
+          "delta": -18,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "freshness-check-4",
+      "kind": "freshness",
+      "sense": "press",
+      "label": "Freshness check",
+      "question": "Press the ginger. Is it firm or does it feel soft/wrinkled?",
+      "applies_to": [
+        "ginger"
+      ],
+      "options": [
+        {
+          "label": "Firm and smooth",
+          "verdict": "Fresh, good to use.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Slightly soft",
+          "verdict": "Usable, peel a bit extra.",
+          "delta": -10,
+          "level": "caution"
+        },
+        {
+          "label": "Wrinkled and shriveled",
+          "verdict": "Past prime, check for mold before using.",
+          "delta": -28,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "freshness-check-5",
+      "kind": "freshness",
+      "sense": "shake",
+      "label": "Freshness check",
+      "question": "Shake the coconut near your ear. Do you hear water sloshing?",
+      "applies_to": [
+        "coconut"
+      ],
+      "options": [
+        {
+          "label": "Yes, clearly",
+          "verdict": "Fresh, good water content.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "A little",
+          "verdict": "Still usable.",
+          "delta": -10,
+          "level": "caution"
+        },
+        {
+          "label": "No sound",
+          "verdict": "May be dried out — check when you crack it.",
+          "delta": -28,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "smell-check-6",
+      "kind": "freshness",
+      "sense": "smell",
+      "label": "Smell check",
+      "question": "Any sour or off smell?",
+      "applies_to": [
+        "milk",
+        "curd",
+        "paneer"
+      ],
+      "options": [
+        {
+          "label": "No, smells normal",
+          "verdict": "Good to use.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Slightly sour",
+          "verdict": "Use only in well-cooked dishes, or discard if unsure.",
+          "delta": -10,
+          "level": "caution"
+        },
+        {
+          "label": "Clearly sour / off",
+          "verdict": "Best to discard — don't risk it.",
+          "delta": -28,
+          "level": "danger"
+        }
+      ]
+    },
+    {
+      "id": "salt-or-sugar-7",
+      "kind": "freshness",
+      "sense": "taste",
+      "label": "Salt or sugar?",
+      "question": "They look the same in a photo — taste a tiny pinch. Which is it?",
+      "applies_to": [
+        "salt",
+        "sugar"
+      ],
+      "options": [
+        {
+          "label": "Salty",
+          "verdict": "Confirmed: salt.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Sweet",
+          "verdict": "Confirmed: sugar.",
+          "delta": -10,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "which-flour-is-this-8",
+      "kind": "freshness",
+      "sense": "texture",
+      "label": "Which flour is this?",
+      "question": "Rub a pinch between your fingers. What's the texture?",
+      "applies_to": [
+        "besan",
+        "maida",
+        "rava"
+      ],
+      "options": [
+        {
+          "label": "Fine, smooth powder (besan/maida)",
+          "verdict": "Likely besan or maida — check color: pale yellow is besan, white is maida.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Slightly grainy, sandy (rava/sooji)",
+          "verdict": "This is rava/sooji.",
+          "delta": -10,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "confirm-the-dal-9",
+      "kind": "identity",
+      "sense": "identity",
+      "label": "Confirm the dal",
+      "question": "Dals look alike in photos. Which one matches what you have?",
+      "applies_to": [
+        "toor_dal",
+        "chickpea",
+        "moong_dal",
+        "masoor_dal",
+        "urad_dal"
+      ],
+      "options": [
+        {
+          "label": "Toor dal (yellow, round)",
+          "value": "toor_dal"
+        },
+        {
+          "label": "Chana dal (yellow, angular)",
+          "value": "chickpea"
+        },
+        {
+          "label": "Moong dal (small, yellow/green)",
+          "value": "moong_dal"
+        },
+        {
+          "label": "Masoor dal (orange-pink)",
+          "value": "masoor_dal"
+        },
+        {
+          "label": "Urad dal (white or black, small)",
+          "value": "urad_dal"
+        }
+      ]
+    },
+    {
+      "id": "which-chili-powder-10",
+      "kind": "freshness",
+      "sense": "color",
+      "label": "Which chili powder?",
+      "question": "How deep is the red/orange color, and how spicy do you know it to be?",
+      "applies_to": [
+        "red_chili_powder"
+      ],
+      "options": [
+        {
+          "label": "Deep red, quite spicy (standard chili powder)",
+          "verdict": "Confirmed: regular red chili powder.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Bright orange-red, mild (kashmiri chili)",
+          "verdict": "Confirmed: kashmiri red chili powder — use more for color, less heat.",
+          "delta": -10,
+          "level": "caution"
+        },
+        {
+          "label": "Brick red, very mild (paprika)",
+          "verdict": "Confirmed: paprika — mainly for color, very mild.",
+          "delta": -28,
+          "level": "warning"
+        }
+      ]
+    },
+    {
+      "id": "jaggery-or-brown-sugar-11",
+      "kind": "freshness",
+      "sense": "texture",
+      "label": "Jaggery or brown sugar?",
+      "question": "Is it a solid block/lump, or loose granules?",
+      "applies_to": [
+        "jaggery"
+      ],
+      "options": [
+        {
+          "label": "Solid block or lump",
+          "verdict": "Confirmed: jaggery.",
+          "delta": 0,
+          "level": "ok"
+        },
+        {
+          "label": "Loose granules",
+          "verdict": "This may be brown sugar rather than jaggery — texture differs when cooked.",
+          "delta": -10,
+          "level": "warning"
+        }
+      ]
+    }
+  ]
+}

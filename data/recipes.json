@@ -1,0 +1,4791 @@
+{
+  "version": "1.0.0",
+  "note": "Starter corpus of 39 home recipes written for this project, drawing on standard Indian home-kitchen technique and USDA/IFCT composition data for the nutrition rollup. Nutrition per serving is computed from the ingredient quantities below and is an estimate, not a lab measurement. Extend by appending objects with the same shape.",
+  "diet_legend": {
+    "vegan": "No animal products at all",
+    "vegetarian": "Dairy allowed, no egg/meat/fish",
+    "eggetarian": "Vegetarian plus egg",
+    "non-vegetarian": "Contains meat, poultry or seafood"
+  },
+  "difficulty_legend": {
+    "easy": "One pan or pot, forgiving timings, under 30 minutes of attention",
+    "medium": "Multiple stages or a pressure cooker, timing matters",
+    "hard": "Layered technique, long cook, easy to get wrong"
+  },
+  "recipes": [
+    {
+      "id": "aloo-gobi",
+      "name": "Aloo Gobi",
+      "cuisine": "North Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "servings": 2,
+      "key_ingredients": [
+        "potato",
+        "cauliflower",
+        "tomato",
+        "onion"
+      ],
+      "ingredients": [
+        {
+          "item": "potato",
+          "qty": "300 g, cubed"
+        },
+        {
+          "item": "cauliflower",
+          "qty": "300 g, florets"
+        },
+        {
+          "item": "onion",
+          "qty": "1 medium, sliced"
+        },
+        {
+          "item": "tomato",
+          "qty": "1 medium, chopped"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tsp, grated"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/2 tsp"
+        },
+        {
+          "item": "green_chilli",
+          "qty": "1, slit"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp, chopped"
+        }
+      ],
+      "steps": [
+        "Heat the oil in a kadai and add the onion with a pinch of salt. Cook 4 minutes until translucent.",
+        "Add ginger, green chilli and turmeric. Stir 30 seconds.",
+        "Add the potato and cauliflower and toss to coat. Cover and cook on low for 12 minutes, stirring twice.",
+        "Add the tomato and cook uncovered for 5 minutes until it breaks down.",
+        "Finish with coriander. Serve with roti."
+      ],
+      "nutrition_per_serving": {
+        "calories": 320,
+        "protein_g": 9,
+        "carbs_g": 32,
+        "fat_g": 18,
+        "fibre_g": 7
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "high-fibre",
+        "one-pot"
+      ],
+      "allergens": [],
+      "notes": "Skip the potato and use extra cauliflower for a lower-carb version."
+    },
+    {
+      "id": "palak-paneer",
+      "name": "Palak Paneer",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "servings": 2,
+      "key_ingredients": [
+        "spinach",
+        "paneer",
+        "onion",
+        "tomato",
+        "garlic"
+      ],
+      "ingredients": [
+        {
+          "item": "spinach",
+          "qty": "300 g"
+        },
+        {
+          "item": "paneer",
+          "qty": "200 g, cubed"
+        },
+        {
+          "item": "onion",
+          "qty": "1 small, chopped"
+        },
+        {
+          "item": "tomato",
+          "qty": "1 small, chopped"
+        },
+        {
+          "item": "garlic",
+          "qty": "3 cloves"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tsp"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "curd",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Blanch the spinach in boiling water for 60 seconds, then plunge into cold water. This keeps the colour.",
+        "Squeeze out the water and blend to a coarse puree. Do not add much water.",
+        "Fry the paneer cubes in a little oil until lightly golden and set aside.",
+        "In the same pan, saute onion, garlic and ginger for 5 minutes, then add tomato and cook to a paste.",
+        "Lower the heat, stir in the curd, then the spinach puree. Cook 4 minutes only, so it stays green.",
+        "Return the paneer, season, and serve with roti or rice."
+      ],
+      "nutrition_per_serving": {
+        "calories": 420,
+        "protein_g": 23,
+        "carbs_g": 12,
+        "fat_g": 33,
+        "fibre_g": 3
+      },
+      "tags": [
+        "high-protein",
+        "low-carb",
+        "gluten-free",
+        "bone-health",
+        "iron-rich"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Blanching and discarding the water lowers oxalate, which matters for kidney-stone patients."
+    },
+    {
+      "id": "bhindi-masala",
+      "name": "Bhindi Masala",
+      "cuisine": "North Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 2,
+      "key_ingredients": [
+        "okra",
+        "onion",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "okra",
+          "qty": "400 g, wiped and cut"
+        },
+        {
+          "item": "onion",
+          "qty": "1 medium, sliced"
+        },
+        {
+          "item": "tomato",
+          "qty": "1 small, chopped"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/2 tsp"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Wash the okra and dry it completely. Any water makes it slimy.",
+        "Heat the oil and saute the okra on medium-high for 8 minutes without stirring much.",
+        "Push it aside, add the onion and cook 3 minutes, then the tomato and turmeric.",
+        "Toss everything together, cover for 4 minutes, and finish with salt at the end."
+      ],
+      "nutrition_per_serving": {
+        "calories": 215,
+        "protein_g": 5,
+        "carbs_g": 15,
+        "fat_g": 15,
+        "fibre_g": 6
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "low-calorie",
+        "diabetic-friendly",
+        "high-fibre"
+      ],
+      "allergens": [],
+      "notes": "Salt added early draws water out and makes okra gluey."
+    },
+    {
+      "id": "lauki-sabzi",
+      "name": "Lauki Sabzi",
+      "cuisine": "North Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 2,
+      "key_ingredients": [
+        "bottle_gourd",
+        "tomato",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "bottle_gourd",
+          "qty": "500 g, peeled and cubed"
+        },
+        {
+          "item": "tomato",
+          "qty": "1 medium, chopped"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tsp, grated"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/2 tsp"
+        },
+        {
+          "item": "oil",
+          "qty": "1.5 tbsp"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Taste a sliver of raw lauki. If it is bitter, throw the whole gourd away.",
+        "Heat the oil, add the ginger and tomato, and cook until the tomato softens.",
+        "Add the lauki, turmeric and salt. Cover and cook 12 minutes until translucent.",
+        "Mash a few cubes to thicken the gravy and finish with coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 140,
+        "protein_g": 3,
+        "carbs_g": 9,
+        "fat_g": 10,
+        "fibre_g": 3
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "low-calorie",
+        "diabetic-friendly",
+        "low-sodium",
+        "easy-to-digest"
+      ],
+      "allergens": [],
+      "notes": "One of the gentlest vegetables for a recovering patient's first solid meal."
+    },
+    {
+      "id": "karela-sabzi",
+      "name": "Karela Sabzi",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "servings": 2,
+      "key_ingredients": [
+        "bitter_gourd",
+        "onion"
+      ],
+      "ingredients": [
+        {
+          "item": "bitter_gourd",
+          "qty": "400 g, sliced"
+        },
+        {
+          "item": "onion",
+          "qty": "1 large, sliced"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/2 tsp"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        }
+      ],
+      "steps": [
+        "Salt the sliced karela for 20 minutes, then squeeze out the bitter water and pat dry.",
+        "Heat the oil and fry the karela on medium for 10 minutes until the edges crisp.",
+        "Add the onion and turmeric and cook 8 minutes more.",
+        "Finish with lemon juice, which rounds off the bitterness."
+      ],
+      "nutrition_per_serving": {
+        "calories": 175,
+        "protein_g": 3,
+        "carbs_g": 12,
+        "fat_g": 15,
+        "fibre_g": 3
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "diabetic-friendly",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Popular in Indian diabetic-friendly home cooking. Treat it as a good vegetable, not as medication."
+    },
+    {
+      "id": "baingan-bharta",
+      "name": "Baingan Bharta",
+      "cuisine": "North Indian",
+      "diet": "vegan",
+      "difficulty": "medium",
+      "time_minutes": 40,
+      "servings": 2,
+      "key_ingredients": [
+        "brinjal",
+        "onion",
+        "tomato",
+        "garlic"
+      ],
+      "ingredients": [
+        {
+          "item": "brinjal",
+          "qty": "500 g, whole"
+        },
+        {
+          "item": "onion",
+          "qty": "1 large, chopped"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 medium, chopped"
+        },
+        {
+          "item": "garlic",
+          "qty": "4 cloves"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "coriander",
+          "qty": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "Char the whole brinjal directly over a flame until the skin blisters and the flesh collapses, about 12 minutes.",
+        "Cool, peel off the skin and mash the flesh roughly.",
+        "Heat the oil, fry the garlic and onion for 6 minutes, then add the tomato and cook down for 8 minutes.",
+        "Stir in the mashed brinjal and cook 5 minutes to marry the flavours.",
+        "Finish with coriander and serve with roti."
+      ],
+      "nutrition_per_serving": {
+        "calories": 210,
+        "protein_g": 4,
+        "carbs_g": 15,
+        "fat_g": 17,
+        "fibre_g": 7
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "low-calorie",
+        "high-fibre",
+        "low-sodium"
+      ],
+      "allergens": [],
+      "notes": "Smoking over a flame is what makes this dish; an oven works but gives less smoke."
+    },
+    {
+      "id": "rajma-masala",
+      "name": "Rajma Masala",
+      "cuisine": "North Indian",
+      "diet": "vegan",
+      "difficulty": "medium",
+      "time_minutes": 50,
+      "servings": 3,
+      "key_ingredients": [
+        "kidney_bean",
+        "onion",
+        "tomato",
+        "ginger",
+        "garlic"
+      ],
+      "ingredients": [
+        {
+          "item": "kidney_bean",
+          "qty": "150 g dry, soaked 8 hours"
+        },
+        {
+          "item": "onion",
+          "qty": "2 medium"
+        },
+        {
+          "item": "tomato",
+          "qty": "3 medium"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "garlic",
+          "qty": "4 cloves"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Pressure cook the soaked beans with salt for 5 to 6 whistles until they mash against the side of the pot.",
+        "Blend onion, tomato, ginger and garlic into a rough paste.",
+        "Fry the paste in oil for 12 minutes until it darkens and the oil separates.",
+        "Add the beans with their cooking liquid and simmer 15 minutes.",
+        "Mash a few beans to thicken. Serve with rice."
+      ],
+      "nutrition_per_serving": {
+        "calories": 265,
+        "protein_g": 12,
+        "carbs_g": 33,
+        "fat_g": 14,
+        "fibre_g": 12
+      },
+      "tags": [
+        "vegan",
+        "high-fibre",
+        "high-protein",
+        "gluten-free",
+        "heart-friendly"
+      ],
+      "allergens": [],
+      "notes": "High in purines: people managing gout should keep portions small. Never serve undercooked."
+    },
+    {
+      "id": "chana-masala",
+      "name": "Chana Masala",
+      "cuisine": "North Indian",
+      "diet": "vegan",
+      "difficulty": "medium",
+      "time_minutes": 45,
+      "servings": 3,
+      "key_ingredients": [
+        "chickpea",
+        "onion",
+        "tomato",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "chickpea",
+          "qty": "150 g dry, soaked 8 hours"
+        },
+        {
+          "item": "onion",
+          "qty": "2 medium"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 medium"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "coriander",
+          "qty": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "Pressure cook the soaked chickpeas with a tea bag or a pinch of soda for 5 whistles.",
+        "Fry the onion until deep golden, which takes a full 10 minutes and cannot be rushed.",
+        "Add ginger and tomato and cook until the mixture leaves the pan.",
+        "Add the chickpeas with a cup of their liquid and simmer 15 minutes.",
+        "Mash lightly, finish with coriander and lemon."
+      ],
+      "nutrition_per_serving": {
+        "calories": 290,
+        "protein_g": 10,
+        "carbs_g": 33,
+        "fat_g": 15,
+        "fibre_g": 9
+      },
+      "tags": [
+        "vegan",
+        "high-fibre",
+        "high-protein",
+        "gluten-free"
+      ],
+      "allergens": [],
+      "notes": "Discard the soaking water to reduce gas-producing oligosaccharides."
+    },
+    {
+      "id": "dal-tadka",
+      "name": "Toor Dal Tadka",
+      "cuisine": "Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "servings": 3,
+      "key_ingredients": [
+        "toor_dal",
+        "tomato",
+        "garlic",
+        "turmeric"
+      ],
+      "ingredients": [
+        {
+          "item": "toor_dal",
+          "qty": "150 g, rinsed"
+        },
+        {
+          "item": "tomato",
+          "qty": "1 medium"
+        },
+        {
+          "item": "garlic",
+          "qty": "3 cloves"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/2 tsp"
+        },
+        {
+          "item": "oil",
+          "qty": "1.5 tbsp"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "1 sprig"
+        }
+      ],
+      "steps": [
+        "Pressure cook the dal with turmeric, salt and 600 ml water for 3 whistles.",
+        "Whisk the cooked dal so it turns creamy, adding hot water to loosen.",
+        "For the tadka, heat the oil and crackle curry leaves and sliced garlic until golden.",
+        "Pour the tadka over the dal and cover for 2 minutes so the aroma settles in.",
+        "Add the chopped tomato and simmer 3 minutes."
+      ],
+      "nutrition_per_serving": {
+        "calories": 235,
+        "protein_g": 11,
+        "carbs_g": 32,
+        "fat_g": 9,
+        "fibre_g": 5
+      },
+      "tags": [
+        "high-protein",
+        "vegetarian",
+        "gluten-free",
+        "soft-texture",
+        "easy-to-digest",
+        "low-sodium"
+      ],
+      "allergens": [],
+      "notes": "The everyday protein base of an Indian vegetarian plate."
+    },
+    {
+      "id": "moong-khichdi",
+      "name": "Moong Dal Khichdi",
+      "cuisine": "Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "servings": 3,
+      "key_ingredients": [
+        "moong_dal",
+        "rice",
+        "carrot",
+        "peas"
+      ],
+      "ingredients": [
+        {
+          "item": "moong_dal",
+          "qty": "120 g"
+        },
+        {
+          "item": "rice",
+          "qty": "120 g"
+        },
+        {
+          "item": "carrot",
+          "qty": "1, diced"
+        },
+        {
+          "item": "peas",
+          "qty": "50 g"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/2 tsp"
+        }
+      ],
+      "steps": [
+        "Rinse the dal and rice together until the water runs clear.",
+        "Heat the oil, add the vegetables and turmeric, and stir 2 minutes.",
+        "Add the rice, dal, salt and 900 ml water. Pressure cook for 3 whistles.",
+        "Let the pressure release on its own, then stir to a soft porridge consistency.",
+        "Serve with a spoon of curd if the patient tolerates dairy."
+      ],
+      "nutrition_per_serving": {
+        "calories": 330,
+        "protein_g": 12,
+        "carbs_g": 50,
+        "fat_g": 7,
+        "fibre_g": 6
+      },
+      "tags": [
+        "soft-texture",
+        "easy-to-digest",
+        "low-sodium",
+        "gluten-free",
+        "patient-friendly",
+        "one-pot"
+      ],
+      "allergens": [],
+      "notes": "The standard first solid meal after illness in Indian homes, and genuinely well suited to it."
+    },
+    {
+      "id": "masoor-dal-soup",
+      "name": "Masoor Dal Soup",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 2,
+      "key_ingredients": [
+        "masoor_dal",
+        "tomato",
+        "garlic"
+      ],
+      "ingredients": [
+        {
+          "item": "masoor_dal",
+          "qty": "80 g"
+        },
+        {
+          "item": "tomato",
+          "qty": "1 medium"
+        },
+        {
+          "item": "garlic",
+          "qty": "2 cloves"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tsp"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        }
+      ],
+      "steps": [
+        "Simmer the masoor dal with 700 ml water and the tomato for 20 minutes until completely soft.",
+        "Blend smooth for a soup texture, or leave rustic.",
+        "Saute the garlic in the teaspoon of oil and stir it through.",
+        "Season lightly, finish with lemon, and serve hot."
+      ],
+      "nutrition_per_serving": {
+        "calories": 175,
+        "protein_g": 10,
+        "carbs_g": 22,
+        "fat_g": 5,
+        "fibre_g": 4
+      },
+      "tags": [
+        "low-calorie",
+        "heart-friendly",
+        "high-protein",
+        "low-sodium",
+        "gluten-free",
+        "diabetic-friendly",
+        "soft-texture"
+      ],
+      "allergens": [],
+      "notes": "Very low fat and high in soluble fibre, which is why it appears in cardiac diets."
+    },
+    {
+      "id": "vegetable-pulao",
+      "name": "Vegetable Pulao",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "servings": 3,
+      "key_ingredients": [
+        "rice",
+        "carrot",
+        "peas",
+        "cauliflower",
+        "onion"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "200 g, rinsed and soaked 20 minutes"
+        },
+        {
+          "item": "carrot",
+          "qty": "1, diced"
+        },
+        {
+          "item": "peas",
+          "qty": "100 g"
+        },
+        {
+          "item": "cauliflower",
+          "qty": "150 g, small florets"
+        },
+        {
+          "item": "onion",
+          "qty": "1, sliced"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Fry the sliced onion in oil until brown and crisp. Set half aside for the top.",
+        "Add the vegetables and stir 3 minutes.",
+        "Drain the rice, add it to the pan and toast gently for 2 minutes.",
+        "Add 400 ml hot water and salt, bring to a boil, then cover and cook on low for 12 minutes.",
+        "Rest off the heat for 10 minutes before opening, then fluff with a fork."
+      ],
+      "nutrition_per_serving": {
+        "calories": 350,
+        "protein_g": 6,
+        "carbs_g": 55,
+        "fat_g": 10,
+        "fibre_g": 4
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "low-sodium",
+        "kid-friendly",
+        "one-pot"
+      ],
+      "allergens": [],
+      "notes": "The 1:2 rice-to-water ratio is for long-grain basmati; use less for shorter grains."
+    },
+    {
+      "id": "tomato-rice",
+      "name": "Tomato Rice",
+      "cuisine": "South Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "servings": 2,
+      "key_ingredients": [
+        "rice",
+        "tomato",
+        "onion"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "150 g"
+        },
+        {
+          "item": "tomato",
+          "qty": "250 g, chopped"
+        },
+        {
+          "item": "onion",
+          "qty": "1, sliced"
+        },
+        {
+          "item": "oil",
+          "qty": "1.5 tbsp"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "1 sprig"
+        }
+      ],
+      "steps": [
+        "Cook the rice and spread it on a plate to cool so the grains stay separate.",
+        "Heat the oil, crackle curry leaves, then cook the onion for 4 minutes.",
+        "Add the tomato and cook 10 minutes until it collapses into a thick masala.",
+        "Fold the cooled rice through the masala and heat gently for 2 minutes."
+      ],
+      "nutrition_per_serving": {
+        "calories": 390,
+        "protein_g": 7,
+        "carbs_g": 62,
+        "fat_g": 12,
+        "fibre_g": 3
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "quick",
+        "one-pot"
+      ],
+      "allergens": [],
+      "notes": "Cooking the tomato down properly is the whole difference between this and plain rice."
+    },
+    {
+      "id": "cucumber-tomato-salad",
+      "name": "Cucumber Tomato Salad",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 10,
+      "servings": 2,
+      "key_ingredients": [
+        "cucumber",
+        "tomato",
+        "onion",
+        "lemon"
+      ],
+      "ingredients": [
+        {
+          "item": "cucumber",
+          "qty": "200 g, diced"
+        },
+        {
+          "item": "tomato",
+          "qty": "150 g, diced"
+        },
+        {
+          "item": "onion",
+          "qty": "1/2 small, sliced"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Dice everything to a similar size so each bite is balanced.",
+        "Toss with lemon juice and a light pinch of salt just before serving.",
+        "Add coriander and a crack of pepper."
+      ],
+      "nutrition_per_serving": {
+        "calories": 45,
+        "protein_g": 2,
+        "carbs_g": 8,
+        "fat_g": 0.4,
+        "fibre_g": 2
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "low-calorie",
+        "diabetic-friendly",
+        "low-sodium",
+        "no-cook",
+        "weight-loss"
+      ],
+      "allergens": [],
+      "notes": "Salting early draws out water and makes the bowl soupy."
+    },
+    {
+      "id": "moong-sprout-chaat",
+      "name": "Moong Sprout Chaat",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "servings": 2,
+      "key_ingredients": [
+        "moong_dal",
+        "onion",
+        "tomato",
+        "lemon"
+      ],
+      "ingredients": [
+        {
+          "item": "moong_dal",
+          "qty": "100 g, sprouted over 2 days"
+        },
+        {
+          "item": "onion",
+          "qty": "1/2, finely chopped"
+        },
+        {
+          "item": "tomato",
+          "qty": "1, finely chopped"
+        },
+        {
+          "item": "lemon",
+          "qty": "1"
+        },
+        {
+          "item": "coriander",
+          "qty": "3 tbsp"
+        },
+        {
+          "item": "green_chilli",
+          "qty": "1, minced"
+        }
+      ],
+      "steps": [
+        "Soak the moong overnight, drain, and leave in a covered cloth for 24 to 36 hours until sprouted.",
+        "Steam the sprouts for 5 minutes if you want them easier to digest, or use raw.",
+        "Toss with onion, tomato, chilli, lemon and coriander.",
+        "Season and eat immediately."
+      ],
+      "nutrition_per_serving": {
+        "calories": 180,
+        "protein_g": 9,
+        "carbs_g": 25,
+        "fat_g": 3,
+        "fibre_g": 8
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "high-fibre",
+        "low-calorie",
+        "diabetic-friendly",
+        "no-cook"
+      ],
+      "allergens": [],
+      "notes": "Sprouting cuts phytic acid and raises available vitamin C."
+    },
+    {
+      "id": "soya-chunk-curry",
+      "name": "Soya Chunk Curry",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "servings": 2,
+      "key_ingredients": [
+        "soya_chunk",
+        "onion",
+        "tomato",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "soya_chunk",
+          "qty": "80 g dry"
+        },
+        {
+          "item": "onion",
+          "qty": "1 large"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 medium"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "curd",
+          "qty": "3 tbsp"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Boil the soya chunks in salted water for 5 minutes, then squeeze them hard. Repeat once to remove the beany taste.",
+        "Fry the onion, ginger and tomato into a thick masala, about 12 minutes.",
+        "Whisk the curd and stir it in off the heat to stop it splitting.",
+        "Add the squeezed chunks and 200 ml water, then simmer 12 minutes so they absorb the gravy."
+      ],
+      "nutrition_per_serving": {
+        "calories": 280,
+        "protein_g": 23,
+        "carbs_g": 22,
+        "fat_g": 15,
+        "fibre_g": 8
+      },
+      "tags": [
+        "high-protein",
+        "gym-bulk",
+        "vegan",
+        "gluten-free",
+        "budget"
+      ],
+      "allergens": [
+        "milk",
+        "soy"
+      ],
+      "notes": "About 52 g protein per 100 g dry, the cheapest dense vegetarian protein in India."
+    },
+    {
+      "id": "paneer-bhurji",
+      "name": "Paneer Bhurji",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 2,
+      "key_ingredients": [
+        "paneer",
+        "onion",
+        "tomato",
+        "green_chilli"
+      ],
+      "ingredients": [
+        {
+          "item": "paneer",
+          "qty": "200 g, crumbled"
+        },
+        {
+          "item": "onion",
+          "qty": "1, chopped"
+        },
+        {
+          "item": "tomato",
+          "qty": "1, chopped"
+        },
+        {
+          "item": "green_chilli",
+          "qty": "1"
+        },
+        {
+          "item": "oil",
+          "qty": "1.5 tbsp"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Heat the oil and cook the onion with the chilli for 4 minutes.",
+        "Add the tomato and cook 4 minutes until soft.",
+        "Add the crumbled paneer and stir for only 3 minutes; overcooking makes it rubbery.",
+        "Season, add coriander, and serve with roti."
+      ],
+      "nutrition_per_serving": {
+        "calories": 365,
+        "protein_g": 21,
+        "carbs_g": 10,
+        "fat_g": 28,
+        "fibre_g": 2
+      },
+      "tags": [
+        "high-protein",
+        "low-carb",
+        "gluten-free",
+        "gym-bulk",
+        "quick"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "High in saturated fat, so portion it rather than eating it daily on a cutting phase."
+    },
+    {
+      "id": "egg-bhurji",
+      "name": "Egg Bhurji",
+      "cuisine": "Indian",
+      "diet": "eggetarian",
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "servings": 2,
+      "key_ingredients": [
+        "egg",
+        "onion",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "egg",
+          "qty": "4"
+        },
+        {
+          "item": "onion",
+          "qty": "1, chopped"
+        },
+        {
+          "item": "tomato",
+          "qty": "1, chopped"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Cook the onion in oil for 4 minutes, then the tomato for 3.",
+        "Beat the eggs with salt and pour in.",
+        "Stir slowly over low heat so the curds stay soft, about 3 minutes.",
+        "Take it off the heat while still slightly glossy."
+      ],
+      "nutrition_per_serving": {
+        "calories": 210,
+        "protein_g": 14,
+        "carbs_g": 5,
+        "fat_g": 16,
+        "fibre_g": 1
+      },
+      "tags": [
+        "high-protein",
+        "low-carb",
+        "gluten-free",
+        "quick",
+        "gym-bulk",
+        "budget"
+      ],
+      "allergens": [
+        "egg"
+      ],
+      "notes": "Four eggs gives roughly 25 g of complete protein for two people."
+    },
+    {
+      "id": "masala-omelette",
+      "name": "Masala Omelette",
+      "cuisine": "Indian",
+      "difficulty": "easy",
+      "diet": "eggetarian",
+      "time_minutes": 10,
+      "servings": 1,
+      "key_ingredients": [
+        "egg",
+        "onion",
+        "tomato",
+        "green_chilli"
+      ],
+      "ingredients": [
+        {
+          "item": "egg",
+          "qty": "2"
+        },
+        {
+          "item": "onion",
+          "qty": "2 tbsp, chopped"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 tbsp, chopped"
+        },
+        {
+          "item": "green_chilli",
+          "qty": "1/2"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tsp"
+        }
+      ],
+      "steps": [
+        "Beat the eggs with salt and the chopped vegetables.",
+        "Heat a non-stick pan until a drop of water skitters, then add the oil.",
+        "Pour in the egg and pull the set edges towards the centre.",
+        "Fold when barely set and slide onto a plate."
+      ],
+      "nutrition_per_serving": {
+        "calories": 200,
+        "protein_g": 14,
+        "carbs_g": 3,
+        "fat_g": 15,
+        "fibre_g": 1
+      },
+      "tags": [
+        "high-protein",
+        "low-carb",
+        "gluten-free",
+        "quick",
+        "breakfast"
+      ],
+      "allergens": [
+        "egg"
+      ],
+      "notes": "Ten minutes from fridge to plate; the fastest protein in this set."
+    },
+    {
+      "id": "chicken-curry",
+      "name": "Home Chicken Curry",
+      "cuisine": "Indian",
+      "diet": "non-vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 45,
+      "servings": 3,
+      "key_ingredients": [
+        "chicken",
+        "onion",
+        "tomato",
+        "ginger",
+        "garlic",
+        "curd"
+      ],
+      "ingredients": [
+        {
+          "item": "chicken",
+          "qty": "500 g, bone-in or boneless"
+        },
+        {
+          "item": "onion",
+          "qty": "2 large"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 medium"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "garlic",
+          "qty": "5 cloves"
+        },
+        {
+          "item": "curd",
+          "qty": "100 g"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Marinate the chicken in curd, ginger, garlic and salt for at least 30 minutes.",
+        "Fry the onions until deep golden, about 12 minutes, then add the tomato and cook to a paste.",
+        "Add the chicken with the marinade and cook on high for 5 minutes to seal it.",
+        "Cover and simmer 20 minutes, stirring twice, until the chicken is tender at 74 C internal.",
+        "Rest 5 minutes before serving."
+      ],
+      "nutrition_per_serving": {
+        "calories": 380,
+        "protein_g": 46,
+        "carbs_g": 10,
+        "fat_g": 24,
+        "fibre_g": 2
+      },
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "low-carb"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Yoghurt tenderises and keeps the meat moist; skip it for a dairy-free version."
+    },
+    {
+      "id": "tandoori-chicken",
+      "name": "Tandoori Chicken (oven)",
+      "cuisine": "Indian",
+      "diet": "non-vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 40,
+      "servings": 2,
+      "key_ingredients": [
+        "chicken",
+        "curd",
+        "lemon",
+        "ginger",
+        "garlic"
+      ],
+      "ingredients": [
+        {
+          "item": "chicken",
+          "qty": "500 g, skinless"
+        },
+        {
+          "item": "curd",
+          "qty": "100 g, hung or thick"
+        },
+        {
+          "item": "lemon",
+          "qty": "1"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "garlic",
+          "qty": "4 cloves"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "Slash the chicken pieces so the marinade reaches inside.",
+        "Mix the curd, lemon, ginger, garlic and spices and coat the chicken. Marinate 4 hours or overnight.",
+        "Heat the oven to 220 C and place the pieces on a rack over a tray.",
+        "Roast 20 minutes, turn once, and brush with oil at the halfway point.",
+        "Rest 5 minutes; the juices should run clear."
+      ],
+      "nutrition_per_serving": {
+        "calories": 520,
+        "protein_g": 65,
+        "carbs_g": 7,
+        "fat_g": 24,
+        "fibre_g": 1
+      },
+      "tags": [
+        "high-protein",
+        "gym-bulk",
+        "low-carb",
+        "gluten-free"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "The highest protein-per-serving dish in this set; a rack keeps the underside from steaming."
+    },
+    {
+      "id": "chicken-soup",
+      "name": "Clear Chicken Soup",
+      "cuisine": "Indian",
+      "diet": "non-vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "servings": 3,
+      "key_ingredients": [
+        "chicken",
+        "carrot",
+        "onion",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "chicken",
+          "qty": "300 g, boneless"
+        },
+        {
+          "item": "carrot",
+          "qty": "1, diced"
+        },
+        {
+          "item": "onion",
+          "qty": "1, diced"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 inch"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Simmer the chicken with ginger and onion in 1 litre of water for 25 minutes, skimming the foam.",
+        "Remove the chicken, shred it, and return it to the broth.",
+        "Add the carrot and cook 5 minutes so it stays firm.",
+        "Season lightly and finish with coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 200,
+        "protein_g": 32,
+        "carbs_g": 8,
+        "fat_g": 7,
+        "fibre_g": 2
+      },
+      "tags": [
+        "high-protein",
+        "low-calorie",
+        "soft-texture",
+        "low-sodium",
+        "patient-friendly",
+        "gluten-free",
+        "no-oil"
+      ],
+      "allergens": [],
+      "notes": "No oil at all. Suitable for convalescence, provided the patient's clinician has cleared protein intake."
+    },
+    {
+      "id": "fish-curry",
+      "name": "Coastal Fish Curry",
+      "cuisine": "Indian coastal",
+      "diet": "non-vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "servings": 3,
+      "key_ingredients": [
+        "fish",
+        "coconut",
+        "tomato",
+        "onion",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "fish",
+          "qty": "500 g, cut into steaks"
+        },
+        {
+          "item": "coconut",
+          "qty": "50 g, grated"
+        },
+        {
+          "item": "tomato",
+          "qty": "1 medium"
+        },
+        {
+          "item": "onion",
+          "qty": "1 medium"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        }
+      ],
+      "steps": [
+        "Grind the coconut with a little warm water into a thick paste.",
+        "Fry the onion and ginger in oil, then add the tomato and cook down.",
+        "Add 300 ml water and the coconut paste and simmer 8 minutes to make the base.",
+        "Slide in the fish and cook gently for 8 to 10 minutes. Do not stir, or it breaks.",
+        "Finish with lemon off the heat."
+      ],
+      "nutrition_per_serving": {
+        "calories": 350,
+        "protein_g": 34,
+        "carbs_g": 10,
+        "fat_g": 20,
+        "fibre_g": 3
+      },
+      "tags": [
+        "high-protein",
+        "omega-3",
+        "gluten-free",
+        "heart-friendly",
+        "low-carb"
+      ],
+      "allergens": [
+        "fish",
+        "coconut"
+      ],
+      "notes": "Freshwater fish give less omega-3 than marine fish such as mackerel or sardine."
+    },
+    {
+      "id": "prawn-masala",
+      "name": "Prawn Masala",
+      "cuisine": "Indian coastal",
+      "diet": "non-vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "servings": 2,
+      "key_ingredients": [
+        "prawn",
+        "onion",
+        "tomato",
+        "garlic"
+      ],
+      "ingredients": [
+        {
+          "item": "prawn",
+          "qty": "300 g, cleaned"
+        },
+        {
+          "item": "onion",
+          "qty": "1 large"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 medium"
+        },
+        {
+          "item": "garlic",
+          "qty": "4 cloves"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        }
+      ],
+      "steps": [
+        "Marinate the prawns in lemon and salt for 10 minutes.",
+        "Fry the onion and garlic until golden, then add the tomato and cook to a paste.",
+        "Add the prawns and cook on high for 4 minutes only, until they curl and turn opaque.",
+        "Any longer and they turn rubbery. Finish with coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 300,
+        "protein_g": 36,
+        "carbs_g": 12,
+        "fat_g": 15,
+        "fibre_g": 2
+      },
+      "tags": [
+        "high-protein",
+        "low-carb",
+        "gluten-free",
+        "quick"
+      ],
+      "allergens": [
+        "crustacean"
+      ],
+      "notes": "Prawns cook in minutes, so prepare everything else first."
+    },
+    {
+      "id": "mutton-keema",
+      "name": "Mutton Keema",
+      "cuisine": "Indian",
+      "diet": "non-vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 45,
+      "servings": 3,
+      "key_ingredients": [
+        "mutton",
+        "peas",
+        "onion",
+        "tomato",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "mutton",
+          "qty": "500 g, minced"
+        },
+        {
+          "item": "peas",
+          "qty": "100 g"
+        },
+        {
+          "item": "onion",
+          "qty": "2 large"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 medium"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Brown the mince in a dry pan first and pour off the fat that renders out.",
+        "In a second pan, fry the onion, ginger and tomato into a dark masala.",
+        "Add the mince and cook 20 minutes with 200 ml water until tender.",
+        "Add the peas for the last 6 minutes.",
+        "Cook until the fat separates at the edges, which is the sign it is done."
+      ],
+      "nutrition_per_serving": {
+        "calories": 630,
+        "protein_g": 42,
+        "carbs_g": 12,
+        "fat_g": 45,
+        "fibre_g": 3
+      },
+      "tags": [
+        "high-protein",
+        "low-carb",
+        "gluten-free"
+      ],
+      "allergens": [],
+      "notes": "High in saturated fat; not a heart-friendly dish despite the protein."
+    },
+    {
+      "id": "oats-upma",
+      "name": "Oats Upma",
+      "cuisine": "Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 2,
+      "key_ingredients": [
+        "oats",
+        "carrot",
+        "peas",
+        "onion"
+      ],
+      "ingredients": [
+        {
+          "item": "oats",
+          "qty": "80 g, dry roasted"
+        },
+        {
+          "item": "carrot",
+          "qty": "1, diced"
+        },
+        {
+          "item": "peas",
+          "qty": "50 g"
+        },
+        {
+          "item": "onion",
+          "qty": "1, chopped"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        }
+      ],
+      "steps": [
+        "Dry roast the oats for 3 minutes until they smell nutty, which stops them going gluey.",
+        "Saute the onion in oil for 3 minutes, add the vegetables and stir 3 minutes.",
+        "Add 250 ml hot water and salt, bring to a boil.",
+        "Stir in the oats and cook 3 minutes until the water is absorbed.",
+        "Finish with lemon and coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 250,
+        "protein_g": 8,
+        "carbs_g": 35,
+        "fat_g": 11,
+        "fibre_g": 8
+      },
+      "tags": [
+        "high-fibre",
+        "heart-friendly",
+        "diabetic-friendly",
+        "vegetarian",
+        "low-sodium",
+        "cholesterol-lowering"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "notes": "The beta-glucan fibre is the reason oats appear in cholesterol-lowering advice."
+    },
+    {
+      "id": "chana-chilla",
+      "name": "Chana Dal Chilla",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 2,
+      "key_ingredients": [
+        "chickpea",
+        "onion",
+        "green_chilli",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "chickpea",
+          "qty": "120 g dry, soaked 6 hours"
+        },
+        {
+          "item": "onion",
+          "qty": "1/2, chopped"
+        },
+        {
+          "item": "green_chilli",
+          "qty": "1"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tsp"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tbsp"
+        }
+      ],
+      "steps": [
+        "Grind the soaked chickpeas with ginger and a little water into a thick batter, like dosa batter.",
+        "Stir in the onion, chilli and salt.",
+        "Spread a ladle on a hot greased tawa and drizzle a little oil around the edge.",
+        "Flip when the base releases, and cook 1 minute more."
+      ],
+      "nutrition_per_serving": {
+        "calories": 290,
+        "protein_g": 12,
+        "carbs_g": 34,
+        "fat_g": 10,
+        "fibre_g": 8
+      },
+      "tags": [
+        "high-protein",
+        "vegan",
+        "gluten-free",
+        "diabetic-friendly",
+        "high-fibre",
+        "budget"
+      ],
+      "allergens": [],
+      "notes": "Gluten-free and higher protein than a wheat paratha, with no fermentation needed."
+    },
+    {
+      "id": "fruit-chaat",
+      "name": "Fruit Chaat",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 10,
+      "servings": 2,
+      "key_ingredients": [
+        "apple",
+        "banana",
+        "papaya",
+        "guava",
+        "strawberry",
+        "lemon"
+      ],
+      "ingredients": [
+        {
+          "item": "apple",
+          "qty": "150 g, diced"
+        },
+        {
+          "item": "banana",
+          "qty": "1, sliced"
+        },
+        {
+          "item": "papaya",
+          "qty": "150 g, cubed"
+        },
+        {
+          "item": "guava",
+          "qty": "100 g, diced"
+        },
+        {
+          "item": "strawberry",
+          "qty": "100 g, halved"
+        },
+        {
+          "item": "lemon",
+          "qty": "1"
+        },
+        {
+          "item": "mint",
+          "qty": "1 tbsp, chopped"
+        }
+      ],
+      "steps": [
+        "Cut the fruit into even, bite-sized pieces.",
+        "Toss with lemon juice first, which slows browning of the apple and banana.",
+        "Add the mint and a light dusting of chaat masala if you like.",
+        "Serve within the hour."
+      ],
+      "nutrition_per_serving": {
+        "calories": 155,
+        "protein_g": 2,
+        "carbs_g": 38,
+        "fat_g": 1,
+        "fibre_g": 6
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "high-fibre",
+        "low-sodium",
+        "no-cook",
+        "low-calorie",
+        "heart-friendly"
+      ],
+      "allergens": [],
+      "notes": "Whole fruit rather than juice keeps the fibre and blunts the blood-sugar spike."
+    },
+    {
+      "id": "mango-lassi",
+      "name": "Mango Lassi",
+      "cuisine": "Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 10,
+      "servings": 2,
+      "key_ingredients": [
+        "mango",
+        "curd"
+      ],
+      "ingredients": [
+        {
+          "item": "mango",
+          "qty": "150 g, ripe"
+        },
+        {
+          "item": "curd",
+          "qty": "200 g"
+        },
+        {
+          "item": "milk",
+          "qty": "50 ml"
+        }
+      ],
+      "steps": [
+        "Blend the mango, curd and milk until smooth.",
+        "Taste before adding any sugar; ripe Alphonso needs none.",
+        "Chill 30 minutes and serve."
+      ],
+      "nutrition_per_serving": {
+        "calories": 110,
+        "protein_g": 4,
+        "carbs_g": 17,
+        "fat_g": 4,
+        "fibre_g": 1
+      },
+      "tags": [
+        "vegetarian",
+        "gluten-free",
+        "probiotic",
+        "no-cook",
+        "soft-texture"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Skip the sugar and it stays a reasonable dessert for most people."
+    },
+    {
+      "id": "banana-oat-smoothie",
+      "name": "Banana Oat Smoothie",
+      "cuisine": "Global",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 5,
+      "servings": 1,
+      "key_ingredients": [
+        "banana",
+        "oats",
+        "milk",
+        "peanut"
+      ],
+      "ingredients": [
+        {
+          "item": "banana",
+          "qty": "1"
+        },
+        {
+          "item": "oats",
+          "qty": "30 g"
+        },
+        {
+          "item": "milk",
+          "qty": "200 ml"
+        },
+        {
+          "item": "peanut",
+          "qty": "10 g"
+        }
+      ],
+      "steps": [
+        "Blend everything on high for 45 seconds.",
+        "Let it stand 3 minutes so the oats hydrate and thicken it.",
+        "Drink cold, or add ice while blending."
+      ],
+      "nutrition_per_serving": {
+        "calories": 385,
+        "protein_g": 14,
+        "carbs_g": 55,
+        "fat_g": 12,
+        "fibre_g": 6
+      },
+      "tags": [
+        "high-protein",
+        "gym-bulk",
+        "breakfast",
+        "vegetarian",
+        "quick",
+        "high-fibre"
+      ],
+      "allergens": [
+        "milk",
+        "peanut"
+      ],
+      "notes": "An easy way to add 400 clean calories in a bulk phase without a heavy meal."
+    },
+    {
+      "id": "peanut-chutney",
+      "name": "Peanut Chutney",
+      "cuisine": "South Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 10,
+      "servings": 4,
+      "key_ingredients": [
+        "peanut",
+        "garlic",
+        "green_chilli",
+        "lemon"
+      ],
+      "ingredients": [
+        {
+          "item": "peanut",
+          "qty": "100 g, roasted"
+        },
+        {
+          "item": "garlic",
+          "qty": "3 cloves"
+        },
+        {
+          "item": "green_chilli",
+          "qty": "2"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tsp"
+        }
+      ],
+      "steps": [
+        "Roast the peanuts until they smell warm and nutty, then rub off the skins.",
+        "Grind with garlic, chilli, salt and a splash of water to a coarse paste.",
+        "Temper a teaspoon of oil and pour it over, then finish with lemon."
+      ],
+      "nutrition_per_serving": {
+        "calories": 150,
+        "protein_g": 6,
+        "carbs_g": 5,
+        "fat_g": 12,
+        "fibre_g": 2
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "high-protein",
+        "low-sodium",
+        "no-cook"
+      ],
+      "allergens": [
+        "peanut"
+      ],
+      "notes": "Check peanuts for mustiness before use; damp storage risks aflatoxin."
+    },
+    {
+      "id": "tomato-shorba",
+      "name": "Tomato Shorba",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 2,
+      "key_ingredients": [
+        "tomato",
+        "garlic",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "tomato",
+          "qty": "500 g, halved"
+        },
+        {
+          "item": "garlic",
+          "qty": "3 cloves"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tsp"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tsp"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Roast the tomato halves cut side up at 200 C for 20 minutes, or char them in a pan.",
+        "Blend with garlic and ginger, then sieve for a smooth soup.",
+        "Simmer 5 minutes with 200 ml water and season.",
+        "Swirl a few drops of oil on top and add coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 75,
+        "protein_g": 2,
+        "carbs_g": 10,
+        "fat_g": 4,
+        "fibre_g": 3
+      },
+      "tags": [
+        "low-calorie",
+        "vegan",
+        "gluten-free",
+        "low-sodium",
+        "weight-loss",
+        "diabetic-friendly",
+        "soft-texture"
+      ],
+      "allergens": [],
+      "notes": "Roasting concentrates the sugars, so it tastes rich without any fat."
+    },
+    {
+      "id": "cabbage-stir-fry",
+      "name": "Cabbage Peas Stir Fry",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 2,
+      "key_ingredients": [
+        "cabbage",
+        "peas",
+        "onion"
+      ],
+      "ingredients": [
+        {
+          "item": "cabbage",
+          "qty": "400 g, shredded"
+        },
+        {
+          "item": "peas",
+          "qty": "50 g"
+        },
+        {
+          "item": "onion",
+          "qty": "1, sliced"
+        },
+        {
+          "item": "oil",
+          "qty": "1.5 tbsp"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/4 tsp"
+        }
+      ],
+      "steps": [
+        "Heat the oil over high heat until it shimmers.",
+        "Add the onion and stir 2 minutes, then the peas.",
+        "Add the cabbage and stir constantly for 5 minutes; it should stay crisp.",
+        "Season at the very end so it does not release water."
+      ],
+      "nutrition_per_serving": {
+        "calories": 150,
+        "protein_g": 4,
+        "carbs_g": 14,
+        "fat_g": 10,
+        "fibre_g": 5
+      },
+      "tags": [
+        "vegan",
+        "low-calorie",
+        "gluten-free",
+        "high-fibre",
+        "quick",
+        "weight-loss"
+      ],
+      "allergens": [],
+      "notes": "High heat and constant motion are what keep cabbage from turning sulphurous."
+    },
+    {
+      "id": "broccoli-almond-stir-fry",
+      "name": "Broccoli Almond Stir Fry",
+      "cuisine": "Global",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 2,
+      "key_ingredients": [
+        "broccoli",
+        "almond",
+        "garlic"
+      ],
+      "ingredients": [
+        {
+          "item": "broccoli",
+          "qty": "350 g, florets"
+        },
+        {
+          "item": "almond",
+          "qty": "20 g, sliced"
+        },
+        {
+          "item": "garlic",
+          "qty": "3 cloves, sliced"
+        },
+        {
+          "item": "oil",
+          "qty": "1.5 tbsp"
+        },
+        {
+          "item": "lemon",
+          "qty": "1/2"
+        }
+      ],
+      "steps": [
+        "Blanch the broccoli for 90 seconds in salted boiling water and drain well.",
+        "Toast the almond slices in a dry pan until fragrant and set aside.",
+        "Fry the garlic in oil for 30 seconds, add the broccoli and toss 3 minutes.",
+        "Finish with the almonds, lemon and pepper."
+      ],
+      "nutrition_per_serving": {
+        "calories": 210,
+        "protein_g": 8,
+        "carbs_g": 13,
+        "fat_g": 16,
+        "fibre_g": 6
+      },
+      "tags": [
+        "vegan",
+        "low-carb",
+        "heart-friendly",
+        "gluten-free",
+        "high-fibre"
+      ],
+      "allergens": [
+        "tree nut"
+      ],
+      "notes": "Blanching first keeps it bright green and cuts the cooking time in the pan."
+    },
+    {
+      "id": "mushroom-matar-masala",
+      "name": "Mushroom Matar Masala",
+      "cuisine": "North Indian",
+      "diet": "vegan",
+      "difficulty": "medium",
+      "time_minutes": 30,
+      "servings": 2,
+      "key_ingredients": [
+        "mushroom",
+        "peas",
+        "onion",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "mushroom",
+          "qty": "300 g, quartered"
+        },
+        {
+          "item": "peas",
+          "qty": "150 g"
+        },
+        {
+          "item": "onion",
+          "qty": "1 large"
+        },
+        {
+          "item": "tomato",
+          "qty": "2 medium"
+        },
+        {
+          "item": "oil",
+          "qty": "2 tbsp"
+        }
+      ],
+      "steps": [
+        "Dry-fry the mushrooms first until their water evaporates and they brown. This is the step most people skip.",
+        "Remove them and fry the onion in oil for 6 minutes.",
+        "Add the tomato and cook 8 minutes to a thick masala.",
+        "Return the mushrooms, add the peas and 100 ml water, and simmer 6 minutes."
+      ],
+      "nutrition_per_serving": {
+        "calories": 245,
+        "protein_g": 10,
+        "carbs_g": 20,
+        "fat_g": 15,
+        "fibre_g": 8
+      },
+      "tags": [
+        "vegan",
+        "high-protein",
+        "gluten-free",
+        "low-calorie",
+        "high-fibre"
+      ],
+      "allergens": [],
+      "notes": "Wipe mushrooms rather than washing them; they absorb water like a sponge."
+    },
+    {
+      "id": "curd-rice",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "servings": 2,
+      "key_ingredients": [
+        "rice",
+        "curd",
+        "ginger",
+        "curry_leaves"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "100 g, cooked soft"
+        },
+        {
+          "item": "curd",
+          "qty": "200 g"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tsp, grated"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "1 sprig"
+        },
+        {
+          "item": "oil",
+          "qty": "1 tsp"
+        }
+      ],
+      "steps": [
+        "Mash the warm cooked rice slightly, then let it cool to room temperature.",
+        "Fold in the curd and salt; add a splash of milk if it is too thick.",
+        "Temper curry leaves and ginger in the teaspoon of oil and pour over.",
+        "Serve at room temperature, not chilled."
+      ],
+      "nutrition_per_serving": {
+        "calories": 270,
+        "protein_g": 6,
+        "carbs_g": 45,
+        "fat_g": 6,
+        "fibre_g": 1
+      },
+      "tags": [
+        "vegetarian",
+        "gluten-free",
+        "soft-texture",
+        "probiotic",
+        "low-sodium",
+        "easy-to-digest",
+        "patient-friendly"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Cooling the rice before adding curd keeps the cultures alive and the texture right."
+    },
+    {
+      "id": "lemon-rice",
+      "name": "Lemon Rice",
+      "cuisine": "South Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 2,
+      "key_ingredients": [
+        "rice",
+        "lemon",
+        "peanut",
+        "curry_leaves"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "150 g, cooked"
+        },
+        {
+          "item": "lemon",
+          "qty": "1"
+        },
+        {
+          "item": "peanut",
+          "qty": "15 g"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "1 sprig"
+        },
+        {
+          "item": "oil",
+          "qty": "1.5 tbsp"
+        },
+        {
+          "item": "turmeric",
+          "qty": "1/4 tsp"
+        }
+      ],
+      "steps": [
+        "Spread the cooked rice on a plate to cool completely.",
+        "Heat the oil, fry the peanuts, then the curry leaves and turmeric for 30 seconds.",
+        "Pour over the rice with salt and toss gently.",
+        "Add the lemon juice only after the rice has cooled, or it turns bitter."
+      ],
+      "nutrition_per_serving": {
+        "calories": 415,
+        "protein_g": 7,
+        "carbs_g": 62,
+        "fat_g": 14,
+        "fibre_g": 2
+      },
+      "tags": [
+        "vegan",
+        "gluten-free",
+        "quick",
+        "one-pot"
+      ],
+      "allergens": [
+        "peanut"
+      ],
+      "notes": "A good way to use up leftover rice, provided it was refrigerated promptly."
+    },
+    {
+      "id": "carrot-beet-salad",
+      "name": "Carrot Beet Salad",
+      "cuisine": "Indian",
+      "diet": "vegan",
+      "difficulty": "easy",
+      "time_minutes": 10,
+      "servings": 2,
+      "key_ingredients": [
+        "carrot",
+        "beetroot",
+        "lemon"
+      ],
+      "ingredients": [
+        {
+          "item": "carrot",
+          "qty": "200 g, grated"
+        },
+        {
+          "item": "beetroot",
+          "qty": "150 g, grated"
+        },
+        {
+          "item": "lemon",
+          "qty": "1"
+        },
+        {
+          "item": "coriander",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "peanut",
+          "qty": "10 g, crushed"
+        }
+      ],
+      "steps": [
+        "Grate the carrot and beet coarsely; wear gloves for the beet if you mind pink hands.",
+        "Toss with lemon juice and a pinch of salt.",
+        "Top with coriander and crushed peanuts just before serving."
+      ],
+      "nutrition_per_serving": {
+        "calories": 110,
+        "protein_g": 3,
+        "carbs_g": 17,
+        "fat_g": 3,
+        "fibre_g": 5
+      },
+      "tags": [
+        "vegan",
+        "low-calorie",
+        "high-fibre",
+        "gluten-free",
+        "no-cook",
+        "diabetic-friendly"
+      ],
+      "allergens": [
+        "peanut"
+      ],
+      "notes": "Beet turns urine and stool pink, which is harmless but worth knowing."
+    },
+    {
+      "id": "chicken-biryani",
+      "name": "Chicken Biryani (dum style)",
+      "cuisine": "Hyderabadi",
+      "diet": "non-vegetarian",
+      "difficulty": "hard",
+      "time_minutes": 70,
+      "servings": 4,
+      "key_ingredients": [
+        "chicken",
+        "rice",
+        "curd",
+        "onion",
+        "mint",
+        "ginger"
+      ],
+      "ingredients": [
+        {
+          "item": "chicken",
+          "qty": "600 g"
+        },
+        {
+          "item": "rice",
+          "qty": "300 g, soaked 30 minutes"
+        },
+        {
+          "item": "curd",
+          "qty": "150 g"
+        },
+        {
+          "item": "onion",
+          "qty": "2 large, fried crisp"
+        },
+        {
+          "item": "mint",
+          "qty": "a handful"
+        },
+        {
+          "item": "ginger",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "oil",
+          "qty": "3 tbsp"
+        }
+      ],
+      "steps": [
+        "Marinate the chicken in curd, ginger, half the fried onion and salt for 2 hours.",
+        "Boil the rice in heavily salted water with whole spices until 70 percent cooked, then drain.",
+        "Layer the marinated chicken in a heavy pot, then the rice, then mint and the remaining fried onion.",
+        "Seal the pot with dough or a tight lid and cook on the lowest heat for 25 minutes, with a tawa underneath to diffuse the heat.",
+        "Rest 10 minutes sealed, then open at the table and fold gently from the bottom."
+      ],
+      "nutrition_per_serving": {
+        "calories": 650,
+        "protein_g": 52,
+        "carbs_g": 68,
+        "fat_g": 28,
+        "fibre_g": 3
+      },
+      "tags": [
+        "high-protein",
+        "gluten-free",
+        "celebration"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "The rice must be par-cooked only; fully cooked rice turns to mush under dum."
+    },
+    {
+      "id": "aloo-jeera",
+      "name": "Aloo Jeera",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "potato"
+      ],
+      "ingredients": [
+        {
+          "item": "potato",
+          "qty": "as needed"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Boil and cube potatoes.",
+        "Heat oil, splutter cumin seeds.",
+        "Add potatoes, turmeric, chili powder, salt.",
+        "Toss on high heat 5 min, garnish with coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 180,
+        "protein_g": 3,
+        "carbs_g": 30,
+        "fat_g": 6,
+        "fibre_g": 3
+      },
+      "tags": [
+        "quick",
+        "beginner",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Dal, Curd."
+    },
+    {
+      "id": "mix-veg-curry",
+      "name": "Mixed Vegetable Curry",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 35,
+      "servings": 4,
+      "key_ingredients": [
+        "potato",
+        "carrot",
+        "peas",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "potato",
+          "qty": "as needed"
+        },
+        {
+          "item": "carrot",
+          "qty": "as needed"
+        },
+        {
+          "item": "peas",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "cauliflower",
+          "qty": "optional"
+        },
+        {
+          "item": "green_beans",
+          "qty": "optional"
+        },
+        {
+          "item": "bell_pepper",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "coriander_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "garam_masala",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Chop all vegetables to similar size.",
+        "Saute onion-tomato base with spices.",
+        "Add vegetables, a splash of water, cover and cook 15 min.",
+        "Finish with garam masala."
+      ],
+      "nutrition_per_serving": {
+        "calories": 160,
+        "protein_g": 4,
+        "carbs_g": 22,
+        "fat_g": 6,
+        "fibre_g": 5
+      },
+      "tags": [
+        "use-up-leftovers",
+        "flexible",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Rice."
+    },
+    {
+      "id": "lauki-chana-dal",
+      "name": "Lauki Chana Dal",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "servings": 3,
+      "key_ingredients": [
+        "bottle_gourd",
+        "chickpea"
+      ],
+      "ingredients": [
+        {
+          "item": "bottle_gourd",
+          "qty": "as needed"
+        },
+        {
+          "item": "chickpea",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Soak chana dal 30 min.",
+        "Pressure cook dal with lauki, turmeric, salt.",
+        "Prepare tempering with cumin seeds and add on top.",
+        "Simmer 5 min, garnish."
+      ],
+      "nutrition_per_serving": {
+        "calories": 190,
+        "protein_g": 9,
+        "carbs_g": 26,
+        "fat_g": 5,
+        "fibre_g": 6
+      },
+      "tags": [
+        "low-calorie",
+        "easy-to-digest",
+        "high-fibre"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Rice."
+    },
+    {
+      "id": "pumpkin-sabzi",
+      "name": "Kaddu ki Sabzi",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "pumpkin"
+      ],
+      "ingredients": [
+        {
+          "item": "pumpkin",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Cube pumpkin.",
+        "Temper mustard and cumin seeds in oil.",
+        "Add pumpkin, turmeric, salt, cover and cook till soft.",
+        "Mash lightly and serve."
+      ],
+      "nutrition_per_serving": {
+        "calories": 110,
+        "protein_g": 2,
+        "carbs_g": 18,
+        "fat_g": 4,
+        "fibre_g": 3
+      },
+      "tags": [
+        "quick",
+        "mildly-sweet",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Dal Rice."
+    },
+    {
+      "id": "capsicum-masala",
+      "name": "Capsicum Masala",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "bell_pepper",
+        "onion",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "bell_pepper",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "potato",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "coriander_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Slice capsicum and onion.",
+        "Saute onion till translucent, add tomato and spices.",
+        "Add capsicum, cook on high heat 5-6 min to keep crunch.",
+        "Serve immediately."
+      ],
+      "nutrition_per_serving": {
+        "calories": 130,
+        "protein_g": 2,
+        "carbs_g": 14,
+        "fat_g": 7,
+        "fibre_g": 3
+      },
+      "tags": [
+        "quick",
+        "crunchy",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Paratha."
+    },
+    {
+      "id": "cabbage-sabzi",
+      "name": "Cabbage Poriyal",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 22,
+      "servings": 3,
+      "key_ingredients": [
+        "cabbage"
+      ],
+      "ingredients": [
+        {
+          "item": "cabbage",
+          "qty": "as needed"
+        },
+        {
+          "item": "carrot",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "urad_dal",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        },
+        {
+          "item": "coconut",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Shred cabbage finely.",
+        "Temper mustard seeds, urad dal, curry leaves.",
+        "Add cabbage, turmeric, salt, cook covered 8 min.",
+        "Finish with grated coconut."
+      ],
+      "nutrition_per_serving": {
+        "calories": 120,
+        "protein_g": 3,
+        "carbs_g": 12,
+        "fat_g": 7,
+        "fibre_g": 4
+      },
+      "tags": [
+        "quick",
+        "south-indian-style",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Sambar."
+    },
+    {
+      "id": "beans-poriyal",
+      "name": "Green Beans Poriyal",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "green_beans"
+      ],
+      "ingredients": [
+        {
+          "item": "green_beans",
+          "qty": "as needed"
+        },
+        {
+          "item": "carrot",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "urad_dal",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        },
+        {
+          "item": "coconut",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Finely chop beans.",
+        "Temper mustard, urad dal, curry leaves.",
+        "Add beans, turmeric, salt, splash of water, cover and cook.",
+        "Top with coconut."
+      ],
+      "nutrition_per_serving": {
+        "calories": 110,
+        "protein_g": 3,
+        "carbs_g": 11,
+        "fat_g": 6,
+        "fibre_g": 4
+      },
+      "tags": [
+        "quick",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Sambar, Curd Rice."
+    },
+    {
+      "id": "sambar",
+      "name": "Sambar",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 40,
+      "servings": 4,
+      "key_ingredients": [
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "carrot",
+          "qty": "optional"
+        },
+        {
+          "item": "bottle_gourd",
+          "qty": "optional"
+        },
+        {
+          "item": "drumstick",
+          "qty": "optional"
+        },
+        {
+          "item": "pumpkin",
+          "qty": "optional"
+        },
+        {
+          "item": "green_beans",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "hing",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Pressure cook toor dal till soft.",
+        "Boil vegetables with tamarind water and sambar powder.",
+        "Add cooked dal, simmer 10 min.",
+        "Temper mustard seeds and curry leaves on top."
+      ],
+      "nutrition_per_serving": {
+        "calories": 150,
+        "protein_g": 8,
+        "carbs_g": 20,
+        "fat_g": 4,
+        "fibre_g": 6
+      },
+      "tags": [
+        "staple",
+        "batch-cook",
+        "low-calorie",
+        "high-fibre"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Idli, Dosa."
+    },
+    {
+      "id": "rasam",
+      "name": "Tomato Rasam",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 4,
+      "key_ingredients": [
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "garlic",
+          "qty": "optional"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "hing",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Boil tomatoes with turmeric and a little tamarind water.",
+        "Mash lightly.",
+        "Temper mustard, cumin, curry leaves, hing.",
+        "Simmer 5 min, garnish with coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 60,
+        "protein_g": 2,
+        "carbs_g": 8,
+        "fat_g": 2,
+        "fibre_g": 2
+      },
+      "tags": [
+        "comfort-food",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Papad."
+    },
+    {
+      "id": "moong-dal-tadka",
+      "name": "Moong Dal Tadka",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "moong_dal",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "moong_dal",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "garlic",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "hing",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Pressure cook moong dal with turmeric and salt.",
+        "Prepare tempering with cumin, garlic, chili.",
+        "Pour tempering over dal.",
+        "Simmer 3-4 min, garnish."
+      ],
+      "nutrition_per_serving": {
+        "calories": 170,
+        "protein_g": 10,
+        "carbs_g": 24,
+        "fat_g": 4,
+        "fibre_g": 6
+      },
+      "tags": [
+        "quick",
+        "high-protein",
+        "beginner",
+        "low-calorie",
+        "high-fibre"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Roti."
+    },
+    {
+      "id": "masoor-dal",
+      "name": "Masoor Dal",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "masoor_dal",
+        "onion",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "masoor_dal",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "garlic",
+          "qty": "optional"
+        },
+        {
+          "item": "ginger",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Pressure cook masoor dal with turmeric.",
+        "Saute onion, tomato, garlic, ginger, spices.",
+        "Mix into the cooked dal, simmer 5 min.",
+        "Garnish with coriander."
+      ],
+      "nutrition_per_serving": {
+        "calories": 180,
+        "protein_g": 11,
+        "carbs_g": 25,
+        "fat_g": 4,
+        "fibre_g": 6
+      },
+      "tags": [
+        "quick",
+        "high-protein",
+        "low-calorie",
+        "high-fibre"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Roti."
+    },
+    {
+      "id": "jeera-rice",
+      "name": "Jeera Rice",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "rice"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "as needed"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        },
+        {
+          "item": "ghee",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Wash and soak rice 15 min.",
+        "Splutter cumin seeds in ghee.",
+        "Add rice and water, cook till done.",
+        "Fluff and serve."
+      ],
+      "nutrition_per_serving": {
+        "calories": 210,
+        "protein_g": 4,
+        "carbs_g": 40,
+        "fat_g": 5,
+        "fibre_g": 1
+      },
+      "tags": [
+        "quick",
+        "beginner",
+        "side-dish"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Dal, Any Curry."
+    },
+    {
+      "id": "paneer-butter-masala",
+      "name": "Paneer Butter Masala",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 40,
+      "servings": 3,
+      "key_ingredients": [
+        "paneer",
+        "tomato",
+        "onion"
+      ],
+      "ingredients": [
+        {
+          "item": "paneer",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "as needed"
+        },
+        {
+          "item": "garam_masala",
+          "qty": "to taste"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        },
+        {
+          "item": "ghee",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Saute onion, tomato, cashew till soft, cool and blend smooth.",
+        "Cook the puree with spices till oil separates.",
+        "Add paneer cubes and a splash of cream.",
+        "Simmer 5 min, finish with butter."
+      ],
+      "nutrition_per_serving": {
+        "calories": 320,
+        "protein_g": 13,
+        "carbs_g": 14,
+        "fat_g": 24,
+        "fibre_g": 3
+      },
+      "tags": [
+        "restaurant-style",
+        "rich"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Naan, Jeera Rice."
+    },
+    {
+      "id": "kadai-paneer",
+      "name": "Kadai Paneer",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "servings": 3,
+      "key_ingredients": [
+        "paneer",
+        "bell_pepper",
+        "onion",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "paneer",
+          "qty": "as needed"
+        },
+        {
+          "item": "bell_pepper",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "coriander_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "garam_masala",
+          "qty": "to taste"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Roast and coarsely crush coriander seeds.",
+        "Saute onion, capsicum till slightly charred.",
+        "Add tomato puree and spices, cook till thick.",
+        "Add paneer, toss and serve."
+      ],
+      "nutrition_per_serving": {
+        "calories": 280,
+        "protein_g": 13,
+        "carbs_g": 12,
+        "fat_g": 20,
+        "fibre_g": 3
+      },
+      "tags": [
+        "restaurant-style"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Naan."
+    },
+    {
+      "id": "mushroom-masala",
+      "name": "Mushroom Masala",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "mushroom",
+        "onion",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "mushroom",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "bell_pepper",
+          "qty": "optional"
+        },
+        {
+          "item": "garlic",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "coriander_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "garam_masala",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Slice mushrooms.",
+        "Saute onion, tomato, garlic, spices till thick.",
+        "Add mushrooms, cook 8 min till they release and reabsorb water.",
+        "Garnish and serve."
+      ],
+      "nutrition_per_serving": {
+        "calories": 140,
+        "protein_g": 5,
+        "carbs_g": 10,
+        "fat_g": 9,
+        "fibre_g": 3
+      },
+      "tags": [
+        "quick",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Rice."
+    },
+    {
+      "id": "besan-chilla",
+      "name": "Besan Chilla",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 2,
+      "key_ingredients": [
+        "besan"
+      ],
+      "ingredients": [
+        {
+          "item": "besan",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "optional"
+        },
+        {
+          "item": "tomato",
+          "qty": "optional"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Mix besan with water to a smooth batter.",
+        "Add chopped vegetables and spices.",
+        "Pour on a hot pan like a pancake.",
+        "Cook both sides till golden."
+      ],
+      "nutrition_per_serving": {
+        "calories": 180,
+        "protein_g": 9,
+        "carbs_g": 20,
+        "fat_g": 7,
+        "fibre_g": 4
+      },
+      "tags": [
+        "quick",
+        "high-protein",
+        "breakfast",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Green Chutney, Curd."
+    },
+    {
+      "id": "poha",
+      "name": "Vegetable Poha",
+      "cuisine": "West Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 3,
+      "key_ingredients": [
+        "poha"
+      ],
+      "ingredients": [
+        {
+          "item": "poha",
+          "qty": "as needed"
+        },
+        {
+          "item": "potato",
+          "qty": "optional"
+        },
+        {
+          "item": "onion",
+          "qty": "optional"
+        },
+        {
+          "item": "peas",
+          "qty": "optional"
+        },
+        {
+          "item": "lemon",
+          "qty": "optional"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Rinse poha in a colander till soft, don't soak too long.",
+        "Temper mustard seeds, curry leaves.",
+        "Add onion, potato, peas, turmeric, cook till soft.",
+        "Add poha, toss gently, finish with lemon."
+      ],
+      "nutrition_per_serving": {
+        "calories": 210,
+        "protein_g": 4,
+        "carbs_g": 36,
+        "fat_g": 6,
+        "fibre_g": 3
+      },
+      "tags": [
+        "quick",
+        "breakfast",
+        "beginner"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As breakfast."
+    },
+    {
+      "id": "upma",
+      "name": "Rava Upma",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 3,
+      "key_ingredients": [
+        "rava"
+      ],
+      "ingredients": [
+        {
+          "item": "rava",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "optional"
+        },
+        {
+          "item": "carrot",
+          "qty": "optional"
+        },
+        {
+          "item": "peas",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "urad_dal",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Dry roast rava till aromatic, set aside.",
+        "Temper mustard seeds, urad dal, curry leaves.",
+        "Saute vegetables, add water and bring to boil.",
+        "Stir in rava, cook till it thickens."
+      ],
+      "nutrition_per_serving": {
+        "calories": 200,
+        "protein_g": 5,
+        "carbs_g": 32,
+        "fat_g": 6,
+        "fibre_g": 3
+      },
+      "tags": [
+        "quick",
+        "breakfast",
+        "beginner",
+        "low-calorie"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Coconut Chutney."
+    },
+    {
+      "id": "dosa",
+      "name": "Plain Dosa",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 500,
+      "servings": 4,
+      "key_ingredients": [
+        "rice"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "as needed"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Soak rice and urad dal separately 6-8 hrs.",
+        "Grind to a smooth batter, ferment overnight.",
+        "Spread thin on a hot tawa.",
+        "Drizzle oil, cook till crisp and golden."
+      ],
+      "nutrition_per_serving": {
+        "calories": 170,
+        "protein_g": 4,
+        "carbs_g": 30,
+        "fat_g": 4,
+        "fibre_g": 2
+      },
+      "tags": [
+        "plan-ahead",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Sambar, Coconut Chutney."
+    },
+    {
+      "id": "aloo-paratha",
+      "name": "Aloo Paratha",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 40,
+      "servings": 3,
+      "key_ingredients": [
+        "potato"
+      ],
+      "ingredients": [
+        {
+          "item": "potato",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "optional"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        },
+        {
+          "item": "ghee",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Mash boiled potatoes with spices.",
+        "Stuff the mixture into dough and roll gently.",
+        "Cook on tawa with ghee till golden spots form.",
+        "Serve hot."
+      ],
+      "nutrition_per_serving": {
+        "calories": 280,
+        "protein_g": 6,
+        "carbs_g": 40,
+        "fat_g": 11,
+        "fibre_g": 4
+      },
+      "tags": [
+        "comfort-food"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Curd, Pickle, Butter."
+    },
+    {
+      "id": "veg-fried-rice",
+      "name": "Vegetable Fried Rice",
+      "cuisine": "Indo-Chinese",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "rice",
+        "carrot",
+        "bell_pepper",
+        "cabbage"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "as needed"
+        },
+        {
+          "item": "carrot",
+          "qty": "as needed"
+        },
+        {
+          "item": "bell_pepper",
+          "qty": "as needed"
+        },
+        {
+          "item": "cabbage",
+          "qty": "as needed"
+        },
+        {
+          "item": "peas",
+          "qty": "optional"
+        },
+        {
+          "item": "spring_onion",
+          "qty": "optional"
+        },
+        {
+          "item": "garlic",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Use a day-old cold rice for best texture.",
+        "Stir fry garlic and vegetables on high heat.",
+        "Add rice, soy sauce, toss quickly.",
+        "Serve hot immediately."
+      ],
+      "nutrition_per_serving": {
+        "calories": 240,
+        "protein_g": 5,
+        "carbs_g": 42,
+        "fat_g": 6,
+        "fibre_g": 3
+      },
+      "tags": [
+        "quick",
+        "use-up-leftover-rice"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Manchurian, Chili Paneer."
+    },
+    {
+      "id": "tomato-soup",
+      "name": "Tomato Soup",
+      "cuisine": "Continental-Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "servings": 3,
+      "key_ingredients": [
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "garlic",
+          "qty": "optional"
+        },
+        {
+          "item": "carrot",
+          "qty": "optional"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        },
+        {
+          "item": "ghee",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Saute tomato, garlic, carrot briefly.",
+        "Add water, simmer 15 min till soft.",
+        "Blend smooth, strain if needed.",
+        "Season and simmer 2 min more."
+      ],
+      "nutrition_per_serving": {
+        "calories": 90,
+        "protein_g": 2,
+        "carbs_g": 12,
+        "fat_g": 4,
+        "fibre_g": 3
+      },
+      "tags": [
+        "low-calorie",
+        "comfort-food",
+        "beginner"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Bread Toast."
+    },
+    {
+      "id": "vegetable-khichdi",
+      "name": "Vegetable Khichdi",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "servings": 3,
+      "key_ingredients": [
+        "rice",
+        "moong_dal"
+      ],
+      "ingredients": [
+        {
+          "item": "rice",
+          "qty": "as needed"
+        },
+        {
+          "item": "moong_dal",
+          "qty": "as needed"
+        },
+        {
+          "item": "carrot",
+          "qty": "optional"
+        },
+        {
+          "item": "peas",
+          "qty": "optional"
+        },
+        {
+          "item": "potato",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "ghee",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Wash rice and dal together.",
+        "Saute cumin seeds, add vegetables briefly.",
+        "Add rice, dal, turmeric, water, pressure cook.",
+        "Finish with a spoon of ghee."
+      ],
+      "nutrition_per_serving": {
+        "calories": 230,
+        "protein_g": 8,
+        "carbs_g": 38,
+        "fat_g": 5,
+        "fibre_g": 4
+      },
+      "tags": [
+        "one-pot",
+        "comfort-food",
+        "beginner",
+        "easy-to-digest"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Curd, Papad, Pickle."
+    },
+    {
+      "id": "methi-aloo",
+      "name": "Methi Aloo",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 28,
+      "servings": 3,
+      "key_ingredients": [
+        "potato"
+      ],
+      "ingredients": [
+        {
+          "item": "potato",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "optional"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Wash and chop fenugreek leaves finely.",
+        "Saute cumin, onion, potato till half cooked.",
+        "Add fenugreek leaves and spices.",
+        "Cook till potato is tender, leaves wilt down."
+      ],
+      "nutrition_per_serving": {
+        "calories": 160,
+        "protein_g": 4,
+        "carbs_g": 24,
+        "fat_g": 6,
+        "fibre_g": 4
+      },
+      "tags": [
+        "slightly-bitter",
+        "iron-rich",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti."
+    },
+    {
+      "id": "carrot-beans-poriyal",
+      "name": "Carrot Beans Poriyal",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "carrot",
+        "green_beans"
+      ],
+      "ingredients": [
+        {
+          "item": "carrot",
+          "qty": "as needed"
+        },
+        {
+          "item": "green_beans",
+          "qty": "as needed"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "urad_dal",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        },
+        {
+          "item": "coconut",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Dice carrot and beans finely and evenly.",
+        "Temper mustard seeds, urad dal, curry leaves.",
+        "Add vegetables, turmeric, salt, splash of water, cover and cook.",
+        "Finish with coconut."
+      ],
+      "nutrition_per_serving": {
+        "calories": 110,
+        "protein_g": 3,
+        "carbs_g": 12,
+        "fat_g": 6,
+        "fibre_g": 4
+      },
+      "tags": [
+        "quick",
+        "kid-friendly",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Sambar."
+    },
+    {
+      "id": "radish-sabzi",
+      "name": "Mooli Sabzi",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 25,
+      "servings": 3,
+      "key_ingredients": [
+        "radish"
+      ],
+      "ingredients": [
+        {
+          "item": "radish",
+          "qty": "as needed"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "cumin_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Peel and dice radish.",
+        "Temper mustard and cumin seeds.",
+        "Add radish, turmeric, salt, cover and cook till tender.",
+        "Add chopped radish leaves if available, cook 3 more min."
+      ],
+      "nutrition_per_serving": {
+        "calories": 90,
+        "protein_g": 2,
+        "carbs_g": 12,
+        "fat_g": 4,
+        "fibre_g": 4
+      },
+      "tags": [
+        "quick",
+        "underrated",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Roti, Dal."
+    },
+    {
+      "id": "drumstick-sambar",
+      "name": "Drumstick Sambar",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 40,
+      "servings": 4,
+      "key_ingredients": [
+        "drumstick",
+        "tomato"
+      ],
+      "ingredients": [
+        {
+          "item": "drumstick",
+          "qty": "as needed"
+        },
+        {
+          "item": "tomato",
+          "qty": "as needed"
+        },
+        {
+          "item": "pumpkin",
+          "qty": "optional"
+        },
+        {
+          "item": "bottle_gourd",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "curry_leaves",
+          "qty": "to taste"
+        },
+        {
+          "item": "turmeric",
+          "qty": "to taste"
+        },
+        {
+          "item": "hing",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Pressure cook toor dal separately.",
+        "Boil drumstick pieces with tamarind water and sambar powder.",
+        "Combine with cooked dal, simmer.",
+        "Temper mustard seeds and curry leaves on top."
+      ],
+      "nutrition_per_serving": {
+        "calories": 150,
+        "protein_g": 8,
+        "carbs_g": 20,
+        "fat_g": 4,
+        "fibre_g": 6
+      },
+      "tags": [
+        "staple",
+        "batch-cook",
+        "low-calorie",
+        "high-fibre"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Idli."
+    },
+    {
+      "id": "sweet-potato-chaat",
+      "name": "Sweet Potato Chaat",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 30,
+      "servings": 2,
+      "key_ingredients": [
+        "sweet_potato"
+      ],
+      "ingredients": [
+        {
+          "item": "sweet_potato",
+          "qty": "as needed"
+        },
+        {
+          "item": "lemon",
+          "qty": "optional"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Boil sweet potato till fork-tender, cube it.",
+        "Squeeze lemon juice generously.",
+        "Sprinkle chili powder and salt.",
+        "Toss and serve."
+      ],
+      "nutrition_per_serving": {
+        "calories": 160,
+        "protein_g": 2,
+        "carbs_g": 34,
+        "fat_g": 1,
+        "fibre_g": 4
+      },
+      "tags": [
+        "snack",
+        "no-real-cooking",
+        "beginner",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As a snack."
+    },
+    {
+      "id": "apple-cinnamon-oats",
+      "name": "Apple Cinnamon Oats",
+      "cuisine": "Fusion",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 15,
+      "servings": 1,
+      "key_ingredients": [
+        "apple",
+        "oats"
+      ],
+      "ingredients": [
+        {
+          "item": "apple",
+          "qty": "as needed"
+        },
+        {
+          "item": "oats",
+          "qty": "as needed"
+        },
+        {
+          "item": "milk",
+          "qty": "optional"
+        },
+        {
+          "item": "cinnamon",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Cook oats with milk or water till soft.",
+        "Dice apple and stir in.",
+        "Add a pinch of cinnamon.",
+        "Serve warm."
+      ],
+      "nutrition_per_serving": {
+        "calories": 220,
+        "protein_g": 6,
+        "carbs_g": 40,
+        "fat_g": 4,
+        "fibre_g": 5
+      },
+      "tags": [
+        "breakfast",
+        "quick",
+        "beginner"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As breakfast."
+    },
+    {
+      "id": "banana-smoothie",
+      "name": "Banana Smoothie",
+      "cuisine": "Fusion",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 5,
+      "servings": 1,
+      "key_ingredients": [
+        "banana",
+        "milk"
+      ],
+      "ingredients": [
+        {
+          "item": "banana",
+          "qty": "as needed"
+        },
+        {
+          "item": "milk",
+          "qty": "as needed"
+        }
+      ],
+      "steps": [
+        "Chop banana.",
+        "Blend with cold milk till smooth.",
+        "Sweeten if needed.",
+        "Serve chilled."
+      ],
+      "nutrition_per_serving": {
+        "calories": 180,
+        "protein_g": 6,
+        "carbs_g": 30,
+        "fat_g": 4,
+        "fibre_g": 2
+      },
+      "tags": [
+        "no-cook",
+        "beginner",
+        "quick",
+        "low-calorie"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As breakfast."
+    },
+    {
+      "id": "papaya-salad",
+      "name": "Raw Papaya Salad",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 3,
+      "key_ingredients": [
+        "papaya"
+      ],
+      "ingredients": [
+        {
+          "item": "papaya",
+          "qty": "as needed"
+        },
+        {
+          "item": "carrot",
+          "qty": "optional"
+        },
+        {
+          "item": "lemon",
+          "qty": "optional"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Peel and grate raw papaya and carrot.",
+        "Temper mustard seeds briefly.",
+        "Toss vegetables with tempering, lemon, salt.",
+        "Serve fresh."
+      ],
+      "nutrition_per_serving": {
+        "calories": 90,
+        "protein_g": 2,
+        "carbs_g": 14,
+        "fat_g": 3,
+        "fibre_g": 4
+      },
+      "tags": [
+        "low-calorie",
+        "easy-to-digest"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As a side salad."
+    },
+    {
+      "id": "gajar-halwa",
+      "name": "Gajar Halwa",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "hard",
+      "time_minutes": 50,
+      "servings": 4,
+      "key_ingredients": [
+        "carrot",
+        "milk"
+      ],
+      "ingredients": [
+        {
+          "item": "carrot",
+          "qty": "as needed"
+        },
+        {
+          "item": "milk",
+          "qty": "as needed"
+        },
+        {
+          "item": "sugar",
+          "qty": "to taste"
+        },
+        {
+          "item": "ghee",
+          "qty": "to taste"
+        },
+        {
+          "item": "cardamom",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Grate carrots finely.",
+        "Cook carrots in milk on low heat till milk reduces, stirring often.",
+        "Add sugar and ghee, cook till thick.",
+        "Garnish with roasted cashews and cardamom."
+      ],
+      "nutrition_per_serving": {
+        "calories": 280,
+        "protein_g": 5,
+        "carbs_g": 38,
+        "fat_g": 12,
+        "fibre_g": 3
+      },
+      "tags": [
+        "dessert",
+        "time-intensive"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As dessert."
+    },
+    {
+      "id": "besan-laddu",
+      "name": "Besan Laddu",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "medium",
+      "time_minutes": 35,
+      "servings": 6,
+      "key_ingredients": [
+        "besan"
+      ],
+      "ingredients": [
+        {
+          "item": "besan",
+          "qty": "as needed"
+        },
+        {
+          "item": "sugar",
+          "qty": "to taste"
+        },
+        {
+          "item": "ghee",
+          "qty": "to taste"
+        },
+        {
+          "item": "cardamom",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Roast besan in ghee on low heat till aromatic and golden, stirring constantly.",
+        "Cool slightly, mix in powdered sugar and cardamom.",
+        "Shape into balls while warm.",
+        "Let set for an hour before serving."
+      ],
+      "nutrition_per_serving": {
+        "calories": 210,
+        "protein_g": 5,
+        "carbs_g": 22,
+        "fat_g": 12,
+        "fibre_g": 2
+      },
+      "tags": [
+        "dessert",
+        "make-ahead"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As dessert."
+    },
+    {
+      "id": "corn-chaat",
+      "name": "Corn Chaat",
+      "cuisine": "North Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 2,
+      "key_ingredients": [
+        "sweet_corn"
+      ],
+      "ingredients": [
+        {
+          "item": "sweet_corn",
+          "qty": "as needed"
+        },
+        {
+          "item": "onion",
+          "qty": "optional"
+        },
+        {
+          "item": "tomato",
+          "qty": "optional"
+        },
+        {
+          "item": "coriander",
+          "qty": "optional"
+        },
+        {
+          "item": "lemon",
+          "qty": "optional"
+        },
+        {
+          "item": "red_chili_powder",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Boil or steam corn kernels.",
+        "Mix with chopped onion, tomato.",
+        "Add lemon juice, chili powder, salt.",
+        "Toss and serve fresh."
+      ],
+      "nutrition_per_serving": {
+        "calories": 140,
+        "protein_g": 4,
+        "carbs_g": 24,
+        "fat_g": 3,
+        "fibre_g": 4
+      },
+      "tags": [
+        "snack",
+        "no-real-cooking",
+        "beginner",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: As a snack."
+    },
+    {
+      "id": "ridge-gourd-chutney",
+      "name": "Ridge Gourd Chutney",
+      "cuisine": "South Indian",
+      "diet": "vegetarian",
+      "difficulty": "easy",
+      "time_minutes": 20,
+      "servings": 3,
+      "key_ingredients": [
+        "ridge_gourd"
+      ],
+      "ingredients": [
+        {
+          "item": "ridge_gourd",
+          "qty": "as needed"
+        },
+        {
+          "item": "green_chilli",
+          "qty": "optional"
+        },
+        {
+          "item": "garlic",
+          "qty": "optional"
+        },
+        {
+          "item": "mustard_seeds",
+          "qty": "to taste"
+        },
+        {
+          "item": "urad_dal",
+          "qty": "to taste"
+        },
+        {
+          "item": "salt",
+          "qty": "to taste"
+        },
+        {
+          "item": "oil",
+          "qty": "to taste"
+        }
+      ],
+      "steps": [
+        "Peel and chop ridge gourd skin and flesh separately if using peel.",
+        "Saute till soft with green chili.",
+        "Grind with a little salt to a coarse chutney.",
+        "Temper mustard seeds and urad dal on top."
+      ],
+      "nutrition_per_serving": {
+        "calories": 80,
+        "protein_g": 2,
+        "carbs_g": 8,
+        "fat_g": 5,
+        "fibre_g": 3
+      },
+      "tags": [
+        "low-waste",
+        "uses-peel",
+        "low-calorie"
+      ],
+      "allergens": [],
+      "notes": "Imported from the Rasoi Lens prototype; quantities were not specified there, so amounts are indicative. Serve with: Rice, Dosa, Idli."
+    }
+  ]
+}

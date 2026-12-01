@@ -1,0 +1,2291 @@
+{
+  "version": "1.0.0",
+  "nutrition_source": "USDA FoodData Central (SR Legacy / Foundation Foods) and IFCT 2017 (India). Values are approximate reference figures per 100 g of the raw, edible portion. They are NOT a substitute for lab analysis or for medical/dietetic advice.",
+  "freshness_source": "Shelf-life windows and visual spoilage cues compiled from USDA/FAO post-harvest handling guidance and the FSSAI food-safety literature; they are indicative ranges for room-temperature-to-fridge domestic storage in India.",
+  "perish_classes": {
+    "leafy": {
+      "label": "Leafy greens",
+      "typical_shelf_life_days": 4,
+      "spoilage_cues": [
+        "yellowing",
+        "wilting",
+        "slimy stems",
+        "brown edges",
+        "loss of crispness"
+      ],
+      "weight_profile": {
+        "colour_drift": 0.3,
+        "wilting": 0.28,
+        "browning": 0.2,
+        "mould": 0.14,
+        "gloss": 0.08
+      }
+    },
+    "berry": {
+      "label": "Berries",
+      "typical_shelf_life_days": 3,
+      "spoilage_cues": [
+        "shrivel",
+        "mould bloom",
+        "leaking juice",
+        "dull colour"
+      ],
+      "weight_profile": {
+        "mould": 0.32,
+        "browning": 0.24,
+        "colour_drift": 0.2,
+        "wilting": 0.16,
+        "gloss": 0.08
+      }
+    },
+    "soft_fruit": {
+      "label": "Soft fruit",
+      "typical_shelf_life_days": 6,
+      "spoilage_cues": [
+        "dents and bruises",
+        "brown patches",
+        "mould at the stem",
+        "over-ripeness"
+      ],
+      "weight_profile": {
+        "browning": 0.3,
+        "mould": 0.26,
+        "colour_drift": 0.2,
+        "wilting": 0.16,
+        "gloss": 0.08
+      }
+    },
+    "hard_produce": {
+      "label": "Fruiting vegetables and hard fruit",
+      "typical_shelf_life_days": 9,
+      "spoilage_cues": [
+        "wrinkled skin",
+        "soft spots",
+        "dark lesions",
+        "mould"
+      ],
+      "weight_profile": {
+        "browning": 0.28,
+        "wilting": 0.26,
+        "mould": 0.22,
+        "colour_drift": 0.16,
+        "gloss": 0.08
+      }
+    },
+    "root": {
+      "label": "Roots and tubers",
+      "typical_shelf_life_days": 21,
+      "spoilage_cues": [
+        "sprouting",
+        "greening",
+        "shrivelling",
+        "soft rot"
+      ],
+      "weight_profile": {
+        "wilting": 0.3,
+        "browning": 0.26,
+        "colour_drift": 0.22,
+        "mould": 0.16,
+        "gloss": 0.06
+      }
+    },
+    "mushroom": {
+      "label": "Mushrooms",
+      "typical_shelf_life_days": 4,
+      "spoilage_cues": [
+        "dark gills",
+        "slimy cap",
+        "wrinkled skin",
+        "mould"
+      ],
+      "weight_profile": {
+        "browning": 0.32,
+        "gloss": 0.24,
+        "mould": 0.2,
+        "wilting": 0.16,
+        "colour_drift": 0.08
+      }
+    },
+    "dairy": {
+      "label": "Dairy",
+      "typical_shelf_life_days": 5,
+      "spoilage_cues": [
+        "pink or yellow discolouration",
+        "mould spots",
+        "whey separation",
+        "sour smell"
+      ],
+      "weight_profile": {
+        "mould": 0.34,
+        "colour_drift": 0.26,
+        "browning": 0.18,
+        "gloss": 0.14,
+        "wilting": 0.08
+      }
+    },
+    "egg": {
+      "label": "Eggs",
+      "typical_shelf_life_days": 21,
+      "spoilage_cues": [
+        "cracked shell",
+        "discolouration",
+        "off odour"
+      ],
+      "weight_profile": {
+        "colour_drift": 0.3,
+        "browning": 0.26,
+        "mould": 0.24,
+        "gloss": 0.12,
+        "wilting": 0.08
+      }
+    },
+    "poultry": {
+      "label": "Poultry",
+      "typical_shelf_life_days": 2,
+      "spoilage_cues": [
+        "grey or green tinge",
+        "stickiness",
+        "dull surface",
+        "off odour"
+      ],
+      "weight_profile": {
+        "colour_drift": 0.34,
+        "browning": 0.24,
+        "gloss": 0.18,
+        "mould": 0.14,
+        "wilting": 0.1
+      }
+    },
+    "fish": {
+      "label": "Fish and seafood",
+      "typical_shelf_life_days": 1,
+      "spoilage_cues": [
+        "dull sunken eyes",
+        "grey flesh",
+        "gaping",
+        "slimy surface",
+        "browning edges"
+      ],
+      "weight_profile": {
+        "colour_drift": 0.32,
+        "gloss": 0.26,
+        "browning": 0.2,
+        "mould": 0.12,
+        "wilting": 0.1
+      }
+    },
+    "red_meat": {
+      "label": "Red meat",
+      "typical_shelf_life_days": 3,
+      "spoilage_cues": [
+        "brown or grey-brown colour",
+        "dark dry edges",
+        "stickiness"
+      ],
+      "weight_profile": {
+        "colour_drift": 0.34,
+        "browning": 0.28,
+        "gloss": 0.16,
+        "mould": 0.12,
+        "wilting": 0.1
+      }
+    },
+    "grain": {
+      "label": "Grains and flours",
+      "typical_shelf_life_days": 180,
+      "spoilage_cues": [
+        "weevils",
+        "musty patches",
+        "caking"
+      ],
+      "weight_profile": {
+        "mould": 0.34,
+        "colour_drift": 0.26,
+        "browning": 0.2,
+        "wilting": 0.1,
+        "gloss": 0.1
+      }
+    },
+    "legume": {
+      "label": "Pulses and legumes",
+      "typical_shelf_life_days": 365,
+      "spoilage_cues": [
+        "weevils",
+        "musty smell",
+        "discolouration"
+      ],
+      "weight_profile": {
+        "mould": 0.34,
+        "colour_drift": 0.26,
+        "browning": 0.2,
+        "wilting": 0.1,
+        "gloss": 0.1
+      }
+    },
+    "nut": {
+      "label": "Nuts and oilseeds",
+      "typical_shelf_life_days": 120,
+      "spoilage_cues": [
+        "rancidity",
+        "dark oil staining",
+        "mould"
+      ],
+      "weight_profile": {
+        "browning": 0.32,
+        "mould": 0.28,
+        "colour_drift": 0.22,
+        "gloss": 0.1,
+        "wilting": 0.08
+      }
+    },
+    "bakery": {
+      "label": "Bakery",
+      "typical_shelf_life_days": 3,
+      "spoilage_cues": [
+        "mould bloom",
+        "staling",
+        "hard crust"
+      ],
+      "weight_profile": {
+        "mould": 0.4,
+        "colour_drift": 0.24,
+        "browning": 0.18,
+        "wilting": 0.1,
+        "gloss": 0.08
+      }
+    },
+    "condiment": {
+      "label": "Aromatics and condiments",
+      "typical_shelf_life_days": 20,
+      "spoilage_cues": [
+        "sprouting",
+        "mould",
+        "softening",
+        "drying out"
+      ],
+      "weight_profile": {
+        "mould": 0.3,
+        "browning": 0.24,
+        "wilting": 0.22,
+        "colour_drift": 0.16,
+        "gloss": 0.08
+      }
+    }
+  },
+  "ingredients": {
+    "potato": {
+      "name": "Potato",
+      "aliases": [
+        "aloo",
+        "batata",
+        "alu"
+      ],
+      "perish_class": "root",
+      "nutrition_per_100g": {
+        "calories": 77,
+        "protein_g": 2.0,
+        "carbs_g": 17.5,
+        "fat_g": 0.1,
+        "fibre_g": 2.2
+      },
+      "shelf_life_days": 30,
+      "allergens": [],
+      "notes": "Store dark and cool; discard greened or heavily sprouted tubers."
+    },
+    "sweet_potato": {
+      "name": "Sweet potato",
+      "aliases": [
+        "shakarkandi"
+      ],
+      "perish_class": "root",
+      "nutrition_per_100g": {
+        "calories": 86,
+        "protein_g": 1.6,
+        "carbs_g": 20.1,
+        "fat_g": 0.1,
+        "fibre_g": 3.0
+      },
+      "shelf_life_days": 21,
+      "allergens": [],
+      "notes": "Low glycaemic index relative to potato; good for diabetic-friendly plans in moderation."
+    },
+    "tomato": {
+      "name": "Tomato",
+      "aliases": [
+        "tamatar"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 18,
+        "protein_g": 0.9,
+        "carbs_g": 3.9,
+        "fat_g": 0.2,
+        "fibre_g": 1.2
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Never refrigerate unripe tomatoes; chill only fully ripe ones."
+    },
+    "onion": {
+      "name": "Onion",
+      "aliases": [
+        "pyaz",
+        "kanda"
+      ],
+      "perish_class": "root",
+      "nutrition_per_100g": {
+        "calories": 40,
+        "protein_g": 1.1,
+        "carbs_g": 9.3,
+        "fat_g": 0.1,
+        "fibre_g": 1.7
+      },
+      "shelf_life_days": 30,
+      "allergens": [],
+      "notes": "Soft or sprouting bulbs are past their best."
+    },
+    "garlic": {
+      "name": "Garlic",
+      "aliases": [
+        "lehsun"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 149,
+        "protein_g": 6.4,
+        "carbs_g": 33.1,
+        "fat_g": 0.5,
+        "fibre_g": 2.1
+      },
+      "shelf_life_days": 90,
+      "allergens": [],
+      "notes": "Sprouted or rubbery cloves are stale."
+    },
+    "ginger": {
+      "name": "Ginger",
+      "aliases": [
+        "adrak"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 80,
+        "protein_g": 1.8,
+        "carbs_g": 17.8,
+        "fat_g": 0.8,
+        "fibre_g": 2.0
+      },
+      "shelf_life_days": 30,
+      "allergens": [],
+      "notes": "Wrinkled, mouldy or blue-tinged rhizomes should be discarded."
+    },
+    "green_chilli": {
+      "name": "Green chilli",
+      "aliases": [
+        "hari mirch",
+        "green chili"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 40,
+        "protein_g": 2.0,
+        "carbs_g": 7.0,
+        "fat_g": 0.2,
+        "fibre_g": 3.0
+      },
+      "shelf_life_days": 10,
+      "allergens": [],
+      "notes": "Wrinkled skin means water loss, not spoilage."
+    },
+    "spinach": {
+      "name": "Spinach",
+      "aliases": [
+        "palak"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 23,
+        "protein_g": 2.9,
+        "carbs_g": 3.6,
+        "fat_g": 0.4,
+        "fibre_g": 2.2
+      },
+      "shelf_life_days": 4,
+      "allergens": [],
+      "notes": "High in oxalate; blanch and discard water for kidney-stone-prone patients."
+    },
+    "coriander": {
+      "name": "Coriander leaves",
+      "aliases": [
+        "dhania",
+        "cilantro"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 23,
+        "protein_g": 2.1,
+        "carbs_g": 3.7,
+        "fat_g": 0.5,
+        "fibre_g": 2.8
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Slimy stems are the first sign of spoilage."
+    },
+    "mint": {
+      "name": "Mint",
+      "aliases": [
+        "pudina"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 44,
+        "protein_g": 3.3,
+        "carbs_g": 8.4,
+        "fat_g": 0.7,
+        "fibre_g": 6.8
+      },
+      "shelf_life_days": 6,
+      "allergens": [],
+      "notes": "Blackened leaves indicate chilling injury or rot."
+    },
+    "curry_leaves": {
+      "name": "Curry leaves",
+      "aliases": [
+        "kadi patta"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 101,
+        "protein_g": 6.1,
+        "carbs_g": 18.9,
+        "fat_g": 1.0,
+        "fibre_g": 6.4
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Yellowed leaves lose aroma quickly."
+    },
+    "cauliflower": {
+      "name": "Cauliflower",
+      "aliases": [
+        "gobi",
+        "phool gobi"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 25,
+        "protein_g": 1.9,
+        "carbs_g": 5.0,
+        "fat_g": 0.3,
+        "fibre_g": 2.0
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Brown flecks on florets are the earliest spoilage sign."
+    },
+    "cabbage": {
+      "name": "Cabbage",
+      "aliases": [
+        "patta gobi"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 25,
+        "protein_g": 1.3,
+        "carbs_g": 5.8,
+        "fat_g": 0.1,
+        "fibre_g": 2.5
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Black leaf edges indicate rot spreading inward."
+    },
+    "broccoli": {
+      "name": "Broccoli",
+      "aliases": [
+        "hari gobi"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 34,
+        "protein_g": 2.8,
+        "carbs_g": 6.6,
+        "fat_g": 0.4,
+        "fibre_g": 2.6
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Yellowing florets mean it is flowering past peak."
+    },
+    "carrot": {
+      "name": "Carrot",
+      "aliases": [
+        "gajar"
+      ],
+      "perish_class": "root",
+      "nutrition_per_100g": {
+        "calories": 41,
+        "protein_g": 0.9,
+        "carbs_g": 9.6,
+        "fat_g": 0.2,
+        "fibre_g": 2.8
+      },
+      "shelf_life_days": 21,
+      "allergens": [],
+      "notes": "Rubbery carrots are dehydrated but often still usable."
+    },
+    "beetroot": {
+      "name": "Beetroot",
+      "aliases": [
+        "chukandar"
+      ],
+      "perish_class": "root",
+      "nutrition_per_100g": {
+        "calories": 43,
+        "protein_g": 1.6,
+        "carbs_g": 9.6,
+        "fat_g": 0.2,
+        "fibre_g": 2.8
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Soft, spongy roots have lost their sugars."
+    },
+    "radish": {
+      "name": "Radish",
+      "aliases": [
+        "mooli"
+      ],
+      "perish_class": "root",
+      "nutrition_per_100g": {
+        "calories": 16,
+        "protein_g": 0.7,
+        "carbs_g": 3.4,
+        "fat_g": 0.1,
+        "fibre_g": 1.6
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Hollow or pithy centres mean over-maturity."
+    },
+    "peas": {
+      "name": "Green peas",
+      "aliases": [
+        "matar"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 81,
+        "protein_g": 5.4,
+        "carbs_g": 14.5,
+        "fat_g": 0.4,
+        "fibre_g": 5.7
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Freeze within a day of shelling for best retention."
+    },
+    "bell_pepper": {
+      "name": "Bell pepper / capsicum",
+      "aliases": [
+        "shimla mirch",
+        "capsicum"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 31,
+        "protein_g": 1.0,
+        "carbs_g": 6.0,
+        "fat_g": 0.3,
+        "fibre_g": 2.1
+      },
+      "shelf_life_days": 10,
+      "allergens": [],
+      "notes": "Wrinkled shoulders and soft spots spread fast."
+    },
+    "brinjal": {
+      "name": "Brinjal / eggplant",
+      "aliases": [
+        "baingan",
+        "aubergine"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 25,
+        "protein_g": 1.0,
+        "carbs_g": 5.9,
+        "fat_g": 0.2,
+        "fibre_g": 3.0
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Brown flesh under the calyx means it is past its best."
+    },
+    "okra": {
+      "name": "Okra",
+      "aliases": [
+        "bhindi",
+        "lady finger"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 33,
+        "protein_g": 1.9,
+        "carbs_g": 7.5,
+        "fat_g": 0.2,
+        "fibre_g": 3.2
+      },
+      "shelf_life_days": 4,
+      "allergens": [],
+      "notes": "Blackened ridges and bendy pods mean it will turn slimy."
+    },
+    "bottle_gourd": {
+      "name": "Bottle gourd",
+      "aliases": [
+        "lauki",
+        "dudhi"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 14,
+        "protein_g": 0.6,
+        "carbs_g": 3.4,
+        "fat_g": 0.0,
+        "fibre_g": 1.2
+      },
+      "shelf_life_days": 10,
+      "allergens": [],
+      "notes": "Taste a sliver raw: bitter lauki should never be cooked or eaten."
+    },
+    "bitter_gourd": {
+      "name": "Bitter gourd",
+      "aliases": [
+        "karela"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 17,
+        "protein_g": 1.0,
+        "carbs_g": 3.7,
+        "fat_g": 0.2,
+        "fibre_g": 2.8
+      },
+      "shelf_life_days": 6,
+      "allergens": [],
+      "notes": "Widely used in Indian diabetic-friendly cooking; evidence is modest, not a medicine."
+    },
+    "pumpkin": {
+      "name": "Pumpkin",
+      "aliases": [
+        "kaddu",
+        "sitaphal sabzi"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 26,
+        "protein_g": 1.0,
+        "carbs_g": 6.5,
+        "fat_g": 0.1,
+        "fibre_g": 0.5
+      },
+      "shelf_life_days": 30,
+      "allergens": [],
+      "notes": "Cut pumpkin should be wrapped and used within 3 days."
+    },
+    "cucumber": {
+      "name": "Cucumber",
+      "aliases": [
+        "kheera"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 15,
+        "protein_g": 0.7,
+        "carbs_g": 3.6,
+        "fat_g": 0.1,
+        "fibre_g": 0.5
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Shrivelled ends and soft middle mean water loss."
+    },
+    "lettuce": {
+      "name": "Lettuce",
+      "aliases": [
+        "salad patta"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 15,
+        "protein_g": 1.4,
+        "carbs_g": 2.9,
+        "fat_g": 0.2,
+        "fibre_g": 1.3
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Pink or rusty edges indicate oxidation."
+    },
+    "mushroom": {
+      "name": "Mushroom",
+      "aliases": [
+        "khumb",
+        "button mushroom"
+      ],
+      "perish_class": "mushroom",
+      "nutrition_per_100g": {
+        "calories": 22,
+        "protein_g": 3.1,
+        "carbs_g": 3.3,
+        "fat_g": 0.3,
+        "fibre_g": 1.0
+      },
+      "shelf_life_days": 4,
+      "allergens": [],
+      "notes": "Keep dry in a paper bag; never wash before storing."
+    },
+    "sweet_corn": {
+      "name": "Sweet corn",
+      "aliases": [
+        "makka",
+        "bhutta",
+        "corn",
+        "makai"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 86,
+        "protein_g": 3.3,
+        "carbs_g": 19.0,
+        "fat_g": 1.4,
+        "fibre_g": 2.7
+      },
+      "shelf_life_days": 4,
+      "allergens": [],
+      "notes": "Sugars convert to starch within hours of picking."
+    },
+    "spring_onion": {
+      "name": "Spring onion",
+      "aliases": [
+        "hara pyaz"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 32,
+        "protein_g": 1.8,
+        "carbs_g": 7.3,
+        "fat_g": 0.2,
+        "fibre_g": 2.6
+      },
+      "shelf_life_days": 6,
+      "allergens": [],
+      "notes": "Slimy inner leaves mean the bunch has turned."
+    },
+    "rice": {
+      "name": "Rice (milled, raw)",
+      "aliases": [
+        "chawal",
+        "basmati"
+      ],
+      "perish_class": "grain",
+      "nutrition_per_100g": {
+        "calories": 365,
+        "protein_g": 7.1,
+        "carbs_g": 80.0,
+        "fat_g": 0.7,
+        "fibre_g": 1.3
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Cooked rice must be refrigerated within 2 hours; reheat once only."
+    },
+    "wheat_flour": {
+      "name": "Whole wheat flour (atta)",
+      "aliases": [
+        "atta",
+        "gehun",
+        "wheat flour",
+        "atta flour"
+      ],
+      "perish_class": "grain",
+      "nutrition_per_100g": {
+        "calories": 364,
+        "protein_g": 10.3,
+        "carbs_g": 76.3,
+        "fat_g": 1.0,
+        "fibre_g": 2.7
+      },
+      "shelf_life_days": 120,
+      "allergens": [
+        "gluten"
+      ],
+      "notes": "Whole wheat atta goes rancid faster than maida; refrigerate in summer."
+    },
+    "oats": {
+      "name": "Rolled oats",
+      "aliases": [
+        "jaee"
+      ],
+      "perish_class": "grain",
+      "nutrition_per_100g": {
+        "calories": 389,
+        "protein_g": 16.9,
+        "carbs_g": 66.3,
+        "fat_g": 6.9,
+        "fibre_g": 10.6
+      },
+      "shelf_life_days": 180,
+      "allergens": [
+        "gluten (cross-contact)"
+      ],
+      "notes": "Beta-glucan fibre supports cholesterol management."
+    },
+    "bread": {
+      "name": "Bread",
+      "aliases": [
+        "double roti"
+      ],
+      "perish_class": "bakery",
+      "nutrition_per_100g": {
+        "calories": 265,
+        "protein_g": 9.0,
+        "carbs_g": 49.0,
+        "fat_g": 3.2,
+        "fibre_g": 2.7
+      },
+      "shelf_life_days": 4,
+      "allergens": [
+        "gluten"
+      ],
+      "notes": "A single mould spot means the whole loaf has invisible mycelium."
+    },
+    "toor_dal": {
+      "name": "Toor / arhar dal",
+      "aliases": [
+        "arhar",
+        "pigeon pea",
+        "toor dal",
+        "toor",
+        "arhar dal"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 343,
+        "protein_g": 22.3,
+        "carbs_g": 62.8,
+        "fat_g": 1.7,
+        "fibre_g": 8.2
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Dry weight nutrition; cooked dal absorbs roughly 2.5x its weight in water."
+    },
+    "moong_dal": {
+      "name": "Moong dal",
+      "aliases": [
+        "green gram",
+        "mung"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 347,
+        "protein_g": 23.9,
+        "carbs_g": 62.6,
+        "fat_g": 1.2,
+        "fibre_g": 16.3
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Easiest pulse to digest; the usual first dal for patients."
+    },
+    "masoor_dal": {
+      "name": "Masoor dal",
+      "aliases": [
+        "red lentil"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 352,
+        "protein_g": 24.6,
+        "carbs_g": 63.4,
+        "fat_g": 1.1,
+        "fibre_g": 10.7
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Cooks in about 20 minutes with no soaking."
+    },
+    "chickpea": {
+      "name": "Chickpea (dry)",
+      "aliases": [
+        "chana",
+        "kabuli chana",
+        "chickpeas"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 364,
+        "protein_g": 19.3,
+        "carbs_g": 60.7,
+        "fat_g": 6.0,
+        "fibre_g": 17.4
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Soak 8 hours and pressure cook to reduce flatulence."
+    },
+    "kidney_bean": {
+      "name": "Kidney bean (dry)",
+      "aliases": [
+        "rajma"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 333,
+        "protein_g": 23.6,
+        "carbs_g": 60.0,
+        "fat_g": 0.8,
+        "fibre_g": 24.9
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Never eat undercooked: phytohaemagglutinin causes severe vomiting."
+    },
+    "soya_chunk": {
+      "name": "Soya chunks (TVP, dry)",
+      "aliases": [
+        "soya badi",
+        "meal maker"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 345,
+        "protein_g": 52.0,
+        "carbs_g": 33.0,
+        "fat_g": 0.5,
+        "fibre_g": 13.0
+      },
+      "shelf_life_days": 270,
+      "allergens": [
+        "soy"
+      ],
+      "notes": "Highest protein per rupee in a vegetarian Indian kitchen."
+    },
+    "paneer": {
+      "name": "Paneer",
+      "aliases": [
+        "cottage cheese",
+        "chenna"
+      ],
+      "perish_class": "dairy",
+      "nutrition_per_100g": {
+        "calories": 265,
+        "protein_g": 18.3,
+        "carbs_g": 3.4,
+        "fat_g": 20.8,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 5,
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Slimy surface or sour smell means discard, not rinse."
+    },
+    "curd": {
+      "name": "Curd / yoghurt",
+      "aliases": [
+        "dahi",
+        "yogurt"
+      ],
+      "perish_class": "dairy",
+      "nutrition_per_100g": {
+        "calories": 61,
+        "protein_g": 3.5,
+        "carbs_g": 4.7,
+        "fat_g": 3.3,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 5,
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Whey separation is normal; pink or fuzzy patches are not."
+    },
+    "milk": {
+      "name": "Milk",
+      "aliases": [
+        "doodh"
+      ],
+      "perish_class": "dairy",
+      "nutrition_per_100g": {
+        "calories": 61,
+        "protein_g": 3.2,
+        "carbs_g": 4.8,
+        "fat_g": 3.3,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 3,
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Boil once and refrigerate; never re-boil repeatedly."
+    },
+    "cheese": {
+      "name": "Cheese",
+      "aliases": [
+        "cheddar"
+      ],
+      "perish_class": "dairy",
+      "nutrition_per_100g": {
+        "calories": 402,
+        "protein_g": 24.9,
+        "carbs_g": 1.3,
+        "fat_g": 33.1,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 21,
+      "allergens": [
+        "milk"
+      ],
+      "notes": "High sodium; use sparingly in low-sodium plans."
+    },
+    "egg": {
+      "name": "Egg",
+      "aliases": [
+        "anda"
+      ],
+      "perish_class": "egg",
+      "nutrition_per_100g": {
+        "calories": 143,
+        "protein_g": 12.6,
+        "carbs_g": 0.7,
+        "fat_g": 9.5,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 21,
+      "allergens": [
+        "egg"
+      ],
+      "notes": "Float test: a fresh egg sinks and lies flat in water."
+    },
+    "chicken": {
+      "name": "Chicken (skinless breast, raw)",
+      "aliases": [
+        "murgh"
+      ],
+      "perish_class": "poultry",
+      "nutrition_per_100g": {
+        "calories": 165,
+        "protein_g": 31.0,
+        "carbs_g": 0.0,
+        "fat_g": 3.6,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 2,
+      "allergens": [],
+      "notes": "Cook to 74 C internal. Never wash raw chicken under a tap."
+    },
+    "fish": {
+      "name": "Fish (rohu / generic freshwater)",
+      "aliases": [
+        "machli",
+        "rohu",
+        "fish fillet"
+      ],
+      "perish_class": "fish",
+      "nutrition_per_100g": {
+        "calories": 105,
+        "protein_g": 20.0,
+        "carbs_g": 0.0,
+        "fat_g": 2.5,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 1,
+      "allergens": [
+        "fish"
+      ],
+      "notes": "Firm flesh that springs back and clear eyes are the two best cues."
+    },
+    "prawn": {
+      "name": "Prawn",
+      "aliases": [
+        "jhinga",
+        "shrimp"
+      ],
+      "perish_class": "fish",
+      "nutrition_per_100g": {
+        "calories": 99,
+        "protein_g": 24.0,
+        "carbs_g": 0.2,
+        "fat_g": 0.3,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 1,
+      "allergens": [
+        "crustacean"
+      ],
+      "notes": "Black heads and a limp tail mean it is going off."
+    },
+    "mutton": {
+      "name": "Mutton / goat meat (raw)",
+      "aliases": [
+        "gosht"
+      ],
+      "perish_class": "red_meat",
+      "nutrition_per_100g": {
+        "calories": 294,
+        "protein_g": 25.0,
+        "carbs_g": 0.0,
+        "fat_g": 21.0,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 3,
+      "allergens": [],
+      "notes": "Brown-grey patches on the surface mean oxidation has set in."
+    },
+    "tofu": {
+      "name": "Tofu",
+      "aliases": [
+        "bean curd"
+      ],
+      "perish_class": "dairy",
+      "nutrition_per_100g": {
+        "calories": 76,
+        "protein_g": 8.1,
+        "carbs_g": 1.9,
+        "fat_g": 4.8,
+        "fibre_g": 0.3
+      },
+      "shelf_life_days": 5,
+      "allergens": [
+        "soy"
+      ],
+      "notes": "Change the water daily if stored in an open tub."
+    },
+    "banana": {
+      "name": "Banana",
+      "aliases": [
+        "kela"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 89,
+        "protein_g": 1.1,
+        "carbs_g": 22.8,
+        "fat_g": 0.3,
+        "fibre_g": 2.6
+      },
+      "shelf_life_days": 6,
+      "allergens": [],
+      "notes": "Sugar profile shifts from starch to free sugars as it ripens."
+    },
+    "apple": {
+      "name": "Apple",
+      "aliases": [
+        "seb"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 52,
+        "protein_g": 0.3,
+        "carbs_g": 13.8,
+        "fat_g": 0.2,
+        "fibre_g": 2.4
+      },
+      "shelf_life_days": 21,
+      "allergens": [],
+      "notes": "One bruised apple in a bowl speeds up ripening of the rest."
+    },
+    "mango": {
+      "name": "Mango",
+      "aliases": [
+        "aam"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 60,
+        "protein_g": 0.8,
+        "carbs_g": 15.0,
+        "fat_g": 0.4,
+        "fibre_g": 1.6
+      },
+      "shelf_life_days": 6,
+      "allergens": [],
+      "notes": "Wrinkled skin with black patches is over-ripe, still fine for pulp."
+    },
+    "orange": {
+      "name": "Orange",
+      "aliases": [
+        "santra",
+        "narangi"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 47,
+        "protein_g": 0.9,
+        "carbs_g": 11.8,
+        "fat_g": 0.1,
+        "fibre_g": 2.4
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Firm, heavy fruit means juice; spongy skin means dried out."
+    },
+    "papaya": {
+      "name": "Papaya",
+      "aliases": [
+        "papita"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 43,
+        "protein_g": 0.5,
+        "carbs_g": 10.8,
+        "fat_g": 0.3,
+        "fibre_g": 1.7
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Yellow skin with soft give is ideal; watery patches are spoilage."
+    },
+    "guava": {
+      "name": "Guava",
+      "aliases": [
+        "amrud",
+        "peru"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 68,
+        "protein_g": 2.6,
+        "carbs_g": 14.3,
+        "fat_g": 1.0,
+        "fibre_g": 5.4
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Very high vitamin C; browning near the stem end is normal."
+    },
+    "strawberry": {
+      "name": "Strawberry",
+      "aliases": [],
+      "perish_class": "berry",
+      "nutrition_per_100g": {
+        "calories": 32,
+        "protein_g": 0.7,
+        "carbs_g": 7.7,
+        "fat_g": 0.3,
+        "fibre_g": 2.0
+      },
+      "shelf_life_days": 3,
+      "allergens": [],
+      "notes": "Do not wash until just before eating."
+    },
+    "lemon": {
+      "name": "Lemon",
+      "aliases": [
+        "nimbu"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 29,
+        "protein_g": 1.1,
+        "carbs_g": 9.3,
+        "fat_g": 0.3,
+        "fibre_g": 2.8
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Hard, thin-skinned lemons yield the most juice."
+    },
+    "coconut": {
+      "name": "Coconut (fresh)",
+      "aliases": [
+        "nariyal"
+      ],
+      "perish_class": "nut",
+      "nutrition_per_100g": {
+        "calories": 354,
+        "protein_g": 3.3,
+        "carbs_g": 15.2,
+        "fat_g": 33.5,
+        "fibre_g": 9.0
+      },
+      "shelf_life_days": 7,
+      "allergens": [
+        "coconut"
+      ],
+      "notes": "Pink or sour flesh means it has fermented."
+    },
+    "peanut": {
+      "name": "Peanut",
+      "aliases": [
+        "moongphali",
+        "groundnut"
+      ],
+      "perish_class": "nut",
+      "nutrition_per_100g": {
+        "calories": 567,
+        "protein_g": 25.8,
+        "carbs_g": 16.1,
+        "fat_g": 49.2,
+        "fibre_g": 8.5
+      },
+      "shelf_life_days": 120,
+      "allergens": [
+        "peanut"
+      ],
+      "notes": "Aflatoxin risk rises with damp storage; discard musty or discoloured nuts."
+    },
+    "almond": {
+      "name": "Almond",
+      "aliases": [
+        "badam"
+      ],
+      "perish_class": "nut",
+      "nutrition_per_100g": {
+        "calories": 579,
+        "protein_g": 21.2,
+        "carbs_g": 21.6,
+        "fat_g": 49.9,
+        "fibre_g": 12.5
+      },
+      "shelf_life_days": 180,
+      "allergens": [
+        "tree nut"
+      ],
+      "notes": "Rancid almonds smell of paint; store airtight and cold."
+    },
+    "oil": {
+      "name": "Cooking oil",
+      "aliases": [
+        "tel",
+        "mustard oil",
+        "sunflower oil"
+      ],
+      "perish_class": "nut",
+      "nutrition_per_100g": {
+        "calories": 884,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 100.0,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 180,
+      "allergens": [],
+      "notes": "Never reuse oil more than twice; discard if it smokes early or smells acrid."
+    },
+    "turmeric": {
+      "name": "Turmeric",
+      "aliases": [
+        "haldi"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 312,
+        "protein_g": 9.7,
+        "carbs_g": 67.1,
+        "fat_g": 3.3,
+        "fibre_g": 22.7
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Fades in colour and aroma with age; keep away from sunlight."
+    },
+    "green_beans": {
+      "name": "Green beans",
+      "aliases": [
+        "french beans",
+        "beans",
+        "phali"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 31,
+        "protein_g": 1.8,
+        "carbs_g": 7.0,
+        "fat_g": 0.2,
+        "fibre_g": 3.4
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Snap a bean: a clean snap means fresh, a bendy one is old."
+    },
+    "besan": {
+      "name": "Besan (gram flour)",
+      "aliases": [
+        "gram flour",
+        "chickpea flour"
+      ],
+      "perish_class": "grain",
+      "nutrition_per_100g": {
+        "calories": 387,
+        "protein_g": 22.4,
+        "carbs_g": 57.8,
+        "fat_g": 6.7,
+        "fibre_g": 10.8
+      },
+      "shelf_life_days": 180,
+      "allergens": [],
+      "notes": "High protein for a flour; goes musty faster than wheat in humid weather."
+    },
+    "chana_dal": {
+      "name": "Chana dal (split chickpea)",
+      "aliases": [
+        "split chickpea",
+        "bengal gram dal"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 360,
+        "protein_g": 20.8,
+        "carbs_g": 59.8,
+        "fat_g": 5.3,
+        "fibre_g": 10.6
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Holds its shape when cooked; needs a longer soak than moong."
+    },
+    "poha": {
+      "name": "Poha (flattened rice)",
+      "aliases": [
+        "flattened rice",
+        "aval",
+        "chivda rice"
+      ],
+      "perish_class": "grain",
+      "nutrition_per_100g": {
+        "calories": 346,
+        "protein_g": 6.6,
+        "carbs_g": 77.3,
+        "fat_g": 1.2,
+        "fibre_g": 1.4
+      },
+      "shelf_life_days": 180,
+      "allergens": [],
+      "notes": "Rinse briefly in a sieve; soaking makes it gluey."
+    },
+    "rava": {
+      "name": "Rava (semolina)",
+      "aliases": [
+        "semolina",
+        "sooji",
+        "suji"
+      ],
+      "perish_class": "grain",
+      "nutrition_per_100g": {
+        "calories": 360,
+        "protein_g": 12.7,
+        "carbs_g": 72.8,
+        "fat_g": 1.1,
+        "fibre_g": 3.9
+      },
+      "shelf_life_days": 180,
+      "allergens": [
+        "gluten"
+      ],
+      "notes": "Dry-roast before use to keep upma and halwa separate-grained."
+    },
+    "urad_dal": {
+      "name": "Urad dal (split black gram)",
+      "aliases": [
+        "black gram",
+        "split urad",
+        "urad dal",
+        "urad"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 341,
+        "protein_g": 25.2,
+        "carbs_g": 58.9,
+        "fat_g": 1.6,
+        "fibre_g": 9.0
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Essential for dosa and idli batter; needs soaking and grinding."
+    },
+    "fenugreek_leaves": {
+      "name": "Fenugreek leaves (methi)",
+      "aliases": [
+        "methi",
+        "methi leaves",
+        "fenugreek leaves"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 49,
+        "protein_g": 4.4,
+        "carbs_g": 6.0,
+        "fat_g": 0.9,
+        "fibre_g": 2.5
+      },
+      "shelf_life_days": 3,
+      "allergens": [],
+      "notes": "Slightly bitter; salt the leaves 10 minutes early to mellow them."
+    },
+    "drumstick": {
+      "name": "Drumstick (moringa pods)",
+      "aliases": [
+        "moringa",
+        "sahjan",
+        "drumstick pods"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 37,
+        "protein_g": 2.1,
+        "carbs_g": 8.5,
+        "fat_g": 0.2,
+        "fibre_g": 3.2
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Scrape the pods with a knife; the woody skin is not eaten."
+    },
+    "ridge_gourd": {
+      "name": "Ridge gourd (turai)",
+      "aliases": [
+        "turai",
+        "tori",
+        "luffa",
+        "ridge gourd"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 20,
+        "protein_g": 1.2,
+        "carbs_g": 3.4,
+        "fat_g": 0.1,
+        "fibre_g": 1.1
+      },
+      "shelf_life_days": 8,
+      "allergens": [],
+      "notes": "Peel the ridges; a bitter one should be discarded like lauki."
+    },
+    "salt": {
+      "name": "Salt",
+      "aliases": [
+        "namak"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 0,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 0.0,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 1825,
+      "allergens": [],
+      "notes": "One flat teaspoon is about 6 g. Most of the sodium in an Indian diet hides here."
+    },
+    "sugar": {
+      "name": "Sugar",
+      "aliases": [
+        "cheeni",
+        "shakkar"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 387,
+        "protein_g": 0.0,
+        "carbs_g": 100.0,
+        "fat_g": 0.0,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 730,
+      "allergens": [],
+      "notes": "Taste a pinch to tell it from salt - the two are identical in a photo."
+    },
+    "ghee": {
+      "name": "Ghee",
+      "aliases": [
+        "clarified butter",
+        "desi ghee"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 900,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 100.0,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 270,
+      "allergens": [
+        "milk"
+      ],
+      "notes": "Keeps for months at room temperature; discard if it smells rancid or soapy."
+    },
+    "cumin_seeds": {
+      "name": "Cumin seeds",
+      "aliases": [
+        "jeera",
+        "zeera"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 375,
+        "protein_g": 17.8,
+        "carbs_g": 44.2,
+        "fat_g": 22.3,
+        "fibre_g": 10.5
+      },
+      "shelf_life_days": 730,
+      "allergens": [],
+      "notes": "Splutter in hot oil to release the aroma."
+    },
+    "mustard_seeds": {
+      "name": "Mustard seeds",
+      "aliases": [
+        "rai",
+        "sarson"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 508,
+        "protein_g": 26.1,
+        "carbs_g": 28.1,
+        "fat_g": 36.3,
+        "fibre_g": 12.2
+      },
+      "shelf_life_days": 730,
+      "allergens": [],
+      "notes": "Black and yellow varieties behave differently in a tadka."
+    },
+    "garam_masala": {
+      "name": "Garam masala",
+      "aliases": [],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 379,
+        "protein_g": 14.8,
+        "carbs_g": 44.7,
+        "fat_g": 15.0,
+        "fibre_g": 24.0
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Add at the end of cooking; long boiling flattens the aroma. Blend values are approximate."
+    },
+    "coriander_powder": {
+      "name": "Coriander powder",
+      "aliases": [
+        "dhania powder"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 298,
+        "protein_g": 12.4,
+        "carbs_g": 55.0,
+        "fat_g": 17.8,
+        "fibre_g": 41.9
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "The backbone of most North Indian gravies."
+    },
+    "red_chili_powder": {
+      "name": "Red chilli powder",
+      "aliases": [
+        "lal mirch",
+        "chilli powder",
+        "red chili powder",
+        "chili powder",
+        "chilli"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 282,
+        "protein_g": 13.5,
+        "carbs_g": 49.7,
+        "fat_g": 14.3,
+        "fibre_g": 34.8
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Kashmiri gives colour, Guntur gives heat."
+    },
+    "cardamom": {
+      "name": "Cardamom",
+      "aliases": [
+        "elaichi",
+        "choti elaichi"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 311,
+        "protein_g": 10.8,
+        "carbs_g": 68.5,
+        "fat_g": 6.7,
+        "fibre_g": 28.0
+      },
+      "shelf_life_days": 730,
+      "allergens": [],
+      "notes": "Crush just before use; whole pods keep their aroma far longer."
+    },
+    "cinnamon": {
+      "name": "Cinnamon",
+      "aliases": [
+        "dalchini"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 247,
+        "protein_g": 4.0,
+        "carbs_g": 80.6,
+        "fat_g": 1.2,
+        "fibre_g": 53.1
+      },
+      "shelf_life_days": 730,
+      "allergens": [],
+      "notes": "Cassia bark is what is usually sold as cinnamon in India."
+    },
+    "hing": {
+      "name": "Asafoetida",
+      "aliases": [
+        "hing"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 297,
+        "protein_g": 4.0,
+        "carbs_g": 67.8,
+        "fat_g": 0.4,
+        "fibre_g": 4.1
+      },
+      "shelf_life_days": 730,
+      "allergens": [],
+      "notes": "A pinch in hot ghee is enough; it is very strong."
+    },
+    "cashew": {
+      "name": "Cashew",
+      "aliases": [
+        "kaju"
+      ],
+      "perish_class": "nut",
+      "nutrition_per_100g": {
+        "calories": 553,
+        "protein_g": 18.2,
+        "carbs_g": 30.2,
+        "fat_g": 43.9,
+        "fibre_g": 3.3
+      },
+      "shelf_life_days": 180,
+      "allergens": [
+        "tree nut"
+      ],
+      "notes": "Rancid cashews smell of paint."
+    },
+    "raisins": {
+      "name": "Raisins",
+      "aliases": [
+        "kishmish"
+      ],
+      "perish_class": "nut",
+      "nutrition_per_100g": {
+        "calories": 299,
+        "protein_g": 3.1,
+        "carbs_g": 79.2,
+        "fat_g": 0.5,
+        "fibre_g": 3.7
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "Plump them in warm water before adding to a dish."
+    },
+    "honey": {
+      "name": "Honey",
+      "aliases": [
+        "shahad"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 304,
+        "protein_g": 0.3,
+        "carbs_g": 82.4,
+        "fat_g": 0.0,
+        "fibre_g": 0.2
+      },
+      "shelf_life_days": 730,
+      "allergens": [],
+      "notes": "Do not give honey to infants under one year."
+    },
+    "jaggery": {
+      "name": "Jaggery",
+      "aliases": [
+        "gur",
+        "gud"
+      ],
+      "perish_class": "condiment",
+      "nutrition_per_100g": {
+        "calories": 383,
+        "protein_g": 0.4,
+        "carbs_g": 98.0,
+        "fat_g": 0.1,
+        "fibre_g": 0.0
+      },
+      "shelf_life_days": 365,
+      "allergens": [],
+      "notes": "A solid block means jaggery; loose granules are usually brown sugar."
+    },
+    "maida": {
+      "name": "Refined flour (maida)",
+      "aliases": [
+        "all purpose flour",
+        "plain flour"
+      ],
+      "perish_class": "grain",
+      "nutrition_per_100g": {
+        "calories": 364,
+        "protein_g": 10.3,
+        "carbs_g": 76.3,
+        "fat_g": 1.0,
+        "fibre_g": 2.7
+      },
+      "shelf_life_days": 180,
+      "allergens": [
+        "gluten"
+      ],
+      "notes": "Lower fibre than atta; treat as a treat rather than a staple."
+    },
+    "pear": {
+      "name": "Pear",
+      "aliases": [
+        "nashpati"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 57,
+        "protein_g": 0.4,
+        "carbs_g": 15.2,
+        "fat_g": 0.1,
+        "fibre_g": 3.1
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Ripens from the inside out; press near the stem."
+    },
+    "kiwi": {
+      "name": "Kiwi",
+      "aliases": [
+        "kiwifruit"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 61,
+        "protein_g": 1.1,
+        "carbs_g": 14.7,
+        "fat_g": 0.5,
+        "fibre_g": 3.0
+      },
+      "shelf_life_days": 10,
+      "allergens": [],
+      "notes": "Firm kiwis ripen in a paper bag with a banana."
+    },
+    "melon": {
+      "name": "Melon / cantaloupe",
+      "aliases": [
+        "kharbooja",
+        "muskmelon"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 34,
+        "protein_g": 0.8,
+        "carbs_g": 8.2,
+        "fat_g": 0.2,
+        "fibre_g": 0.9
+      },
+      "shelf_life_days": 10,
+      "allergens": [],
+      "notes": "Smell the stem end; fragrance means ripe."
+    },
+    "pineapple": {
+      "name": "Pineapple",
+      "aliases": [
+        "ananas"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 50,
+        "protein_g": 0.5,
+        "carbs_g": 13.1,
+        "fat_g": 0.1,
+        "fibre_g": 1.4
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Sweetness rises from the base upwards."
+    },
+    "pomegranate": {
+      "name": "Pomegranate",
+      "aliases": [
+        "anar"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 83,
+        "protein_g": 1.7,
+        "carbs_g": 18.7,
+        "fat_g": 1.2,
+        "fibre_g": 4.0
+      },
+      "shelf_life_days": 21,
+      "allergens": [],
+      "notes": "Heavy fruit means juicy arils; dry skin means old."
+    },
+    "grapes": {
+      "name": "Grapes",
+      "aliases": [
+        "angoor"
+      ],
+      "perish_class": "berry",
+      "nutrition_per_100g": {
+        "calories": 69,
+        "protein_g": 0.7,
+        "carbs_g": 18.1,
+        "fat_g": 0.2,
+        "fibre_g": 0.9
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Look at the stem: green and pliable is fresh."
+    },
+    "avocado": {
+      "name": "Avocado",
+      "aliases": [
+        "makhanphal"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 160,
+        "protein_g": 2.0,
+        "carbs_g": 8.5,
+        "fat_g": 14.7,
+        "fibre_g": 6.7
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Ripe when it gives to a gentle press near the stem."
+    },
+    "plum": {
+      "name": "Plum",
+      "aliases": [
+        "aloo bukhara"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 46,
+        "protein_g": 0.7,
+        "carbs_g": 11.4,
+        "fat_g": 0.3,
+        "fibre_g": 1.4
+      },
+      "shelf_life_days": 8,
+      "allergens": [],
+      "notes": "A dusty bloom on the skin is natural, not spoilage."
+    },
+    "peach": {
+      "name": "Peach",
+      "aliases": [
+        "aadu"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 39,
+        "protein_g": 0.9,
+        "carbs_g": 9.5,
+        "fat_g": 0.3,
+        "fibre_g": 1.5
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Bruises spread fast; handle gently."
+    },
+    "nectarine": {
+      "name": "Nectarine",
+      "aliases": [],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 44,
+        "protein_g": 1.1,
+        "carbs_g": 10.6,
+        "fat_g": 0.3,
+        "fibre_g": 1.7
+      },
+      "shelf_life_days": 6,
+      "allergens": [],
+      "notes": "Smooth-skinned relative of the peach."
+    },
+    "fig": {
+      "name": "Fig",
+      "aliases": [
+        "anjeer"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 74,
+        "protein_g": 0.8,
+        "carbs_g": 19.2,
+        "fat_g": 0.3,
+        "fibre_g": 2.9
+      },
+      "shelf_life_days": 4,
+      "allergens": [],
+      "notes": "Very perishable once ripe; eat within two days."
+    },
+    "blueberry": {
+      "name": "Blueberry",
+      "aliases": [],
+      "perish_class": "berry",
+      "nutrition_per_100g": {
+        "calories": 57,
+        "protein_g": 0.7,
+        "carbs_g": 14.5,
+        "fat_g": 0.3,
+        "fibre_g": 2.4
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "White bloom is natural; shrivelled berries are old."
+    },
+    "raspberry": {
+      "name": "Raspberry",
+      "aliases": [],
+      "perish_class": "berry",
+      "nutrition_per_100g": {
+        "calories": 52,
+        "protein_g": 1.2,
+        "carbs_g": 11.9,
+        "fat_g": 0.7,
+        "fibre_g": 6.5
+      },
+      "shelf_life_days": 3,
+      "allergens": [],
+      "notes": "Mould appears within a day of picking."
+    },
+    "dragon_fruit": {
+      "name": "Dragon fruit",
+      "aliases": [
+        "pitaya",
+        "kamalam"
+      ],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 60,
+        "protein_g": 1.2,
+        "carbs_g": 13.0,
+        "fat_g": 0.4,
+        "fibre_g": 3.0
+      },
+      "shelf_life_days": 5,
+      "allergens": [],
+      "notes": "Ready when it gives slightly and the skin brightens."
+    },
+    "passion_fruit": {
+      "name": "Passion fruit",
+      "aliases": [],
+      "perish_class": "soft_fruit",
+      "nutrition_per_100g": {
+        "calories": 97,
+        "protein_g": 2.2,
+        "carbs_g": 23.4,
+        "fat_g": 0.7,
+        "fibre_g": 10.4
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Wrinkled skin means ripe, not spoiled."
+    },
+    "lime": {
+      "name": "Lime",
+      "aliases": [
+        "nimbu"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 30,
+        "protein_g": 0.7,
+        "carbs_g": 10.5,
+        "fat_g": 0.2,
+        "fibre_g": 2.8
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Yellowing skin is fine; hard and dry is not."
+    },
+    "red_grapefruit": {
+      "name": "Grapefruit",
+      "aliases": [
+        "chakotra"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 42,
+        "protein_g": 0.8,
+        "carbs_g": 10.7,
+        "fat_g": 0.1,
+        "fibre_g": 1.6
+      },
+      "shelf_life_days": 14,
+      "allergens": [],
+      "notes": "Heavy for its size means juicy."
+    },
+    "turnip": {
+      "name": "Turnip",
+      "aliases": [
+        "shalgam"
+      ],
+      "perish_class": "root",
+      "nutrition_per_100g": {
+        "calories": 28,
+        "protein_g": 0.9,
+        "carbs_g": 6.4,
+        "fat_g": 0.1,
+        "fibre_g": 1.8
+      },
+      "shelf_life_days": 21,
+      "allergens": [],
+      "notes": "Small turnips are sweeter; large ones go woody."
+    },
+    "leek": {
+      "name": "Leek",
+      "aliases": [],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 61,
+        "protein_g": 1.5,
+        "carbs_g": 14.2,
+        "fat_g": 0.3,
+        "fibre_g": 1.8
+      },
+      "shelf_life_days": 7,
+      "allergens": [],
+      "notes": "Grit hides between the layers; slice and rinse."
+    },
+    "asparagus": {
+      "name": "Asparagus",
+      "aliases": [],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 20,
+        "protein_g": 2.2,
+        "carbs_g": 3.9,
+        "fat_g": 0.1,
+        "fibre_g": 2.1
+      },
+      "shelf_life_days": 4,
+      "allergens": [],
+      "notes": "Squeaky-firm spears are fresh; limp ones are not."
+    },
+    "zucchini": {
+      "name": "Zucchini",
+      "aliases": [
+        "courgette"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 17,
+        "protein_g": 1.2,
+        "carbs_g": 3.1,
+        "fat_g": 0.3,
+        "fibre_g": 1.0
+      },
+      "shelf_life_days": 8,
+      "allergens": [],
+      "notes": "Skin should be glossy and unbroken."
+    },
+    "soybean": {
+      "name": "Soybean (fresh)",
+      "aliases": [
+        "edamame"
+      ],
+      "perish_class": "legume",
+      "nutrition_per_100g": {
+        "calories": 147,
+        "protein_g": 12.9,
+        "carbs_g": 11.0,
+        "fat_g": 6.8,
+        "fibre_g": 4.2
+      },
+      "shelf_life_days": 5,
+      "allergens": [
+        "soy"
+      ],
+      "notes": "Boil and pod; the beans are the highest-protein green here."
+    },
+    "amaranth": {
+      "name": "Amaranth leaves",
+      "aliases": [
+        "chaulai"
+      ],
+      "perish_class": "leafy",
+      "nutrition_per_100g": {
+        "calories": 23,
+        "protein_g": 2.5,
+        "carbs_g": 4.0,
+        "fat_g": 0.3,
+        "fibre_g": 2.1
+      },
+      "shelf_life_days": 4,
+      "allergens": [],
+      "notes": "Wilts within a day; cook promptly."
+    },
+    "sponge_gourd": {
+      "name": "Sponge gourd",
+      "aliases": [
+        "gilki"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 20,
+        "protein_g": 1.0,
+        "carbs_g": 4.0,
+        "fat_g": 0.1,
+        "fibre_g": 1.0
+      },
+      "shelf_life_days": 8,
+      "allergens": [],
+      "notes": "Like ridge gourd: peel the ridges, discard if bitter."
+    },
+    "spiny_gourd": {
+      "name": "Spiny gourd",
+      "aliases": [
+        "kantola",
+        "kakrol"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 17,
+        "protein_g": 1.0,
+        "carbs_g": 3.5,
+        "fat_g": 0.2,
+        "fibre_g": 2.0
+      },
+      "shelf_life_days": 6,
+      "allergens": [],
+      "notes": "Scrape off the spines; smaller ones are less bitter."
+    },
+    "watermelon": {
+      "name": "Watermelon",
+      "aliases": [
+        "tarbooz"
+      ],
+      "perish_class": "hard_produce",
+      "nutrition_per_100g": {
+        "calories": 30,
+        "protein_g": 0.6,
+        "carbs_g": 7.6,
+        "fat_g": 0.2,
+        "fibre_g": 0.4
+      },
+      "shelf_life_days": 10,
+      "allergens": [],
+      "notes": "Hollow sound and a creamy field spot mean ripe."
+    }
+  }
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartFood AI - freshness check and recipes from one photo</title>
+  <meta name="description" content="Upload a photo of raw food. Get an identification, a freshness score with the evidence behind it, nutrition, and recipes you can cook right now.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">SmartFood AI</span>
+      </div>
+      <div class="topbar-meta">
+        <span class="pill">{{ stats.recipes }} recipes</span>
+        <span class="pill">{{ stats.ingredients }} ingredients</span>
+        <span class="pill pill-quiet" title="Food identifier backend">{{ capabilities.food_identifier }}</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>One photo of raw food in. Freshness, nutrition and dinner out.</h1>
+      <p class="lede">
+        Upload a photo of the vegetable, fruit, meat or fish on your counter. The app identifies it,
+        scores how fresh it looks and shows you exactly which visual signals drove that score, then
+        ranks the recipes you can cook from what you already have.
+      </p>
+    </section>
+
+    <section class="card" id="upload-card">
+      <form id="analyze-form" novalidate>
+        <div class="dropzone" id="dropzone" tabindex="0" role="button"
+             aria-label="Choose or drop a food photo">
+          <input type="file" id="file-input" name="image" accept="image/*" hidden>
+          <div class="dropzone-inner" id="dropzone-empty">
+            <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true">
+              <path d="M12 16V4m0 0L7 9m5-5l5 5M4 17v2a1 1 0 001 1h14a1 1 0 001-1v-2"
+                    fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <strong>Drop a food photo here</strong>
+            <span>or click to browse - JPG, PNG or WEBP up to 12 MB</span>
+            <span class="hint">Shoot in daylight on a plain background, close enough that surface texture is visible.</span>
+          </div>
+          <img id="preview" alt="Preview of the uploaded food photo" hidden>
+        </div>
+
+        <div class="filters">
+          <label class="field">
+            <span>Diet</span>
+            <select name="diet">
+              {% for value, label in diets %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Goal</span>
+            <select name="goal">
+              {% for value, label in goals %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Difficulty</span>
+            <select name="difficulty">
+              {% for value, label in difficulties %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Max time (minutes)</span>
+            <input type="number" name="max_time" min="5" max="180" step="5" placeholder="any">
+          </label>
+
+          <label class="field field-wide">
+            <span>Also in my kitchen <em>(optional)</em></span>
+            <input type="text" name="extra" placeholder="e.g. onion, tomato, paneer, rice">
+          </label>
+
+          <label class="field field-wide">
+            <span>Allergens to avoid</span>
+            <input type="text" name="allergens" placeholder="e.g. milk, peanut{% if allergens %}; known: {{ allergens|join(', ') }}{% endif %}">
+          </label>
+        </div>
+
+        <input type="hidden" name="ingredient" id="ingredient-field" value="">
+        <input type="hidden" name="answers" id="answers-field" value="">
+
+        <div class="actions">
+          <button type="submit" class="btn-primary" id="submit-btn">Analyse photo</button>
+          <span class="actions-note" id="actions-note">Nothing leaves your machine except the request to your own server.</span>
+        </div>
+      </form>
+    </section>
+
+    <div id="status" class="status" hidden></div>
+
+    <section id="results" hidden aria-live="polite">
+      <div class="summary-bar" id="summary-bar"></div>
+
+      <div class="grid-2">
+        <article class="card panel" id="detected-panel"></article>
+        <article class="card panel" id="freshness-panel"></article>
+      </div>
+
+      <article class="card panel" id="sensory-panel" hidden></article>
+
+      <div class="grid-2">
+        <article class="card panel" id="nutrition-panel"></article>
+        <article class="card panel" id="pantry-panel"></article>
+      </div>
+
+      <section class="recipes-section">
+        <div class="section-head">
+          <h2>What you can cook</h2>
+          <span class="section-note" id="recipes-note"></span>
+        </div>
+        <div id="recipes-list" class="recipe-grid"></div>
+      </section>
+
+      <p class="disclaimer" id="disclaimer"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Built with Flask, OpenCV and plain JSON data. Nutrition figures are approximate reference
+         values from USDA FoodData Central and IFCT 2017. Not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.DS_Store
+
+# Trained weights are large; ship them separately (release asset, S3, Git LFS).
+models/*.keras
+models/*.h5
+models/*.onnx
+
+# Dataset folders you may create while training
+data/freshness/
+data/food_type/
+
+# CLIP vision encoder (89 MB) - fetch with scripts/setup_clip.py
+models/clip/*.onnx
+models/learned/*.npz

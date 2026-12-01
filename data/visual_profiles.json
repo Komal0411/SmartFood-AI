@@ -1,0 +1,703 @@
+{
+  "version": "1.0.0",
+  "note": "Visual priors used by the no-weights fallback classifier and by the freshness colour-drift check. hue_deg is the OpenCV hue in degrees (OpenCV H is 0-179, so multiply by 2). These are coarse priors, deliberately tolerant, and are the weakest link in the pipeline: replace the fallback with a fine-tuned CNN (see scripts/train_food_classifier.py) for real accuracy. Optional val_max caps how bright a class can be, so dark foods (dried beans, aubergine) cannot match a bright surface. Optional sat_max caps how saturated a class can be, so pale foods (paneer, rice, raw chicken) cannot match a vivid red fruit. hue_deg may be a list when a food legitimately comes in several colours (apple, bell pepper); the best-matching target wins.",
+  "profiles": {
+    "tomato": {
+      "hue_deg": 4,
+      "hue_tol": 14,
+      "sat_min": 0.42,
+      "val_min": 0.2,
+      "texture": "smooth"
+    },
+    "apple": {
+      "hue_deg": [
+        10,
+        78
+      ],
+      "hue_tol": 24,
+      "sat_min": 0.25,
+      "val_min": 0.15,
+      "texture": "smooth"
+    },
+    "banana": {
+      "hue_deg": 48,
+      "hue_tol": 13,
+      "sat_min": 0.3,
+      "val_min": 0.35,
+      "texture": "smooth"
+    },
+    "lemon": {
+      "hue_deg": 52,
+      "hue_tol": 11,
+      "sat_min": 0.35,
+      "val_min": 0.35,
+      "texture": "dimpled"
+    },
+    "orange": {
+      "hue_deg": 30,
+      "hue_tol": 10,
+      "sat_min": 0.45,
+      "val_min": 0.3,
+      "texture": "dimpled"
+    },
+    "mango": {
+      "hue_deg": 40,
+      "hue_tol": 16,
+      "sat_min": 0.4,
+      "val_min": 0.3,
+      "texture": "smooth"
+    },
+    "papaya": {
+      "hue_deg": 36,
+      "hue_tol": 14,
+      "sat_min": 0.3,
+      "val_min": 0.3,
+      "texture": "smooth"
+    },
+    "guava": {
+      "hue_deg": 70,
+      "hue_tol": 26,
+      "sat_min": 0.15,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "strawberry": {
+      "hue_deg": 355,
+      "hue_tol": 13,
+      "sat_min": 0.45,
+      "val_min": 0.2,
+      "texture": "seeded"
+    },
+    "potato": {
+      "hue_deg": 40,
+      "hue_tol": 22,
+      "sat_min": 0.08,
+      "sat_max": 0.55,
+      "val_min": 0.3,
+      "texture": "smooth"
+    },
+    "sweet_potato": {
+      "hue_deg": 26,
+      "hue_tol": 16,
+      "sat_min": 0.25,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "onion": {
+      "hue_deg": 30,
+      "hue_tol": 30,
+      "sat_min": 0.05,
+      "val_min": 0.25,
+      "texture": "papery"
+    },
+    "carrot": {
+      "hue_deg": 25,
+      "hue_tol": 12,
+      "sat_min": 0.45,
+      "val_min": 0.3,
+      "texture": "smooth"
+    },
+    "beetroot": {
+      "hue_deg": 340,
+      "hue_tol": 18,
+      "sat_min": 0.35,
+      "val_min": 0.12,
+      "val_max": 0.62,
+      "texture": "smooth"
+    },
+    "radish": {
+      "hue_deg": 350,
+      "hue_tol": 40,
+      "sat_min": 0.0,
+      "sat_max": 0.3,
+      "val_min": 0.55,
+      "texture": "smooth"
+    },
+    "cauliflower": {
+      "hue_deg": 40,
+      "hue_tol": 45,
+      "sat_min": 0.0,
+      "sat_max": 0.3,
+      "val_min": 0.55,
+      "texture": "grainy"
+    },
+    "cabbage": {
+      "hue_deg": 90,
+      "hue_tol": 28,
+      "sat_min": 0.1,
+      "val_min": 0.25,
+      "texture": "leafy"
+    },
+    "spinach": {
+      "hue_deg": 105,
+      "hue_tol": 20,
+      "sat_min": 0.35,
+      "val_min": 0.12,
+      "texture": "leafy"
+    },
+    "coriander": {
+      "hue_deg": 100,
+      "hue_tol": 22,
+      "sat_min": 0.35,
+      "val_min": 0.12,
+      "texture": "leafy"
+    },
+    "mint": {
+      "hue_deg": 110,
+      "hue_tol": 20,
+      "sat_min": 0.3,
+      "val_min": 0.15,
+      "texture": "leafy"
+    },
+    "curry_leaves": {
+      "hue_deg": 100,
+      "hue_tol": 26,
+      "sat_min": 0.3,
+      "val_min": 0.1,
+      "texture": "leafy"
+    },
+    "lettuce": {
+      "hue_deg": 95,
+      "hue_tol": 26,
+      "sat_min": 0.15,
+      "val_min": 0.3,
+      "texture": "leafy"
+    },
+    "spring_onion": {
+      "hue_deg": 100,
+      "hue_tol": 26,
+      "sat_min": 0.25,
+      "val_min": 0.2,
+      "texture": "leafy"
+    },
+    "broccoli": {
+      "hue_deg": 115,
+      "hue_tol": 20,
+      "sat_min": 0.3,
+      "val_min": 0.15,
+      "texture": "grainy"
+    },
+    "okra": {
+      "hue_deg": 110,
+      "hue_tol": 18,
+      "sat_min": 0.35,
+      "val_min": 0.12,
+      "texture": "ridged"
+    },
+    "brinjal": {
+      "hue_deg": 285,
+      "hue_tol": 28,
+      "sat_min": 0.2,
+      "val_min": 0.06,
+      "val_max": 0.5,
+      "texture": "glossy"
+    },
+    "bell_pepper": {
+      "hue_deg": 100,
+      "hue_tol": 40,
+      "sat_min": 0.35,
+      "val_min": 0.18,
+      "texture": "glossy"
+    },
+    "cucumber": {
+      "hue_deg": 95,
+      "hue_tol": 30,
+      "sat_min": 0.15,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "bottle_gourd": {
+      "hue_deg": 90,
+      "hue_tol": 25,
+      "sat_min": 0.1,
+      "val_min": 0.35,
+      "texture": "smooth"
+    },
+    "bitter_gourd": {
+      "hue_deg": 110,
+      "hue_tol": 20,
+      "sat_min": 0.3,
+      "val_min": 0.15,
+      "texture": "ridged"
+    },
+    "pumpkin": {
+      "hue_deg": 30,
+      "hue_tol": 13,
+      "sat_min": 0.5,
+      "val_min": 0.3,
+      "texture": "smooth"
+    },
+    "peas": {
+      "hue_deg": 100,
+      "hue_tol": 18,
+      "sat_min": 0.35,
+      "val_min": 0.2,
+      "texture": "smooth"
+    },
+    "mushroom": {
+      "hue_deg": 30,
+      "hue_tol": 40,
+      "sat_min": 0.0,
+      "sat_max": 0.35,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "sweet_corn": {
+      "hue_deg": 45,
+      "hue_tol": 13,
+      "sat_min": 0.35,
+      "val_min": 0.35,
+      "texture": "grainy"
+    },
+    "green_chilli": {
+      "hue_deg": 105,
+      "hue_tol": 20,
+      "sat_min": 0.35,
+      "val_min": 0.12,
+      "texture": "glossy"
+    },
+    "ginger": {
+      "hue_deg": 40,
+      "hue_tol": 22,
+      "sat_min": 0.1,
+      "val_min": 0.3,
+      "texture": "knobbly"
+    },
+    "garlic": {
+      "hue_deg": 350,
+      "hue_tol": 45,
+      "sat_min": 0.0,
+      "sat_max": 0.25,
+      "val_min": 0.55,
+      "texture": "papery"
+    },
+    "coconut": {
+      "hue_deg": 35,
+      "hue_tol": 32,
+      "sat_min": 0.0,
+      "val_min": 0.3,
+      "texture": "fibrous"
+    },
+    "egg": {
+      "hue_deg": 45,
+      "hue_tol": 30,
+      "sat_min": 0.0,
+      "sat_max": 0.5,
+      "val_min": 0.45,
+      "texture": "smooth"
+    },
+    "chicken": {
+      "hue_deg": 28,
+      "hue_tol": 32,
+      "sat_min": 0.0,
+      "sat_max": 0.45,
+      "val_min": 0.35,
+      "texture": "fibrous"
+    },
+    "fish": {
+      "hue_deg": 20,
+      "hue_tol": 32,
+      "sat_min": 0.0,
+      "sat_max": 0.45,
+      "val_min": 0.3,
+      "texture": "fibrous"
+    },
+    "prawn": {
+      "hue_deg": 20,
+      "hue_tol": 28,
+      "sat_min": 0.1,
+      "sat_max": 0.55,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "mutton": {
+      "hue_deg": 352,
+      "hue_tol": 26,
+      "sat_min": 0.25,
+      "sat_max": 0.65,
+      "val_min": 0.1,
+      "val_max": 0.58,
+      "texture": "fibrous"
+    },
+    "paneer": {
+      "hue_deg": 40,
+      "hue_tol": 45,
+      "sat_min": 0.0,
+      "sat_max": 0.25,
+      "val_min": 0.6,
+      "texture": "crumbly"
+    },
+    "tofu": {
+      "hue_deg": 40,
+      "hue_tol": 45,
+      "sat_min": 0.0,
+      "sat_max": 0.25,
+      "val_min": 0.55,
+      "texture": "crumbly"
+    },
+    "curd": {
+      "hue_deg": 40,
+      "hue_tol": 45,
+      "sat_min": 0.0,
+      "sat_max": 0.2,
+      "val_min": 0.6,
+      "texture": "smooth"
+    },
+    "milk": {
+      "hue_deg": 40,
+      "hue_tol": 45,
+      "sat_min": 0.0,
+      "sat_max": 0.15,
+      "val_min": 0.7,
+      "texture": "smooth"
+    },
+    "cheese": {
+      "hue_deg": 42,
+      "hue_tol": 20,
+      "sat_min": 0.35,
+      "sat_max": 0.6,
+      "val_min": 0.4,
+      "texture": "smooth"
+    },
+    "rice": {
+      "hue_deg": 40,
+      "hue_tol": 45,
+      "sat_min": 0.0,
+      "sat_max": 0.3,
+      "val_min": 0.6,
+      "texture": "grainy"
+    },
+    "wheat_flour": {
+      "hue_deg": 42,
+      "hue_tol": 30,
+      "sat_min": 0.0,
+      "sat_max": 0.3,
+      "val_min": 0.55,
+      "texture": "powdery"
+    },
+    "oats": {
+      "hue_deg": 40,
+      "hue_tol": 30,
+      "sat_min": 0.0,
+      "sat_max": 0.3,
+      "val_min": 0.5,
+      "texture": "flaky"
+    },
+    "bread": {
+      "hue_deg": 35,
+      "hue_tol": 20,
+      "sat_min": 0.15,
+      "sat_max": 0.55,
+      "val_min": 0.35,
+      "texture": "porous"
+    },
+    "toor_dal": {
+      "hue_deg": 45,
+      "hue_tol": 15,
+      "sat_min": 0.35,
+      "val_min": 0.4,
+      "texture": "grainy"
+    },
+    "moong_dal": {
+      "hue_deg": 50,
+      "hue_tol": 18,
+      "sat_min": 0.2,
+      "val_min": 0.4,
+      "texture": "grainy"
+    },
+    "masoor_dal": {
+      "hue_deg": 12,
+      "hue_tol": 15,
+      "sat_min": 0.4,
+      "val_min": 0.3,
+      "val_max": 0.66,
+      "texture": "grainy"
+    },
+    "chickpea": {
+      "hue_deg": 40,
+      "hue_tol": 18,
+      "sat_min": 0.2,
+      "val_min": 0.35,
+      "texture": "grainy"
+    },
+    "kidney_bean": {
+      "hue_deg": 355,
+      "hue_tol": 20,
+      "sat_min": 0.35,
+      "val_min": 0.12,
+      "val_max": 0.55,
+      "texture": "smooth"
+    },
+    "soya_chunk": {
+      "hue_deg": 35,
+      "hue_tol": 25,
+      "sat_min": 0.15,
+      "val_min": 0.3,
+      "texture": "porous"
+    },
+    "peanut": {
+      "hue_deg": 30,
+      "hue_tol": 22,
+      "sat_min": 0.2,
+      "val_min": 0.25,
+      "val_max": 0.78,
+      "texture": "smooth"
+    },
+    "almond": {
+      "hue_deg": 28,
+      "hue_tol": 20,
+      "sat_min": 0.15,
+      "val_min": 0.25,
+      "val_max": 0.8,
+      "texture": "ridged"
+    },
+    "turmeric": {
+      "hue_deg": 25,
+      "hue_tol": 12,
+      "sat_min": 0.6,
+      "val_min": 0.4,
+      "texture": "powdery"
+    },
+    "green_beans": {
+      "hue_deg": 100,
+      "hue_tol": 22,
+      "sat_min": 0.3,
+      "val_min": 0.2,
+      "texture": "smooth"
+    },
+    "fenugreek_leaves": {
+      "hue_deg": 100,
+      "hue_tol": 22,
+      "sat_min": 0.3,
+      "val_min": 0.12,
+      "texture": "leafy"
+    },
+    "drumstick": {
+      "hue_deg": 105,
+      "hue_tol": 22,
+      "sat_min": 0.3,
+      "val_min": 0.15,
+      "texture": "ridged"
+    },
+    "ridge_gourd": {
+      "hue_deg": 95,
+      "hue_tol": 25,
+      "sat_min": 0.15,
+      "val_min": 0.3,
+      "texture": "ridged"
+    },
+    "besan": {
+      "hue_deg": 45,
+      "hue_tol": 14,
+      "sat_min": 0.45,
+      "val_min": 0.45,
+      "texture": "powdery"
+    },
+    "chana_dal": {
+      "hue_deg": 45,
+      "hue_tol": 14,
+      "sat_min": 0.35,
+      "val_min": 0.4,
+      "texture": "grainy"
+    },
+    "poha": {
+      "hue_deg": 42,
+      "hue_tol": 30,
+      "sat_min": 0.0,
+      "sat_max": 0.3,
+      "val_min": 0.55,
+      "texture": "flaky"
+    },
+    "rava": {
+      "hue_deg": 42,
+      "hue_tol": 26,
+      "sat_min": 0.0,
+      "sat_max": 0.32,
+      "val_min": 0.5,
+      "texture": "grainy"
+    },
+    "urad_dal": {
+      "hue_deg": 42,
+      "hue_tol": 28,
+      "sat_min": 0.0,
+      "sat_max": 0.3,
+      "val_min": 0.45,
+      "texture": "grainy"
+    },
+    "pear": {
+      "hue_deg": 55,
+      "hue_tol": 20,
+      "sat_min": 0.15,
+      "val_min": 0.35,
+      "texture": "smooth"
+    },
+    "kiwi": {
+      "hue_deg": 75,
+      "hue_tol": 25,
+      "sat_min": 0.25,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "melon": {
+      "hue_deg": 45,
+      "hue_tol": 22,
+      "sat_min": 0.25,
+      "val_min": 0.4,
+      "texture": "dimpled"
+    },
+    "pineapple": {
+      "hue_deg": 45,
+      "hue_tol": 18,
+      "sat_min": 0.45,
+      "val_min": 0.35,
+      "texture": "ridged"
+    },
+    "pomegranate": {
+      "hue_deg": 8,
+      "hue_tol": 20,
+      "sat_min": 0.45,
+      "val_min": 0.15,
+      "texture": "smooth"
+    },
+    "grapes": {
+      "hue_deg": 300,
+      "hue_tol": 40,
+      "sat_min": 0.2,
+      "val_min": 0.1,
+      "texture": "smooth"
+    },
+    "avocado": {
+      "hue_deg": 90,
+      "hue_tol": 35,
+      "sat_min": 0.3,
+      "val_min": 0.12,
+      "texture": "smooth"
+    },
+    "plum": {
+      "hue_deg": 310,
+      "hue_tol": 35,
+      "sat_min": 0.25,
+      "val_min": 0.1,
+      "texture": "smooth"
+    },
+    "peach": {
+      "hue_deg": 25,
+      "hue_tol": 18,
+      "sat_min": 0.35,
+      "val_min": 0.35,
+      "texture": "smooth"
+    },
+    "nectarine": {
+      "hue_deg": 15,
+      "hue_tol": 18,
+      "sat_min": 0.4,
+      "val_min": 0.3,
+      "texture": "smooth"
+    },
+    "fig": {
+      "hue_deg": 320,
+      "hue_tol": 35,
+      "sat_min": 0.25,
+      "val_min": 0.1,
+      "texture": "smooth"
+    },
+    "blueberry": {
+      "hue_deg": 250,
+      "hue_tol": 40,
+      "sat_min": 0.2,
+      "val_min": 0.08,
+      "texture": "smooth"
+    },
+    "raspberry": {
+      "hue_deg": 345,
+      "hue_tol": 20,
+      "sat_min": 0.45,
+      "val_min": 0.2,
+      "texture": "seeded"
+    },
+    "dragon_fruit": {
+      "hue_deg": 340,
+      "hue_tol": 30,
+      "sat_min": 0.4,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "passion_fruit": {
+      "hue_deg": 320,
+      "hue_tol": 30,
+      "sat_min": 0.4,
+      "val_min": 0.15,
+      "texture": "smooth"
+    },
+    "lime": {
+      "hue_deg": 70,
+      "hue_tol": 25,
+      "sat_min": 0.4,
+      "val_min": 0.3,
+      "texture": "smooth"
+    },
+    "red_grapefruit": {
+      "hue_deg": 20,
+      "hue_tol": 20,
+      "sat_min": 0.4,
+      "val_min": 0.3,
+      "texture": "dimpled"
+    },
+    "turnip": {
+      "hue_deg": 45,
+      "hue_tol": 40,
+      "sat_min": 0.05,
+      "val_min": 0.45,
+      "texture": "smooth"
+    },
+    "leek": {
+      "hue_deg": 95,
+      "hue_tol": 30,
+      "sat_min": 0.25,
+      "val_min": 0.3,
+      "texture": "leafy"
+    },
+    "asparagus": {
+      "hue_deg": 95,
+      "hue_tol": 30,
+      "sat_min": 0.3,
+      "val_min": 0.2,
+      "texture": "ridged"
+    },
+    "zucchini": {
+      "hue_deg": 100,
+      "hue_tol": 25,
+      "sat_min": 0.35,
+      "val_min": 0.25,
+      "texture": "smooth"
+    },
+    "soybean": {
+      "hue_deg": 100,
+      "hue_tol": 25,
+      "sat_min": 0.3,
+      "val_min": 0.2,
+      "texture": "smooth"
+    },
+    "amaranth": {
+      "hue_deg": 100,
+      "hue_tol": 25,
+      "sat_min": 0.35,
+      "val_min": 0.12,
+      "texture": "leafy"
+    },
+    "sponge_gourd": {
+      "hue_deg": 95,
+      "hue_tol": 25,
+      "sat_min": 0.12,
+      "val_min": 0.35,
+      "texture": "ridged"
+    },
+    "spiny_gourd": {
+      "hue_deg": 100,
+      "hue_tol": 25,
+      "sat_min": 0.3,
+      "val_min": 0.15,
+      "texture": "ridged"
+    }
+  }
+}

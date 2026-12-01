@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rasoi Lens — What can I cook with this?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF3E4;
+    --bg-panel:#FFFDF8;
+    --ink:#2E2013;
+    --ink-soft:#5B4C3A;
+    --muted:#8A7A63;
+    --line:#E6D9C0;
+    --turmeric:#C8940F;
+    --turmeric-soft:#F1DFA8;
+    --chili:#A32F1F;
+    --chili-soft:#F3D9D2;
+    --curry:#45633A;
+    --curry-soft:#DCE6D3;
+    --steel:#3E5C68;
+    --steel-soft:#D9E4E6;
+    --radius-sm:6px;
+    --radius-md:10px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Work Sans',sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    margin:0;
+    color:var(--ink);
+  }
+  a{color:inherit;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+
+  /* ---------- header ---------- */
+  header.top{padding:36px 24px 18px;border-bottom:1px solid var(--line);}
+  .top-inner{max-width:1080px;margin:0 auto;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+  .mark{
+    width:38px;height:38px;border-radius:50%;
+    background:conic-gradient(from 200deg,var(--turmeric),var(--chili),var(--curry),var(--turmeric));
+    flex:0 0 auto;
+  }
+  .top-title{font-size:22px;letter-spacing:.2px;}
+  .top-sub{color:var(--muted);font-size:14.5px;margin-left:auto;max-width:360px;text-align:right;}
+
+  /* ---------- hero / upload ---------- */
+  .hero{padding:44px 24px 20px;}
+  .hero-grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:start;}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+  .hero h1{font-size:clamp(30px,4vw,42px);line-height:1.12;max-width:520px;}
+  .hero p.lede{color:var(--ink-soft);font-size:16.5px;margin-top:14px;max-width:460px;}
+
+  .filters{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap;}
+  .filters label{font-size:13px;color:var(--muted);display:block;margin-bottom:5px;}
+  select{
+    font-family:'Work Sans',sans-serif;font-size:14px;padding:9px 12px;
+    border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--bg-panel);color:var(--ink);
+  }
+
+  .dropzone{
+    background:var(--bg-panel);
+    border:1.5px dashed var(--muted);
+    border-radius:var(--radius-md);
+    padding:26px;
+    text-align:center;
+    cursor:pointer;
+    transition:border-color .15s ease, background .15s ease;
+    position:relative;
+  }
+  .dropzone.drag{border-color:var(--chili);background:var(--chili-soft);}
+  .dropzone input{display:none;}
+  .dz-icon{font-size:30px;margin-bottom:6px;}
+  .dz-title{font-weight:600;font-size:15.5px;}
+  .dz-sub{color:var(--muted);font-size:13px;margin-top:4px;}
+  .preview-wrap{margin-top:14px;}
+  .preview-wrap img{max-width:100%;border-radius:var(--radius-sm);display:block;border:1px solid var(--line);}
+
+  .btn{
+    font-family:'Work Sans',sans-serif;font-weight:600;font-size:14.5px;
+    padding:12px 20px;border-radius:999px;border:none;cursor:pointer;
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .btn-primary{background:var(--ink);color:var(--bg-panel);}
+  .btn-primary:disabled{background:var(--muted);cursor:not-allowed;}
+  .btn-ghost{background:transparent;color:var(--ink-soft);border:1px solid var(--line);}
+  .btn-row{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+  .spinner{width:15px;height:15px;border-radius:50%;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;animation:spin .7s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+
+  .status-line{font-size:13.5px;color:var(--muted);margin-top:10px;min-height:18px;}
+
+  /* ---------- ingredient chips ---------- */
+  section.ingredients{padding:8px 24px 10px;}
+  .panel{max-width:1080px;margin:0 auto;background:var(--bg-panel);border:1px solid var(--line);border-radius:var(--radius-md);padding:22px 24px;}
+  .panel h3{font-size:17px;}
+  .panel-sub{color:var(--muted);font-size:13.5px;margin-top:3px;}
+  .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  .chip{
+    display:inline-flex;align-items:center;gap:7px;
+    background:var(--turmeric-soft);border:1px solid #E3C168;color:#5B4300;
+    padding:6px 8px 6px 12px;border-radius:999px;font-size:13.5px;
+  }
+  .chip.warn{background:var(--chili-soft);border-color:#DDB2A8;color:var(--chili);}
+  .chip button{
+    background:rgba(0,0,0,.08);border:none;border-radius:50%;width:18px;height:18px;
+    cursor:pointer;font-size:11px;line-height:1;color:inherit;
+  }
+  .add-chip-row{display:flex;gap:8px;margin-top:14px;}
+  .add-chip-row input{
+    flex:1;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);
+    font-family:'Work Sans',sans-serif;font-size:13.5px;background:#fff;
+  }
+
+  /* ---------- verification queue ---------- */
+  section.verify{padding:10px 24px;}
+  .vq-item{border-top:1px solid var(--line);padding:16px 0;}
+  .vq-item:first-child{border-top:none;}
+  .vq-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
+  .vq-name{font-weight:600;text-transform:capitalize;}
+  .vq-tag{font-size:11.5px;color:var(--muted);background:var(--steel-soft);padding:2px 8px;border-radius:999px;}
+  .vq-q{margin-top:6px;font-size:14px;color:var(--ink-soft);}
+  .opt-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+  .opt-btn{
+    font-family:'Work Sans',sans-serif;font-size:13.5px;padding:8px 14px;border-radius:999px;
+    border:1px solid var(--line);background:#fff;cursor:pointer;
+  }
+  .opt-btn.picked{background:var(--curry);border-color:var(--curry);color:#fff;}
+  .vq-result{margin-top:8px;font-size:13px;color:var(--curry);}
+
+  /* ---------- results ---------- */
+  section.results{padding:30px 24px 70px;}
+  .results-head{max-width:1080px;margin:0 auto 18px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;}
+  .results-head h2{font-size:23px;}
+  .results-count{color:var(--muted);font-size:13.5px;}
+  .dish-list{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+  .dish{
+    background:var(--bg-panel);border:1px solid var(--line);border-radius:var(--radius-md);
+    padding:20px 22px;border-left:5px solid var(--curry);
+  }
+  .dish.diff-Medium{border-left-color:var(--turmeric);}
+  .dish.diff-Hard{border-left-color:var(--chili);}
+  .dish-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;}
+  .dish-name{font-size:19px;}
+  .dish-region{color:var(--muted);font-size:13px;margin-top:2px;}
+  .match-badge{
+    font-size:12.5px;font-weight:600;color:var(--curry);background:var(--curry-soft);
+    padding:4px 10px;border-radius:999px;white-space:nowrap;
+  }
+  .badge-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+  .badge{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--steel-soft);color:var(--steel);}
+  .badge.time{background:var(--turmeric-soft);color:#6B4E00;}
+  .badge.diff{background:#fff;border:1px solid var(--line);color:var(--ink-soft);}
+  .badge.diet-Veg{background:var(--curry-soft);color:var(--curry);}
+  .badge.diet-Non-Veg{background:var(--chili-soft);color:var(--chili);}
+
+  .have-need{display:flex;gap:24px;margin-top:14px;flex-wrap:wrap;font-size:13.5px;}
+  .have-need .col b{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);font-weight:600;margin-bottom:4px;}
+  .pill-mini{display:inline-block;background:var(--curry-soft);color:var(--curry);padding:2px 8px;border-radius:999px;margin:2px 4px 0 0;font-size:12px;}
+  .pill-mini.need{background:var(--chili-soft);color:var(--chili);}
+
+  details.dish-more{margin-top:14px;}
+  details.dish-more summary{cursor:pointer;font-size:13.5px;color:var(--steel);font-weight:600;}
+  .nutri-row{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap;}
+  .nutri-item{font-size:13px;color:var(--ink-soft);}
+  .nutri-item b{display:block;font-size:16px;color:var(--ink);font-family:'Fraunces',serif;}
+  .steps{margin:12px 0 0;padding-left:18px;font-size:13.5px;color:var(--ink-soft);}
+  .steps li{margin-bottom:4px;}
+  .sides-line{margin-top:10px;font-size:13.5px;color:var(--ink-soft);}
+  .sides-line b{color:var(--ink);}
+
+  .empty-note{max-width:1080px;margin:0 auto;color:var(--muted);font-size:14px;padding:20px 0;}
+  footer.disclaimer{max-width:1080px;margin:0 auto;padding:20px 24px 60px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);margin-top:20px;}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="mark"></div>
+    <div class="top-title">Rasoi Lens</div>
+    <div class="top-sub">Photograph what's in your kitchen. Get real Indian dishes you can actually cook with it.</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <h1>What can I cook with what I already have?</h1>
+      <p class="lede">Upload a photo of your vegetables, fruits, dals or spices. Rasoi Lens reads what's in the frame, checks a few things a camera can't see, and hands you dishes sized to your time and skill.</p>
+
+      <div class="filters">
+        <div>
+          <label for="timeFilter">Time you have</label>
+          <select id="timeFilter">
+            <option value="0">Any time</option>
+            <option value="15">Under 15 min</option>
+            <option value="30">Under 30 min</option>
+            <option value="45">Under 45 min</option>
+          </select>
+        </div>
+        <div>
+          <label for="dietFilter">Diet</label>
+          <select id="dietFilter">
+            <option value="any">Any</option>
+            <option value="Veg">Vegetarian only</option>
+          </select>
+        </div>
+        <div>
+          <label for="diffFilter">Skill level</label>
+          <select id="diffFilter">
+            <option value="any">Any</option>
+            <option value="Easy">Easy only</option>
+            <option value="Medium">Easy + Medium</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="dropzone" id="dropzone">
+        <input type="file" id="fileInput" accept="image/*">
+        <div class="dz-icon">📷</div>
+        <div class="dz-title">Drop a photo, or tap to upload</div>
+        <div class="dz-sub">Uncooked vegetables, fruits, dals, spices — one photo or several items together</div>
+        <div class="preview-wrap" id="previewWrap" style="display:none;"><img id="previewImg" alt="uploaded preview"></div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="analyzeBtn" disabled>Identify ingredients</button>
+        <button class="btn btn-ghost" id="resetBtn">Start over</button>
+      </div>
+      <div class="status-line" id="statusLine"></div>
+    </div>
+  </div>
+</section>
+
+<section class="ingredients" id="ingredientsSection" style="display:none;">
+  <div class="panel">
+    <h3>Your pantry from this photo</h3>
+    <div class="panel-sub">Tap the × to remove anything wrong, or add something the photo missed.</div>
+    <div class="chip-row" id="chipRow"></div>
+    <div class="add-chip-row">
+      <input type="text" id="addChipInput" placeholder="e.g. paneer, mustard seeds, ginger">
+      <button class="btn btn-ghost" id="addChipBtn">Add</button>
+    </div>
+  </div>
+</section>
+
+<section class="verify" id="verifySection" style="display:none;">
+  <div class="panel">
+    <h3>Quick check — a photo can't tell us everything</h3>
+    <div class="panel-sub" id="verifySub">A couple of items look similar in photos, or their freshness needs a touch/smell test.</div>
+    <div id="verifyList"></div>
+  </div>
+</section>
+
+<section class="results" id="resultsSection" style="display:none;">
+  <div class="results-head">
+    <h2>Dishes you can make</h2>
+    <div class="results-count" id="resultsCount"></div>
+  </div>
+  <div class="dish-list" id="dishList"></div>
+  <div class="empty-note" id="emptyNote" style="display:none;"></div>
+</section>
+
+<footer class="disclaimer">
+  Freshness checks here are a helpful estimate based on what's visible in the photo plus your own quick sensory check — not a food-safety guarantee. When in doubt about spoilage, trust your senses over the app.
+</footer>
+
+<script>
+/* ===================== DATA ===================== */
+const RECIPES = [{"id":"aloo-jeera","name":"Aloo Jeera","region":"North Indian","diet":"Veg","main":["potato"],"optional":["coriander leaves","green chili"],"spices":["cumin seeds","turmeric","red chili powder","salt","oil"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":180,"protein":3,"carbs":30,"fat":6,"fiber":3},"sides":["Roti","Dal","Curd"],"steps":["Boil and cube potatoes.","Heat oil, splutter cumin seeds.","Add potatoes, turmeric, chili powder, salt.","Toss on high heat 5 min, garnish with coriander."],"tags":["quick","beginner"]},{"id":"bhindi-masala","name":"Bhindi Masala","region":"North Indian","diet":"Veg","main":["okra","onion","tomato"],"optional":["garlic","green chili"],"spices":["cumin seeds","turmeric","coriander powder","red chili powder","salt","oil"],"prepMin":10,"cookMin":20,"totalMin":30,"difficulty":"Medium","servings":3,"nutrition":{"cal":150,"protein":3,"carbs":14,"fat":9,"fiber":5},"sides":["Roti","Jeera Rice"],"steps":["Wash and dry okra completely, slice.","Saute okra alone till slightly crisp, set aside.","Saute onion, tomato with spices.","Add okra back, mix gently, cook 5 min uncovered."],"tags":["needs-dry-okra"]},{"id":"baingan-bharta","name":"Baingan Bharta","region":"North Indian","diet":"Veg","main":["brinjal","onion","tomato"],"optional":["garlic","green chili"],"spices":["cumin seeds","turmeric","red chili powder","salt","oil","coriander leaves"],"prepMin":10,"cookMin":25,"totalMin":35,"difficulty":"Medium","servings":3,"nutrition":{"cal":140,"protein":3,"carbs":15,"fat":8,"fiber":6},"sides":["Roti","Onion Salad"],"steps":["Roast whole brinjal over flame or oven till skin chars.","Peel and mash the pulp.","Saute onion, tomato, garlic, spices.","Add mashed brinjal, cook 8-10 min, garnish."],"tags":["smoky","roasting-needed"]},{"id":"palak-paneer","name":"Palak Paneer","region":"North Indian","diet":"Veg","main":["spinach","paneer","onion","tomato"],"optional":["garlic","ginger","green chili"],"spices":["cumin seeds","garam masala","salt","oil"],"prepMin":15,"cookMin":20,"totalMin":35,"difficulty":"Medium","servings":3,"nutrition":{"cal":260,"protein":12,"carbs":12,"fat":18,"fiber":4},"sides":["Roti","Jeera Rice"],"steps":["Blanch spinach 2 min, blend to puree.","Saute onion, tomato, garlic, ginger.","Add spinach puree, simmer 8 min.","Add paneer cubes, garam masala, simmer 3 min."],"tags":["protein-rich"]},{"id":"chana-masala","name":"Chana Masala","region":"North Indian","diet":"Veg","main":["chickpeas","onion","tomato"],"optional":["garlic","ginger","green chili"],"spices":["cumin seeds","coriander powder","garam masala","red chili powder","salt","oil"],"prepMin":10,"cookMin":25,"totalMin":35,"difficulty":"Medium","servings":4,"nutrition":{"cal":220,"protein":10,"carbs":32,"fat":6,"fiber":8},"sides":["Rice","Bhature","Onion Salad"],"steps":["Use soaked/boiled or canned chickpeas.","Saute onion, tomato, garlic, ginger, spices.","Add chickpeas with a little water, simmer 15 min.","Mash a few chickpeas to thicken, garnish."],"tags":["protein-rich","make-ahead"]},{"id":"aloo-gobi","name":"Aloo Gobi","region":"North Indian","diet":"Veg","main":["potato","cauliflower"],"optional":["tomato","green chili","coriander leaves"],"spices":["cumin seeds","turmeric","coriander powder","salt","oil"],"prepMin":10,"cookMin":20,"totalMin":30,"difficulty":"Easy","servings":3,"nutrition":{"cal":170,"protein":4,"carbs":26,"fat":6,"fiber":4},"sides":["Roti","Dal"],"steps":["Cut potato and cauliflower into similar-sized pieces.","Splutter cumin, add vegetables and spices.","Cover and cook on low heat 15 min, stirring occasionally.","Garnish with coriander."],"tags":["classic","beginner"]},{"id":"mix-veg-curry","name":"Mixed Vegetable Curry","region":"North Indian","diet":"Veg","main":["potato","carrot","peas","tomato"],"optional":["cauliflower","green beans","capsicum"],"spices":["cumin seeds","turmeric","coriander powder","garam masala","salt","oil"],"prepMin":15,"cookMin":20,"totalMin":35,"difficulty":"Easy","servings":4,"nutrition":{"cal":160,"protein":4,"carbs":22,"fat":6,"fiber":5},"sides":["Roti","Rice"],"steps":["Chop all vegetables to similar size.","Saute onion-tomato base with spices.","Add vegetables, a splash of water, cover and cook 15 min.","Finish with garam masala."],"tags":["use-up-leftovers","flexible"]},{"id":"lauki-chana-dal","name":"Lauki Chana Dal","region":"North Indian","diet":"Veg","main":["bottle gourd","chana dal"],"optional":["tomato","green chili"],"spices":["cumin seeds","turmeric","salt","oil"],"prepMin":10,"cookMin":25,"totalMin":35,"difficulty":"Medium","servings":3,"nutrition":{"cal":190,"protein":9,"carbs":26,"fat":5,"fiber":6},"sides":["Roti","Rice"],"steps":["Soak chana dal 30 min.","Pressure cook dal with lauki, turmeric, salt.","Prepare tempering with cumin seeds and add on top.","Simmer 5 min, garnish."],"tags":["light","digestive-friendly"]},{"id":"karela-fry","name":"Karela Sabzi","region":"North Indian","diet":"Veg","main":["bitter gourd"],"optional":["onion","potato"],"spices":["turmeric","red chili powder","coriander powder","salt","oil"],"prepMin":15,"cookMin":20,"totalMin":35,"difficulty":"Medium","servings":3,"nutrition":{"cal":130,"protein":3,"carbs":14,"fat":8,"fiber":5},"sides":["Roti","Dal"],"steps":["Slice karela thin, salt and rest 15 min to reduce bitterness, squeeze dry.","Shallow fry till crisp edges form.","Add spices and toss.","Serve hot."],"tags":["acquired-taste","needs-prep-step"]},{"id":"pumpkin-sabzi","name":"Kaddu ki Sabzi","region":"North Indian","diet":"Veg","main":["pumpkin"],"optional":["tomato","green chili"],"spices":["mustard seeds","cumin seeds","turmeric","salt","oil"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":110,"protein":2,"carbs":18,"fat":4,"fiber":3},"sides":["Roti","Dal Rice"],"steps":["Cube pumpkin.","Temper mustard and cumin seeds in oil.","Add pumpkin, turmeric, salt, cover and cook till soft.","Mash lightly and serve."],"tags":["quick","mildly-sweet"]},{"id":"capsicum-masala","name":"Capsicum Masala","region":"North Indian","diet":"Veg","main":["capsicum","onion","tomato"],"optional":["potato"],"spices":["cumin seeds","turmeric","coriander powder","salt","oil"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":130,"protein":2,"carbs":14,"fat":7,"fiber":3},"sides":["Roti","Paratha"],"steps":["Slice capsicum and onion.","Saute onion till translucent, add tomato and spices.","Add capsicum, cook on high heat 5-6 min to keep crunch.","Serve immediately."],"tags":["quick","crunchy"]},{"id":"cabbage-sabzi","name":"Cabbage Poriyal","region":"South Indian","diet":"Veg","main":["cabbage"],"optional":["carrot","green chili"],"spices":["mustard seeds","urad dal","curry leaves","turmeric","salt","oil","coconut"],"prepMin":10,"cookMin":12,"totalMin":22,"difficulty":"Easy","servings":3,"nutrition":{"cal":120,"protein":3,"carbs":12,"fat":7,"fiber":4},"sides":["Rice","Sambar"],"steps":["Shred cabbage finely.","Temper mustard seeds, urad dal, curry leaves.","Add cabbage, turmeric, salt, cook covered 8 min.","Finish with grated coconut."],"tags":["quick","south-indian-style"]},{"id":"beans-poriyal","name":"Green Beans Poriyal","region":"South Indian","diet":"Veg","main":["green beans"],"optional":["carrot"],"spices":["mustard seeds","urad dal","curry leaves","turmeric","salt","oil","coconut"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":110,"protein":3,"carbs":11,"fat":6,"fiber":4},"sides":["Rice","Sambar","Curd Rice"],"steps":["Finely chop beans.","Temper mustard, urad dal, curry leaves.","Add beans, turmeric, salt, splash of water, cover and cook.","Top with coconut."],"tags":["quick"]},{"id":"sambar","name":"Sambar","region":"South Indian","diet":"Veg","main":["toor dal","tomato"],"optional":["carrot","bottle gourd","drumstick","pumpkin","green beans"],"spices":["mustard seeds","curry leaves","turmeric","hing","salt","oil"],"prepMin":10,"cookMin":30,"totalMin":40,"difficulty":"Medium","servings":4,"nutrition":{"cal":150,"protein":8,"carbs":20,"fat":4,"fiber":6},"sides":["Rice","Idli","Dosa"],"steps":["Pressure cook toor dal till soft.","Boil vegetables with tamarind water and sambar powder.","Add cooked dal, simmer 10 min.","Temper mustard seeds and curry leaves on top."],"tags":["staple","batch-cook"]},{"id":"rasam","name":"Tomato Rasam","region":"South Indian","diet":"Veg","main":["tomato"],"optional":["garlic","coriander leaves"],"spices":["mustard seeds","cumin seeds","curry leaves","turmeric","hing","salt"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":4,"nutrition":{"cal":60,"protein":2,"carbs":8,"fat":2,"fiber":2},"sides":["Rice","Papad"],"steps":["Boil tomatoes with turmeric and a little tamarind water.","Mash lightly.","Temper mustard, cumin, curry leaves, hing.","Simmer 5 min, garnish with coriander."],"tags":["comfort-food","light"]},{"id":"moong-dal-tadka","name":"Moong Dal Tadka","region":"North Indian","diet":"Veg","main":["moong dal","tomato"],"optional":["garlic","green chili"],"spices":["cumin seeds","turmeric","hing","salt","oil"],"prepMin":5,"cookMin":20,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":170,"protein":10,"carbs":24,"fat":4,"fiber":6},"sides":["Rice","Roti"],"steps":["Pressure cook moong dal with turmeric and salt.","Prepare tempering with cumin, garlic, chili.","Pour tempering over dal.","Simmer 3-4 min, garnish."],"tags":["quick","protein-rich","beginner"]},{"id":"masoor-dal","name":"Masoor Dal","region":"North Indian","diet":"Veg","main":["masoor dal","onion","tomato"],"optional":["garlic","ginger"],"spices":["cumin seeds","turmeric","red chili powder","salt","oil"],"prepMin":5,"cookMin":20,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":180,"protein":11,"carbs":25,"fat":4,"fiber":6},"sides":["Rice","Roti"],"steps":["Pressure cook masoor dal with turmeric.","Saute onion, tomato, garlic, ginger, spices.","Mix into the cooked dal, simmer 5 min.","Garnish with coriander."],"tags":["quick","protein-rich"]},{"id":"rajma","name":"Rajma Masala","region":"North Indian","diet":"Veg","main":["rajma","onion","tomato"],"optional":["garlic","ginger"],"spices":["cumin seeds","coriander powder","garam masala","red chili powder","salt","oil"],"prepMin":15,"cookMin":30,"totalMin":45,"difficulty":"Medium","servings":4,"nutrition":{"cal":230,"protein":11,"carbs":30,"fat":6,"fiber":9},"sides":["Rice"],"steps":["Use soaked/boiled or canned rajma.","Saute onion, tomato, garlic, ginger till oil separates.","Add rajma with a little water, simmer 20 min.","Mash a few beans to thicken."],"tags":["needs-soaking","weekend-cook"]},{"id":"jeera-rice","name":"Jeera Rice","region":"North Indian","diet":"Veg","main":["rice"],"optional":[],"spices":["cumin seeds","salt","oil","ghee"],"prepMin":5,"cookMin":20,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":210,"protein":4,"carbs":40,"fat":5,"fiber":1},"sides":["Dal","Any Curry"],"steps":["Wash and soak rice 15 min.","Splutter cumin seeds in ghee.","Add rice and water, cook till done.","Fluff and serve."],"tags":["quick","beginner","side-dish"]},{"id":"veg-pulao","name":"Vegetable Pulao","region":"North Indian","diet":"Veg","main":["rice","peas","carrot"],"optional":["potato","cauliflower","onion"],"spices":["cumin seeds","garam masala","salt","oil"],"prepMin":15,"cookMin":25,"totalMin":40,"difficulty":"Medium","servings":4,"nutrition":{"cal":260,"protein":5,"carbs":48,"fat":6,"fiber":3},"sides":["Raita","Papad"],"steps":["Soak rice 20 min.","Saute vegetables with whole spices.","Add rice and water, cook covered till done.","Rest 5 min before fluffing."],"tags":["one-pot","crowd-pleaser"]},{"id":"curd-rice","name":"Curd Rice","region":"South Indian","diet":"Veg","main":["rice","curd"],"optional":["carrot","coriander leaves"],"spices":["mustard seeds","curry leaves","green chili","salt","oil"],"prepMin":10,"cookMin":5,"totalMin":15,"difficulty":"Easy","servings":3,"nutrition":{"cal":220,"protein":6,"carbs":34,"fat":6,"fiber":1},"sides":["Pickle","Papad"],"steps":["Mash cooked rice slightly, mix with curd and milk.","Temper mustard seeds and curry leaves.","Mix tempering into rice.","Chill 15 min before serving if possible."],"tags":["no-cook-finish","cooling","beginner"]},{"id":"paneer-butter-masala","name":"Paneer Butter Masala","region":"North Indian","diet":"Veg","main":["paneer","tomato","onion"],"optional":["cashew"],"spices":["garam masala","red chili powder","salt","oil","ghee"],"prepMin":15,"cookMin":25,"totalMin":40,"difficulty":"Medium","servings":3,"nutrition":{"cal":320,"protein":13,"carbs":14,"fat":24,"fiber":3},"sides":["Naan","Jeera Rice"],"steps":["Saute onion, tomato, cashew till soft, cool and blend smooth.","Cook the puree with spices till oil separates.","Add paneer cubes and a splash of cream.","Simmer 5 min, finish with butter."],"tags":["restaurant-style","rich"]},{"id":"kadai-paneer","name":"Kadai Paneer","region":"North Indian","diet":"Veg","main":["paneer","capsicum","onion","tomato"],"optional":[],"spices":["coriander powder","garam masala","red chili powder","salt","oil"],"prepMin":15,"cookMin":20,"totalMin":35,"difficulty":"Medium","servings":3,"nutrition":{"cal":280,"protein":13,"carbs":12,"fat":20,"fiber":3},"sides":["Roti","Naan"],"steps":["Roast and coarsely crush coriander seeds.","Saute onion, capsicum till slightly charred.","Add tomato puree and spices, cook till thick.","Add paneer, toss and serve."],"tags":["restaurant-style"]},{"id":"egg-bhurji","name":"Egg Bhurji","region":"North Indian","diet":"Non-Veg","main":["egg","onion","tomato"],"optional":["capsicum","green chili"],"spices":["turmeric","red chili powder","salt","oil"],"prepMin":5,"cookMin":10,"totalMin":15,"difficulty":"Easy","servings":2,"nutrition":{"cal":190,"protein":13,"carbs":6,"fat":13,"fiber":2},"sides":["Pav","Toast"],"steps":["Saute onion, tomato, capsicum with spices.","Add beaten eggs.","Scramble on medium heat till just set.","Serve hot."],"tags":["quick","protein-rich","beginner"]},{"id":"mushroom-masala","name":"Mushroom Masala","region":"North Indian","diet":"Veg","main":["mushroom","onion","tomato"],"optional":["capsicum","garlic"],"spices":["cumin seeds","coriander powder","garam masala","salt","oil"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":140,"protein":5,"carbs":10,"fat":9,"fiber":3},"sides":["Roti","Rice"],"steps":["Slice mushrooms.","Saute onion, tomato, garlic, spices till thick.","Add mushrooms, cook 8 min till they release and reabsorb water.","Garnish and serve."],"tags":["quick"]},{"id":"corn-chaat","name":"Corn Chaat","region":"North Indian","diet":"Veg","main":["corn"],"optional":["onion","tomato","coriander leaves","lemon"],"spices":["red chili powder","salt"],"prepMin":10,"cookMin":10,"totalMin":20,"difficulty":"Easy","servings":2,"nutrition":{"cal":140,"protein":4,"carbs":24,"fat":3,"fiber":4},"sides":["As a snack"],"steps":["Boil or steam corn kernels.","Mix with chopped onion, tomato.","Add lemon juice, chili powder, salt.","Toss and serve fresh."],"tags":["snack","no-real-cooking","beginner"]},{"id":"besan-chilla","name":"Besan Chilla","region":"North Indian","diet":"Veg","main":["besan"],"optional":["onion","tomato","coriander leaves","green chili"],"spices":["turmeric","red chili powder","salt","oil"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":2,"nutrition":{"cal":180,"protein":9,"carbs":20,"fat":7,"fiber":4},"sides":["Green Chutney","Curd"],"steps":["Mix besan with water to a smooth batter.","Add chopped vegetables and spices.","Pour on a hot pan like a pancake.","Cook both sides till golden."],"tags":["quick","protein-rich","breakfast"]},{"id":"poha","name":"Vegetable Poha","region":"West Indian","diet":"Veg","main":["poha"],"optional":["potato","onion","peas","lemon","coriander leaves"],"spices":["mustard seeds","curry leaves","turmeric","salt","oil"],"prepMin":10,"cookMin":10,"totalMin":20,"difficulty":"Easy","servings":3,"nutrition":{"cal":210,"protein":4,"carbs":36,"fat":6,"fiber":3},"sides":["As breakfast"],"steps":["Rinse poha in a colander till soft, don't soak too long.","Temper mustard seeds, curry leaves.","Add onion, potato, peas, turmeric, cook till soft.","Add poha, toss gently, finish with lemon."],"tags":["quick","breakfast","beginner"]},{"id":"upma","name":"Rava Upma","region":"South Indian","diet":"Veg","main":["rava"],"optional":["onion","carrot","peas","green chili"],"spices":["mustard seeds","urad dal","curry leaves","salt","oil"],"prepMin":5,"cookMin":15,"totalMin":20,"difficulty":"Easy","servings":3,"nutrition":{"cal":200,"protein":5,"carbs":32,"fat":6,"fiber":3},"sides":["Coconut Chutney"],"steps":["Dry roast rava till aromatic, set aside.","Temper mustard seeds, urad dal, curry leaves.","Saute vegetables, add water and bring to boil.","Stir in rava, cook till it thickens."],"tags":["quick","breakfast","beginner"]},{"id":"dosa","name":"Plain Dosa","region":"South Indian","diet":"Veg","main":["rice","urad dal"],"optional":[],"spices":["salt","oil"],"prepMin":480,"cookMin":20,"totalMin":500,"difficulty":"Medium","servings":4,"nutrition":{"cal":170,"protein":4,"carbs":30,"fat":4,"fiber":2},"sides":["Sambar","Coconut Chutney"],"steps":["Soak rice and urad dal separately 6-8 hrs.","Grind to a smooth batter, ferment overnight.","Spread thin on a hot tawa.","Drizzle oil, cook till crisp and golden."],"tags":["needs-fermentation","plan-ahead"]},{"id":"aloo-paratha","name":"Aloo Paratha","region":"North Indian","diet":"Veg","main":["potato","wheat flour"],"optional":["onion","green chili","coriander leaves"],"spices":["red chili powder","salt","oil","ghee"],"prepMin":20,"cookMin":20,"totalMin":40,"difficulty":"Medium","servings":3,"nutrition":{"cal":280,"protein":6,"carbs":40,"fat":11,"fiber":4},"sides":["Curd","Pickle","Butter"],"steps":["Mash boiled potatoes with spices.","Stuff the mixture into dough and roll gently.","Cook on tawa with ghee till golden spots form.","Serve hot."],"tags":["comfort-food","needs-dough-skill"]},{"id":"veg-fried-rice","name":"Vegetable Fried Rice","region":"Indo-Chinese","diet":"Veg","main":["rice","carrot","capsicum","cabbage"],"optional":["peas","spring onion"],"spices":["garlic","salt","oil"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":240,"protein":5,"carbs":42,"fat":6,"fiber":3},"sides":["Manchurian","Chili Paneer"],"steps":["Use a day-old cold rice for best texture.","Stir fry garlic and vegetables on high heat.","Add rice, soy sauce, toss quickly.","Serve hot immediately."],"tags":["quick","use-up-leftover-rice"]},{"id":"tomato-soup","name":"Tomato Soup","region":"Continental-Indian","diet":"Veg","main":["tomato"],"optional":["garlic","carrot"],"spices":["salt","oil","ghee"],"prepMin":10,"cookMin":20,"totalMin":30,"difficulty":"Easy","servings":3,"nutrition":{"cal":90,"protein":2,"carbs":12,"fat":4,"fiber":3},"sides":["Bread Toast"],"steps":["Saute tomato, garlic, carrot briefly.","Add water, simmer 15 min till soft.","Blend smooth, strain if needed.","Season and simmer 2 min more."],"tags":["light","comfort-food","beginner"]},{"id":"vegetable-khichdi","name":"Vegetable Khichdi","region":"North Indian","diet":"Veg","main":["rice","moong dal"],"optional":["carrot","peas","potato"],"spices":["cumin seeds","turmeric","salt","ghee"],"prepMin":10,"cookMin":20,"totalMin":30,"difficulty":"Easy","servings":3,"nutrition":{"cal":230,"protein":8,"carbs":38,"fat":5,"fiber":4},"sides":["Curd","Papad","Pickle"],"steps":["Wash rice and dal together.","Saute cumin seeds, add vegetables briefly.","Add rice, dal, turmeric, water, pressure cook.","Finish with a spoon of ghee."],"tags":["one-pot","comfort-food","beginner","easy-digestion"]},{"id":"methi-aloo","name":"Methi Aloo","region":"North Indian","diet":"Veg","main":["fenugreek leaves","potato"],"optional":["onion","green chili"],"spices":["cumin seeds","turmeric","red chili powder","salt","oil"],"prepMin":10,"cookMin":18,"totalMin":28,"difficulty":"Easy","servings":3,"nutrition":{"cal":160,"protein":4,"carbs":24,"fat":6,"fiber":4},"sides":["Roti"],"steps":["Wash and chop fenugreek leaves finely.","Saute cumin, onion, potato till half cooked.","Add fenugreek leaves and spices.","Cook till potato is tender, leaves wilt down."],"tags":["slightly-bitter","iron-rich"]},{"id":"carrot-beans-poriyal","name":"Carrot Beans Poriyal","region":"South Indian","diet":"Veg","main":["carrot","green beans"],"optional":[],"spices":["mustard seeds","urad dal","curry leaves","turmeric","salt","oil","coconut"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":110,"protein":3,"carbs":12,"fat":6,"fiber":4},"sides":["Rice","Sambar"],"steps":["Dice carrot and beans finely and evenly.","Temper mustard seeds, urad dal, curry leaves.","Add vegetables, turmeric, salt, splash of water, cover and cook.","Finish with coconut."],"tags":["quick","kid-friendly"]},{"id":"radish-sabzi","name":"Mooli Sabzi","region":"North Indian","diet":"Veg","main":["radish"],"optional":["radish leaves"],"spices":["mustard seeds","cumin seeds","turmeric","salt","oil"],"prepMin":10,"cookMin":15,"totalMin":25,"difficulty":"Easy","servings":3,"nutrition":{"cal":90,"protein":2,"carbs":12,"fat":4,"fiber":4},"sides":["Roti","Dal"],"steps":["Peel and dice radish.","Temper mustard and cumin seeds.","Add radish, turmeric, salt, cover and cook till tender.","Add chopped radish leaves if available, cook 3 more min."],"tags":["quick","underrated"]},{"id":"drumstick-sambar","name":"Drumstick Sambar","region":"South Indian","diet":"Veg","main":["drumstick","toor dal","tomato"],"optional":["pumpkin","bottle gourd"],"spices":["mustard seeds","curry leaves","turmeric","hing","salt","oil"],"prepMin":10,"cookMin":30,"totalMin":40,"difficulty":"Medium","servings":4,"nutrition":{"cal":150,"protein":8,"carbs":20,"fat":4,"fiber":6},"sides":["Rice","Idli"],"steps":["Pressure cook toor dal separately.","Boil drumstick pieces with tamarind water and sambar powder.","Combine with cooked dal, simmer.","Temper mustard seeds and curry leaves on top."],"tags":["staple","batch-cook"]},{"id":"ridge-gourd-chutney","name":"Ridge Gourd Chutney","region":"South Indian","diet":"Veg","main":["ridge gourd"],"optional":["green chili","garlic"],"spices":["mustard seeds","urad dal","salt","oil"],"prepMin":10,"cookMin":10,"totalMin":20,"difficulty":"Easy","servings":3,"nutrition":{"cal":80,"protein":2,"carbs":8,"fat":5,"fiber":3},"sides":["Rice","Dosa","Idli"],"steps":["Peel and chop ridge gourd skin and flesh separately if using peel.","Saute till soft with green chili.","Grind with a little salt to a coarse chutney.","Temper mustard seeds and urad dal on top."],"tags":["low-waste","uses-peel"]},{"id":"sweet-potato-chaat","name":"Sweet Potato Chaat","region":"North Indian","diet":"Veg","main":["sweet potato"],"optional":["lemon","coriander leaves"],"spices":["red chili powder","salt"],"prepMin":10,"cookMin":20,"totalMin":30,"difficulty":"Easy","servings":2,"nutrition":{"cal":160,"protein":2,"carbs":34,"fat":1,"fiber":4},"sides":["As a snack"],"steps":["Boil sweet potato till fork-tender, cube it.","Squeeze lemon juice generously.","Sprinkle chili powder and salt.","Toss and serve."],"tags":["snack","no-real-cooking","beginner"]},{"id":"apple-cinnamon-oats","name":"Apple Cinnamon Oats","region":"Fusion","diet":"Veg","main":["apple","oats"],"optional":["milk"],"spices":["cinnamon","salt"],"prepMin":5,"cookMin":10,"totalMin":15,"difficulty":"Easy","servings":1,"nutrition":{"cal":220,"protein":6,"carbs":40,"fat":4,"fiber":5},"sides":["As breakfast"],"steps":["Cook oats with milk or water till soft.","Dice apple and stir in.","Add a pinch of cinnamon.","Serve warm."],"tags":["breakfast","quick","beginner"]},{"id":"banana-smoothie","name":"Banana Smoothie","region":"Fusion","diet":"Veg","main":["banana","milk"],"optional":["honey"],"spices":[],"prepMin":5,"cookMin":0,"totalMin":5,"difficulty":"Easy","servings":1,"nutrition":{"cal":180,"protein":6,"carbs":30,"fat":4,"fiber":2},"sides":["As breakfast"],"steps":["Chop banana.","Blend with cold milk till smooth.","Sweeten if needed.","Serve chilled."],"tags":["no-cook","beginner","quick"]},{"id":"mango-lassi","name":"Mango Lassi","region":"North Indian","diet":"Veg","main":["mango","curd"],"optional":["milk"],"spices":[],"prepMin":5,"cookMin":0,"totalMin":5,"difficulty":"Easy","servings":2,"nutrition":{"cal":190,"protein":5,"carbs":32,"fat":5,"fiber":2},"sides":["As a drink with any meal"],"steps":["Peel and chop ripe mango.","Blend with curd and a little milk.","Add sugar to taste.","Serve chilled."],"tags":["no-cook","beginner","cooling","seasonal"]},{"id":"papaya-salad","name":"Raw Papaya Salad","region":"South Indian","diet":"Veg","main":["raw papaya"],"optional":["carrot","lemon","coriander leaves","green chili"],"spices":["mustard seeds","salt","oil"],"prepMin":15,"cookMin":5,"totalMin":20,"difficulty":"Easy","servings":3,"nutrition":{"cal":90,"protein":2,"carbs":14,"fat":3,"fiber":4},"sides":["As a side salad"],"steps":["Peel and grate raw papaya and carrot.","Temper mustard seeds briefly.","Toss vegetables with tempering, lemon, salt.","Serve fresh."],"tags":["light","digestive-friendly"]},{"id":"gajar-halwa","name":"Gajar Halwa","region":"North Indian","diet":"Veg","main":["carrot","milk"],"optional":["cashew","raisins"],"spices":["sugar","ghee","cardamom"],"prepMin":10,"cookMin":40,"totalMin":50,"difficulty":"Hard","servings":4,"nutrition":{"cal":280,"protein":5,"carbs":38,"fat":12,"fiber":3},"sides":["As dessert"],"steps":["Grate carrots finely.","Cook carrots in milk on low heat till milk reduces, stirring often.","Add sugar and ghee, cook till thick.","Garnish with roasted cashews and cardamom."],"tags":["dessert","time-intensive","needs-patience"]},{"id":"besan-laddu","name":"Besan Laddu","region":"North Indian","diet":"Veg","main":["besan"],"optional":["cashew"],"spices":["sugar","ghee","cardamom"],"prepMin":10,"cookMin":25,"totalMin":35,"difficulty":"Medium","servings":6,"nutrition":{"cal":210,"protein":5,"carbs":22,"fat":12,"fiber":2},"sides":["As dessert"],"steps":["Roast besan in ghee on low heat till aromatic and golden, stirring constantly.","Cool slightly, mix in powdered sugar and cardamom.","Shape into balls while warm.","Let set for an hour before serving."],"tags":["dessert","make-ahead","needs-technique"]}]
+;
+
+// canonical name normalization
+const SYNONYMS = {
+  "tomatoes":"tomato","tomatos":"tomato",
+  "potatoes":"potato","aloo":"potato",
+  "onions":"onion","pyaz":"onion",
+  "garlic cloves":"garlic","lehsun":"garlic",
+  "green chilies":"green chili","green chillies":"green chili","green chilli":"green chili","hari mirch":"green chili",
+  "cauliflowers":"cauliflower","gobi":"cauliflower","gobhi":"cauliflower",
+  "spinach leaves":"spinach","palak":"spinach",
+  "okra":"okra","bhindi":"okra","lady finger":"okra","ladies finger":"okra",
+  "brinjal":"brinjal","eggplant":"brinjal","aubergine":"brinjal","baingan":"brinjal",
+  "green peas":"peas","matar":"peas",
+  "carrots":"carrot","gajar":"carrot",
+  "cabbage":"cabbage","patta gobi":"cabbage",
+  "beans":"green beans","french beans":"green beans",
+  "bottle gourd":"bottle gourd","lauki":"bottle gourd","doodhi":"bottle gourd",
+  "bitter gourd":"bitter gourd","karela":"bitter gourd",
+  "pumpkin":"pumpkin","kaddu":"pumpkin",
+  "capsicum":"capsicum","bell pepper":"capsicum","shimla mirch":"capsicum",
+  "paneer":"paneer","cottage cheese":"paneer",
+  "curd":"curd","yogurt":"curd","yoghurt":"curd","dahi":"curd",
+  "rice":"rice","chawal":"rice",
+  "toor dal":"toor dal","arhar dal":"toor dal","pigeon pea":"toor dal","pigeon peas":"toor dal",
+  "moong dal":"moong dal","mung dal":"moong dal","green gram":"moong dal",
+  "chana dal":"chana dal","split chickpeas":"chana dal",
+  "masoor dal":"masoor dal","red lentils":"masoor dal","red lentil":"masoor dal",
+  "urad dal":"urad dal","black gram":"urad dal",
+  "chickpeas":"chickpeas","chana":"chickpeas","kabuli chana":"chickpeas","garbanzo beans":"chickpeas",
+  "rajma":"rajma","kidney beans":"rajma",
+  "besan":"besan","gram flour":"besan","chickpea flour":"besan",
+  "maida":"maida","all purpose flour":"maida",
+  "rava":"rava","sooji":"rava","semolina":"rava",
+  "coconut":"coconut","nariyal":"coconut",
+  "lemon":"lemon","nimbu":"lemon","lime":"lemon",
+  "coriander leaves":"coriander leaves","cilantro":"coriander leaves","dhania":"coriander leaves",
+  "mint leaves":"mint leaves","pudina":"mint leaves",
+  "curry leaves":"curry leaves","kadi patta":"curry leaves",
+  "mustard seeds":"mustard seeds","rai":"mustard seeds","sarson":"mustard seeds",
+  "cumin seeds":"cumin seeds","jeera":"cumin seeds",
+  "turmeric":"turmeric","haldi":"turmeric","turmeric powder":"turmeric",
+  "red chili powder":"red chili powder","lal mirch":"red chili powder","chili powder":"red chili powder","chilli powder":"red chili powder",
+  "kashmiri red chili powder":"red chili powder","kashmiri chili powder":"red chili powder","paprika":"red chili powder",
+  "coriander powder":"coriander powder","dhania powder":"coriander powder",
+  "garam masala":"garam masala",
+  "hing":"hing","asafoetida":"hing",
+  "bread":"bread","pav":"bread",
+  "sweet potato":"sweet potato","shakarkand":"sweet potato",
+  "radish":"radish","mooli":"radish",
+  "drumstick":"drumstick","moringa":"drumstick","sahjan":"drumstick",
+  "ridge gourd":"ridge gourd","turai":"ridge gourd",
+  "mushroom":"mushroom","mushrooms":"mushroom",
+  "corn":"corn","makka":"corn","sweet corn":"corn",
+  "apple":"apple","seb":"apple",
+  "banana":"banana","kela":"banana",
+  "mango":"mango","aam":"mango",
+  "raw mango":"mango","raw papaya":"raw papaya","papaya":"raw papaya",
+  "jaggery":"jaggery","gur":"jaggery",
+  "sugar":"sugar","cheeni":"sugar",
+  "salt":"salt","namak":"salt",
+  "oil":"oil","cooking oil":"oil",
+  "ghee":"ghee","clarified butter":"ghee",
+  "egg":"egg","eggs":"egg","anda":"egg",
+  "milk":"milk","doodh":"milk",
+  "wheat flour":"wheat flour","atta":"wheat flour",
+  "poha":"poha","flattened rice":"poha","beaten rice":"poha",
+  "oats":"oats",
+  "fenugreek leaves":"fenugreek leaves","methi":"fenugreek leaves",
+  "cashew":"cashew","cashews":"cashew","kaju":"cashew",
+  "raisins":"raisins","kishmish":"raisins",
+  "cardamom":"cardamom","elaichi":"cardamom",
+  "cinnamon":"cinnamon","dalchini":"cinnamon",
+  "honey":"honey","shahad":"honey"
+};
+
+function normalize(name){
+  const n = (name || "").toLowerCase().trim();
+  return SYNONYMS[n] || n;
+}
+
+/* verification question bank. matched against normalized ingredient name */
+const QUESTION_BANK = [
+  { match:["bread"], type:"press", label:"Bread firmness",
+    question:"Press the bread gently. How does it feel?",
+    options:["Soft & springs back","A bit dry at the edges","Hard or stale"],
+    verdicts:["Fresh — good to use.","Still usable, best for toast.","Past its best, skip it if very hard."]},
+  { match:["banana","mango","raw papaya"], type:"press", label:"Ripeness check",
+    question:"Press it gently near the middle. How firm is it?",
+    options:["Firm","Gives slightly","Very soft / mushy"],
+    verdicts:["Still a few days from ripe.","Ripe and ready to use.","Overripe — use today, or only in a smoothie/dessert."]},
+  { match:["tomato"], type:"press", label:"Ripeness check",
+    question:"Press the tomato gently near the stem. How does it feel?",
+    options:["Firm","Slight give","Soft with wrinkled skin"],
+    verdicts:["Fine for most curries, may need longer cooking.","Perfectly ripe for cooking.","Use today, only for well-cooked dishes."]},
+  { match:["ginger"], type:"press", label:"Freshness check",
+    question:"Press the ginger. Is it firm or does it feel soft/wrinkled?",
+    options:["Firm and smooth","Slightly soft","Wrinkled and shriveled"],
+    verdicts:["Fresh, good to use.","Usable, peel a bit extra.","Past prime, check for mold before using."]},
+  { match:["coconut"], type:"shake", label:"Freshness check",
+    question:"Shake the coconut near your ear. Do you hear water sloshing?",
+    options:["Yes, clearly","A little","No sound"],
+    verdicts:["Fresh, good water content.","Still usable.","May be dried out — check when you crack it."]},
+  { match:["milk","curd","paneer"], type:"smell", label:"Smell check",
+    question:"Any sour or off smell?",
+    options:["No, smells normal","Slightly sour","Clearly sour / off"],
+    verdicts:["Good to use.","Use only in well-cooked dishes, or discard if unsure.","Best to discard — don't risk it."]},
+  { match:["salt","sugar"], type:"taste", label:"Salt or sugar?",
+    question:"They look the same in a photo — taste a tiny pinch. Which is it?",
+    options:["Salty","Sweet"],
+    verdicts:["Confirmed: salt.","Confirmed: sugar."]},
+  { match:["besan","maida","rava"], type:"texture", label:"Which flour is this?",
+    question:"Rub a pinch between your fingers. What's the texture?",
+    options:["Fine, smooth powder (besan/maida)","Slightly grainy, sandy (rava/sooji)"],
+    verdicts:["Likely besan or maida — check color: pale yellow is besan, white is maida.","This is rava/sooji."]},
+  { match:["toor dal","chana dal","moong dal","masoor dal","urad dal"], type:"identity", label:"Confirm the dal",
+    question:"Dals look alike in photos. Which one matches what you have?",
+    options:["Toor dal (yellow, round)","Chana dal (yellow, angular)","Moong dal (small, yellow/green)","Masoor dal (orange-pink)","Urad dal (white or black, small)"],
+    optionValues:["toor dal","chana dal","moong dal","masoor dal","urad dal"],
+    verdicts:null},
+  { match:["red chili powder"], type:"color", label:"Which chili powder?",
+    question:"How deep is the red/orange color, and how spicy do you know it to be?",
+    options:["Deep red, quite spicy (standard chili powder)","Bright orange-red, mild (kashmiri chili)","Brick red, very mild (paprika)"],
+    verdicts:["Confirmed: regular red chili powder.","Confirmed: kashmiri red chili powder — use more for color, less heat.","Confirmed: paprika — mainly for color, very mild."]},
+  { match:["jaggery"], type:"texture", label:"Jaggery or brown sugar?",
+    question:"Is it a solid block/lump, or loose granules?",
+    options:["Solid block or lump","Loose granules"],
+    verdicts:["Confirmed: jaggery.","This may be brown sugar rather than jaggery — texture differs when cooked."]}
+];
+
+function findQuestion(name){
+  return QUESTION_BANK.find(q => q.match.includes(name));
+}
+
+/* ===================== STATE ===================== */
+let state = {
+  imageBase64: null,
+  imageMediaType: null,
+  detected: [],       // [{name, category, confidence}]
+  confirmed: new Set(),  // canonical ingredient names user has confirmed/kept
+  pendingVerify: [],   // queue of {name, question}
+  verifyAnswers: {}    // name -> chosen index
+};
+
+/* ===================== UPLOAD HANDLING ===================== */
+const dropzone = document.getElementById('dropzone');
+const fileInput = document.getElementById('fileInput');
+const previewWrap = document.getElementById('previewWrap');
+const previewImg = document.getElementById('previewImg');
+const analyzeBtn = document.getElementById('analyzeBtn');
+const statusLine = document.getElementById('statusLine');
+
+dropzone.addEventListener('click', (e) => { if(e.target.id !== 'fileInput') fileInput.click(); });
+dropzone.addEventListener('dragover', (e)=>{ e.preventDefault(); dropzone.classList.add('drag'); });
+dropzone.addEventListener('dragleave', ()=> dropzone.classList.remove('drag'));
+dropzone.addEventListener('drop', (e)=>{
+  e.preventDefault(); dropzone.classList.remove('drag');
+  if(e.dataTransfer.files && e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+});
+fileInput.addEventListener('change', (e)=>{ if(e.target.files[0]) handleFile(e.target.files[0]); });
+
+function handleFile(file){
+  if(!file.type.startsWith('image/')){ statusLine.textContent = "Please upload an image file."; return; }
+  const reader = new FileReader();
+  reader.onload = (ev)=>{
+    resizeImage(ev.target.result, 1024, (dataUrl)=>{
+      previewImg.src = dataUrl;
+      previewWrap.style.display = 'block';
+      const [meta, b64] = dataUrl.split(',');
+      state.imageBase64 = b64;
+      state.imageMediaType = meta.match(/data:(.*);base64/)[1];
+      analyzeBtn.disabled = false;
+      statusLine.textContent = "Photo ready. Tap 'Identify ingredients'.";
+    });
+  };
+  reader.readAsDataURL(file);
+}
+
+function resizeImage(dataUrl, maxDim, cb){
+  const img = new Image();
+  img.onload = ()=>{
+    let {width, height} = img;
+    if(width > height && width > maxDim){ height *= maxDim/width; width = maxDim; }
+    else if(height > maxDim){ width *= maxDim/height; height = maxDim; }
+    const canvas = document.createElement('canvas');
+    canvas.width = width; canvas.height = height;
+    canvas.getContext('2d').drawImage(img, 0, 0, width, height);
+    cb(canvas.toDataURL('image/jpeg', 0.85));
+  };
+  img.src = dataUrl;
+}
+
+document.getElementById('resetBtn').addEventListener('click', ()=> location.reload());
+
+/* ===================== CLAUDE VISION CALL ===================== */
+analyzeBtn.addEventListener('click', analyzeImage);
+
+async function analyzeImage(){
+  analyzeBtn.disabled = true;
+  analyzeBtn.innerHTML = '<span class="spinner"></span> Reading the photo…';
+  statusLine.textContent = "Identifying items in your photo…";
+
+  const prompt = `You are analyzing a photo of raw/uncooked food items (vegetables, fruits, dals/lentils, grains, spices, dairy) for an Indian home-cooking app.
+
+Identify every distinct food item visible in the photo. For each item return:
+- "name": simple common English name, singular, lowercase (e.g. "tomato", "toor dal", "cumin seeds")
+- "category": one of vegetable, fruit, dal, grain, spice, dairy, other
+- "confidence": a number 0-1 for how sure you are of the identification from the image alone
+
+Respond with ONLY a raw JSON array. No markdown formatting, no code fences, no prose before or after.
+Example: [{"name":"tomato","category":"vegetable","confidence":0.95},{"name":"toor dal","category":"dal","confidence":0.6}]`;
+
+  try{
+    const response = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({
+        model: "claude-sonnet-4-6",
+        max_tokens: 1000,
+        messages: [{
+          role: "user",
+          content: [
+            { type:"image", source:{ type:"base64", media_type: state.imageMediaType, data: state.imageBase64 } },
+            { type:"text", text: prompt }
+          ]
+        }]
+      })
+    });
+    const data = await response.json();
+    const text = data.content.map(c => c.text || "").join("\n").trim();
+    const clean = text.replace(/```json|```/g, "").trim();
+    const items = JSON.parse(clean);
+    state.detected = items.map(it => ({ ...it, name: normalize(it.name) }));
+    statusLine.textContent = `Found ${state.detected.length} item(s).`;
+    buildIngredientChips();
+    buildVerificationQueue();
+  }catch(err){
+    console.error(err);
+    statusLine.textContent = "Couldn't read that photo — try a clearer, well-lit shot, or add ingredients manually below.";
+    state.detected = [];
+    buildIngredientChips();
+  }finally{
+    analyzeBtn.disabled = false;
+    analyzeBtn.textContent = "Identify ingredients";
+  }
+}
+
+/* ===================== INGREDIENT CHIPS ===================== */
+const ingredientsSection = document.getElementById('ingredientsSection');
+const chipRow = document.getElementById('chipRow');
+
+function buildIngredientChips(){
+  ingredientsSection.style.display = 'block';
+  state.confirmed = new Set(state.detected.map(d => d.name));
+  renderChips();
+}
+
+function renderChips(){
+  chipRow.innerHTML = '';
+  state.confirmed.forEach(name=>{
+    const det = state.detected.find(d=>d.name===name);
+    const low = det && det.confidence < 0.75;
+    const chip = document.createElement('span');
+    chip.className = 'chip' + (low ? ' warn' : '');
+    chip.innerHTML = `${name}${low ? ' ⚠' : ''} <button data-name="${name}">×</button>`;
+    chip.querySelector('button').onclick = ()=>{ state.confirmed.delete(name); renderChips(); refreshResults(); };
+    chipRow.appendChild(chip);
+  });
+}
+
+document.getElementById('addChipBtn').addEventListener('click', addChipFromInput);
+document.getElementById('addChipInput').addEventListener('keydown', (e)=>{ if(e.key==='Enter'){ e.preventDefault(); addChipFromInput(); }});
+function addChipFromInput(){
+  const input = document.getElementById('addChipInput');
+  const val = normalize(input.value);
+  if(val){ state.confirmed.add(val); renderChips(); input.value=''; refreshResults(); }
+}
+
+/* ===================== VERIFICATION QUEUE ===================== */
+const verifySection = document.getElementById('verifySection');
+const verifyList = document.getElementById('verifyList');
+
+function buildVerificationQueue(){
+  const seen = new Set();
+  const queue = [];
+  state.detected.forEach(d=>{
+    const q = findQuestion(d.name);
+    const lowConf = d.confidence < 0.75;
+    if(q && !seen.has(d.name)){ seen.add(d.name); queue.push({name:d.name, q, lowConf}); }
+  });
+  state.pendingVerify = queue;
+  if(queue.length === 0){ verifySection.style.display='none'; return; }
+  verifySection.style.display = 'block';
+  document.getElementById('verifySub').textContent =
+    `${queue.length} item${queue.length>1?'s':''} need a quick touch/smell/taste check, or look similar to something else in photos.`;
+  renderVerifyList();
+}
+
+function renderVerifyList(){
+  verifyList.innerHTML = '';
+  state.pendingVerify.forEach((item, idx)=>{
+    const wrap = document.createElement('div');
+    wrap.className = 'vq-item';
+    const opts = item.q.options.map((opt,i)=>
+      `<button class="opt-btn" data-idx="${i}">${opt}</button>`).join('');
+    wrap.innerHTML = `
+      <div class="vq-head"><span class="vq-name">${item.name}</span><span class="vq-tag">${item.q.label}</span></div>
+      <div class="vq-q">${item.q.question}</div>
+      <div class="opt-row">${opts}</div>
+      <div class="vq-result" id="vq-result-${idx}"></div>
+    `;
+    wrap.querySelectorAll('.opt-btn').forEach(btn=>{
+      btn.onclick = ()=>{
+        wrap.querySelectorAll('.opt-btn').forEach(b=>b.classList.remove('picked'));
+        btn.classList.add('picked');
+        const i = parseInt(btn.dataset.idx);
+        state.verifyAnswers[item.name] = i;
+        const resultEl = document.getElementById(`vq-result-${idx}`);
+        if(item.q.type === 'identity'){
+          const chosen = item.q.optionValues[i];
+          state.confirmed.delete(item.name);
+          state.confirmed.add(chosen);
+          renderChips();
+          resultEl.textContent = `Updated to: ${chosen}`;
+        } else if(item.q.type === 'taste'){
+          const correct = i===0 ? 'salt' : 'sugar';
+          if(correct !== item.name){
+            state.confirmed.delete(item.name);
+            state.confirmed.add(correct);
+            renderChips();
+          }
+          resultEl.textContent = item.q.verdicts[i];
+        } else if(item.q.verdicts){
+          resultEl.textContent = item.q.verdicts[i];
+          if(item.q.type === 'smell' && i===2){
+            state.confirmed.delete(item.name);
+            renderChips();
+            resultEl.textContent += " Removed from your pantry list.";
+          }
+        }
+        refreshResults();
+      };
+    });
+    verifyList.appendChild(wrap);
+  });
+}
+
+/* ===================== RECIPE MATCHING ===================== */
+const resultsSection = document.getElementById('resultsSection');
+const dishList = document.getElementById('dishList');
+const resultsCount = document.getElementById('resultsCount');
+const emptyNote = document.getElementById('emptyNote');
+
+function refreshResults(){
+  if(state.confirmed.size === 0){ resultsSection.style.display='none'; return; }
+  resultsSection.style.display = 'block';
+  const have = state.confirmed;
+  const timeMax = parseInt(document.getElementById('timeFilter').value) || 0;
+  const dietFilter = document.getElementById('dietFilter').value;
+  const diffFilter = document.getElementById('diffFilter').value;
+
+  let scored = RECIPES.map(r=>{
+    const mainHave = r.main.filter(i=>have.has(i));
+    const mainNeed = r.main.filter(i=>!have.has(i));
+    const optHave = r.optional.filter(i=>have.has(i));
+    const matchPct = r.main.length ? Math.round((mainHave.length / r.main.length) * 100) : 0;
+    return {...r, mainHave, mainNeed, optHave, matchPct};
+  }).filter(r=> r.mainHave.length > 0);
+
+  if(timeMax) scored = scored.filter(r=> r.totalMin <= timeMax);
+  if(dietFilter !== 'any') scored = scored.filter(r=> r.diet === dietFilter);
+  if(diffFilter === 'Easy') scored = scored.filter(r=> r.difficulty === 'Easy');
+  if(diffFilter === 'Medium') scored = scored.filter(r=> r.difficulty !== 'Hard');
+
+  scored.sort((a,b)=> b.matchPct - a.matchPct || a.totalMin - b.totalMin);
+  const top = scored.slice(0, 10);
+
+  resultsCount.textContent = `${scored.length} match${scored.length!==1?'es':''} found`;
+  dishList.innerHTML = '';
+  if(top.length === 0){
+    emptyNote.style.display='block';
+    emptyNote.textContent = "No dishes fit those filters with what's confirmed so far — try widening the time filter, or add a couple more ingredients above.";
+    return;
+  }
+  emptyNote.style.display='none';
+  top.forEach(r=> dishList.appendChild(renderDishCard(r)));
+}
+
+function renderDishCard(r){
+  const el = document.createElement('div');
+  el.className = `dish diff-${r.difficulty}`;
+  const needList = r.mainNeed.length
+    ? r.mainNeed.map(i=>`<span class="pill-mini need">${i}</span>`).join('')
+    : '<span style="color:var(--muted);font-size:12.5px;">Nothing — you have it all</span>';
+  const optList = r.optHave.length
+    ? `<div class="col"><b>Nice to have, also in your pantry</b>${r.optHave.map(i=>`<span class="pill-mini">${i}</span>`).join('')}</div>`
+    : '';
+
+  el.innerHTML = `
+    <div class="dish-top">
+      <div>
+        <div class="dish-name">${r.name}</div>
+        <div class="dish-region">${r.region} · serves ${r.servings}</div>
+      </div>
+      <div class="match-badge">${r.matchPct}% match</div>
+    </div>
+    <div class="badge-row">
+      <span class="badge time">${r.totalMin} min total</span>
+      <span class="badge diff">${r.difficulty}</span>
+      <span class="badge diet-${r.diet}">${r.diet}</span>
+    </div>
+    <div class="have-need">
+      <div class="col"><b>You have</b>${r.mainHave.map(i=>`<span class="pill-mini">${i}</span>`).join('')}</div>
+      <div class="col"><b>You'll still need</b>${needList}</div>
+      ${optList}
+    </div>
+    <div class="sides-line"><b>Good with:</b> ${r.sides.join(', ')}</div>
+    <details class="dish-more">
+      <summary>Nutrition, steps & spices</summary>
+      <div class="nutri-row">
+        <div class="nutri-item"><b>${r.nutrition.cal}</b>kcal</div>
+        <div class="nutri-item"><b>${r.nutrition.protein}g</b>protein</div>
+        <div class="nutri-item"><b>${r.nutrition.carbs}g</b>carbs</div>
+        <div class="nutri-item"><b>${r.nutrition.fat}g</b>fat</div>
+        <div class="nutri-item"><b>${r.nutrition.fiber}g</b>fiber</div>
+      </div>
+      <div class="sides-line" style="margin-top:12px;"><b>Spices needed:</b> ${r.spices.join(', ') || 'none beyond salt & oil'}</div>
+      <ol class="steps">${r.steps.map(s=>`<li>${s}</li>`).join('')}</ol>
+    </details>
+  `;
+  return el;
+}
+
+document.getElementById('timeFilter').addEventListener('change', refreshResults);
+document.getElementById('dietFilter').addEventListener('change', refreshResults);
+document.getElementById('diffFilter').addEventListener('change', refreshResults);
+</script>
+</body>
+</html>
